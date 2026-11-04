@@ -1,0 +1,324 @@
+{
+  "schema_version": "1.0",
+  "source": {
+    "path": "operations/instruments/self-assessment.md",
+    "sha256": "cf420bcbb1055bf734692585a1eaf64d728af75971d90c1e96454de6853d52c4"
+  },
+  "aspects": [
+    {
+      "id": "nti-01",
+      "ordinal": 1,
+      "tenet": "Love",
+      "subject": "God",
+      "label": "Seek God First"
+    },
+    {
+      "id": "nti-02",
+      "ordinal": 2,
+      "tenet": "Love",
+      "subject": "God",
+      "label": "Obey His Commands"
+    },
+    {
+      "id": "nti-03",
+      "ordinal": 3,
+      "tenet": "Love",
+      "subject": "God",
+      "label": "Constant Communication"
+    },
+    {
+      "id": "nti-04",
+      "ordinal": 4,
+      "tenet": "Love",
+      "subject": "Self",
+      "label": "Stewardship of the Body"
+    },
+    {
+      "id": "nti-05",
+      "ordinal": 5,
+      "tenet": "Love",
+      "subject": "Self",
+      "label": "Renewal of the Mind"
+    },
+    {
+      "id": "nti-06",
+      "ordinal": 6,
+      "tenet": "Love",
+      "subject": "Self",
+      "label": "Love Your Neighbor as Yourself"
+    },
+    {
+      "id": "nti-07",
+      "ordinal": 7,
+      "tenet": "Love",
+      "subject": "Family",
+      "label": "Wives"
+    },
+    {
+      "id": "nti-08",
+      "ordinal": 8,
+      "tenet": "Love",
+      "subject": "Family",
+      "label": "Children and Parents"
+    },
+    {
+      "id": "nti-09",
+      "ordinal": 9,
+      "tenet": "Love",
+      "subject": "Family",
+      "label": "Provision"
+    },
+    {
+      "id": "nti-10",
+      "ordinal": 10,
+      "tenet": "Love",
+      "subject": "Community",
+      "label": "Community Well-Being"
+    },
+    {
+      "id": "nti-11",
+      "ordinal": 11,
+      "tenet": "Love",
+      "subject": "Community",
+      "label": "Love in Action"
+    },
+    {
+      "id": "nti-12",
+      "ordinal": 12,
+      "tenet": "Love",
+      "subject": "Community",
+      "label": "Others' Burdens"
+    },
+    {
+      "id": "nti-13",
+      "ordinal": 13,
+      "tenet": "Love",
+      "subject": "Creation",
+      "label": "Stewardship of Creation"
+    },
+    {
+      "id": "nti-14",
+      "ordinal": 14,
+      "tenet": "Love",
+      "subject": "Creation",
+      "label": "Sustainable Living"
+    },
+    {
+      "id": "nti-15",
+      "ordinal": 15,
+      "tenet": "Love",
+      "subject": "Creation",
+      "label": "Respect for Life"
+    },
+    {
+      "id": "nti-16",
+      "ordinal": 16,
+      "tenet": "Strength",
+      "subject": "Physical",
+      "label": "Physical Fitness"
+    },
+    {
+      "id": "nti-17",
+      "ordinal": 17,
+      "tenet": "Strength",
+      "subject": "Physical",
+      "label": "Nutrition"
+    },
+    {
+      "id": "nti-18",
+      "ordinal": 18,
+      "tenet": "Strength",
+      "subject": "Physical",
+      "label": "Rest and Recovery"
+    },
+    {
+      "id": "nti-19",
+      "ordinal": 19,
+      "tenet": "Strength",
+      "subject": "Mental",
+      "label": "Intellectual Strength"
+    },
+    {
+      "id": "nti-20",
+      "ordinal": 20,
+      "tenet": "Strength",
+      "subject": "Mental",
+      "label": "Wisdom"
+    },
+    {
+      "id": "nti-21",
+      "ordinal": 21,
+      "tenet": "Strength",
+      "subject": "Mental",
+      "label": "Character Strength"
+    },
+    {
+      "id": "nti-22",
+      "ordinal": 22,
+      "tenet": "Strength",
+      "subject": "Emotional",
+      "label": "Self-Awareness"
+    },
+    {
+      "id": "nti-23",
+      "ordinal": 23,
+      "tenet": "Strength",
+      "subject": "Emotional",
+      "label": "Emotional Regulation"
+    },
+    {
+      "id": "nti-24",
+      "ordinal": 24,
+      "tenet": "Strength",
+      "subject": "Emotional",
+      "label": "Empathy"
+    },
+    {
+      "id": "nti-25",
+      "ordinal": 25,
+      "tenet": "Strength",
+      "subject": "Spiritual",
+      "label": "Exploration of Beliefs and Values"
+    },
+    {
+      "id": "nti-26",
+      "ordinal": 26,
+      "tenet": "Strength",
+      "subject": "Spiritual",
+      "label": "Practices of Prayer, Meditation, and Worship"
+    },
+    {
+      "id": "nti-27",
+      "ordinal": 27,
+      "tenet": "Strength",
+      "subject": "Spiritual",
+      "label": "Development of Virtues"
+    },
+    {
+      "id": "nti-28",
+      "ordinal": 28,
+      "tenet": "Strength",
+      "subject": "Financial",
+      "label": "Financial Literacy"
+    },
+    {
+      "id": "nti-29",
+      "ordinal": 29,
+      "tenet": "Strength",
+      "subject": "Financial",
+      "label": "Savings and Investment"
+    },
+    {
+      "id": "nti-30",
+      "ordinal": 30,
+      "tenet": "Strength",
+      "subject": "Financial",
+      "label": "Community and Generosity"
+    },
+    {
+      "id": "nti-31",
+      "ordinal": 31,
+      "tenet": "Vision",
+      "subject": "Personal",
+      "label": "Setting Meaningful Goals"
+    },
+    {
+      "id": "nti-32",
+      "ordinal": 32,
+      "tenet": "Vision",
+      "subject": "Personal",
+      "label": "Alignment with Values and Passions"
+    },
+    {
+      "id": "nti-33",
+      "ordinal": 33,
+      "tenet": "Vision",
+      "subject": "Personal",
+      "label": "Action and Execution"
+    },
+    {
+      "id": "nti-34",
+      "ordinal": 34,
+      "tenet": "Vision",
+      "subject": "Faith",
+      "label": "Nurturing Spiritual Connections"
+    },
+    {
+      "id": "nti-35",
+      "ordinal": 35,
+      "tenet": "Vision",
+      "subject": "Faith",
+      "label": "Guidance and Strength in Challenges"
+    },
+    {
+      "id": "nti-36",
+      "ordinal": 36,
+      "tenet": "Vision",
+      "subject": "Faith",
+      "label": "Living with Love and Compassion"
+    },
+    {
+      "id": "nti-37",
+      "ordinal": 37,
+      "tenet": "Vision",
+      "subject": "Family",
+      "label": "Support and Stability"
+    },
+    {
+      "id": "nti-38",
+      "ordinal": 38,
+      "tenet": "Vision",
+      "subject": "Family",
+      "label": "Nurturing Strong Bonds"
+    },
+    {
+      "id": "nti-39",
+      "ordinal": 39,
+      "tenet": "Vision",
+      "subject": "Family",
+      "label": "Shared Aspirations"
+    },
+    {
+      "id": "nti-40",
+      "ordinal": 40,
+      "tenet": "Vision",
+      "subject": "Community",
+      "label": "Active Contribution"
+    },
+    {
+      "id": "nti-41",
+      "ordinal": 41,
+      "tenet": "Vision",
+      "subject": "Community",
+      "label": "Advocacy and Social Causes"
+    },
+    {
+      "id": "nti-42",
+      "ordinal": 42,
+      "tenet": "Vision",
+      "subject": "Community",
+      "label": "Unity and Collaboration"
+    },
+    {
+      "id": "nti-43",
+      "ordinal": 43,
+      "tenet": "Vision",
+      "subject": "Creative",
+      "label": "Embracing Creativity"
+    },
+    {
+      "id": "nti-44",
+      "ordinal": 44,
+      "tenet": "Vision",
+      "subject": "Creative",
+      "label": "Pursuing Breakthroughs"
+    },
+    {
+      "id": "nti-45",
+      "ordinal": 45,
+      "tenet": "Vision",
+      "subject": "Creative",
+      "label": "Collaborative Problem-Solving"
+    }
+  ]
+}

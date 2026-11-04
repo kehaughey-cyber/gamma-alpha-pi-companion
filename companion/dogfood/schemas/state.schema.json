@@ -1,0 +1,643 @@
+{
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "1.0"
+    },
+    "instance_id": {
+      "type": "string",
+      "format": "uuid"
+    },
+    "revision": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "last_transaction_id": {
+      "oneOf": [
+        {
+          "type": "null"
+        },
+        {
+          "type": "string",
+          "format": "uuid"
+        }
+      ]
+    },
+    "profile": {
+      "type": "object",
+      "properties": {
+        "display_name": {
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "string",
+              "minLength": 1
+            }
+          ]
+        },
+        "timezone": {
+          "type": "string",
+          "minLength": 1
+        },
+        "journey_stage": {
+          "type": "string",
+          "enum": [
+            "unspecified",
+            "pre-reset",
+            "reset",
+            "pre-coin",
+            "walking",
+            "reaching-back"
+          ]
+        },
+        "declared_at": {
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "string",
+              "format": "date-time"
+            }
+          ]
+        },
+        "guide_method_authorized_at": {
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "string",
+              "format": "date-time"
+            }
+          ]
+        }
+      },
+      "required": [
+        "display_name",
+        "timezone",
+        "journey_stage",
+        "declared_at",
+        "guide_method_authorized_at"
+      ],
+      "additionalProperties": false
+    },
+    "active_session": {
+      "oneOf": [
+        {
+          "type": "null"
+        },
+        {
+          "$ref": "#/$defs/session"
+        }
+      ]
+    },
+    "progression": {
+      "type": "object",
+      "properties": {
+        "section_id": {
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "string",
+              "minLength": 1
+            }
+          ]
+        },
+        "checkpoint_record_id": {
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "string",
+              "format": "uuid"
+            }
+          ]
+        }
+      },
+      "required": [
+        "section_id",
+        "checkpoint_record_id"
+      ],
+      "additionalProperties": false
+    },
+    "segments": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/segment"
+      },
+      "minItems": 45,
+      "maxItems": 45
+    },
+    "section_completions": {
+      "type": "object",
+      "additionalProperties": {
+        "$ref": "#/$defs/completion"
+      }
+    },
+    "symbol_progress": {
+      "type": "object",
+      "additionalProperties": {
+        "$ref": "#/$defs/completion"
+      }
+    },
+    "goals": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/goal"
+      }
+    },
+    "commitments": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/commitment"
+      }
+    },
+    "declared_life_record_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "format": "uuid"
+      },
+      "uniqueItems": true
+    },
+    "records": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/record"
+      }
+    },
+    "versions": {
+      "$ref": "#/$defs/versions"
+    }
+  },
+  "required": [
+    "schema_version",
+    "instance_id",
+    "revision",
+    "last_transaction_id",
+    "profile",
+    "active_session",
+    "progression",
+    "segments",
+    "section_completions",
+    "symbol_progress",
+    "goals",
+    "commitments",
+    "declared_life_record_ids",
+    "records",
+    "versions"
+  ],
+  "additionalProperties": false,
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$defs": {
+    "uuid": {
+      "type": "string",
+      "format": "uuid"
+    },
+    "timestamp": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "versions": {
+      "type": "object",
+      "properties": {
+        "runtime": {
+          "type": "string",
+          "minLength": 1
+        },
+        "prompt": {
+          "type": "string",
+          "minLength": 1
+        },
+        "content": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "runtime",
+        "prompt",
+        "content"
+      ],
+      "additionalProperties": false
+    },
+    "completion": {
+      "type": "object",
+      "properties": {
+        "completed_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "confirmation_record_id": {
+          "type": "string",
+          "format": "uuid"
+        }
+      },
+      "required": [
+        "completed_at",
+        "confirmation_record_id"
+      ],
+      "additionalProperties": false
+    },
+    "record": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "path": {
+          "type": "string",
+          "minLength": 1
+        },
+        "created_at": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "id",
+        "path",
+        "created_at"
+      ],
+      "additionalProperties": false
+    },
+    "segment": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^nti-(0[1-9]|[1-3][0-9]|4[0-5])$"
+        },
+        "current": {
+          "type": [
+            "null",
+            "integer"
+          ],
+          "minimum": 1,
+          "maximum": 10
+        },
+        "desired": {
+          "type": [
+            "null",
+            "integer"
+          ],
+          "minimum": 1,
+          "maximum": 10
+        },
+        "answers": {
+          "type": "object",
+          "properties": {
+            "q1_ref": {
+              "oneOf": [
+                {
+                  "type": "null"
+                },
+                {
+                  "type": "string",
+                  "format": "uuid"
+                }
+              ]
+            },
+            "q2_ref": {
+              "oneOf": [
+                {
+                  "type": "null"
+                },
+                {
+                  "type": "string",
+                  "format": "uuid"
+                }
+              ]
+            },
+            "q3_ref": {
+              "oneOf": [
+                {
+                  "type": "null"
+                },
+                {
+                  "type": "string",
+                  "format": "uuid"
+                }
+              ]
+            }
+          },
+          "required": [
+            "q1_ref",
+            "q2_ref",
+            "q3_ref"
+          ],
+          "additionalProperties": false
+        },
+        "discovery": {
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "$ref": "#/$defs/completion"
+            }
+          ]
+        },
+        "achievement": {
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "$ref": "#/$defs/completion"
+            }
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "current",
+        "desired",
+        "answers",
+        "discovery",
+        "achievement"
+      ],
+      "additionalProperties": false
+    },
+    "session": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "opened_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "producer": {
+          "type": "string",
+          "enum": [
+            "claude-code",
+            "codex",
+            "manual"
+          ]
+        },
+        "mode": {
+          "type": "string",
+          "enum": [
+            "brother",
+            "dev"
+          ]
+        },
+        "time_budget_minutes": {
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "integer",
+              "minimum": 1
+            }
+          ]
+        },
+        "focus_aspect_id": {
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "string",
+              "pattern": "^nti-(0[1-9]|[1-3][0-9]|4[0-5])$"
+            }
+          ]
+        },
+        "checkpoint": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": [
+                "null",
+                "integer"
+              ],
+              "minimum": 1,
+              "maximum": 3
+            },
+            "aspect_id": {
+              "oneOf": [
+                {
+                  "type": "null"
+                },
+                {
+                  "type": "string",
+                  "pattern": "^nti-(0[1-9]|[1-3][0-9]|4[0-5])$"
+                }
+              ]
+            },
+            "section_id": {
+              "oneOf": [
+                {
+                  "type": "null"
+                },
+                {
+                  "type": "string",
+                  "minLength": 1
+                }
+              ]
+            }
+          },
+          "required": [
+            "question",
+            "aspect_id",
+            "section_id"
+          ],
+          "additionalProperties": false
+        },
+        "versions": {
+          "$ref": "#/$defs/versions"
+        }
+      },
+      "required": [
+        "id",
+        "opened_at",
+        "producer",
+        "mode",
+        "time_budget_minutes",
+        "focus_aspect_id",
+        "checkpoint",
+        "versions"
+      ],
+      "additionalProperties": false
+    },
+    "goal": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "aspect_id": {
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "string",
+              "pattern": "^nti-(0[1-9]|[1-3][0-9]|4[0-5])$"
+            }
+          ]
+        },
+        "description_record_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "category": {
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9_-]{0,63}$"
+            }
+          ]
+        },
+        "created_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "open",
+            "achieved",
+            "revised",
+            "cancelled"
+          ]
+        },
+        "completion": {
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "$ref": "#/$defs/completion"
+            }
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "aspect_id",
+        "description_record_id",
+        "category",
+        "created_at",
+        "status",
+        "completion"
+      ],
+      "additionalProperties": false
+    },
+    "commitment": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "goal_id": {
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "string",
+              "format": "uuid"
+            }
+          ]
+        },
+        "aspect_id": {
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "string",
+              "pattern": "^nti-(0[1-9]|[1-3][0-9]|4[0-5])$"
+            }
+          ]
+        },
+        "section_id": {
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "string",
+              "minLength": 1
+            }
+          ]
+        },
+        "description_record_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "created_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "due_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "open",
+            "done",
+            "revised",
+            "cancelled"
+          ]
+        },
+        "resolution_record_id": {
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "string",
+              "format": "uuid"
+            }
+          ]
+        },
+        "resolved_at": {
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "string",
+              "format": "date-time"
+            }
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "goal_id",
+        "aspect_id",
+        "section_id",
+        "description_record_id",
+        "created_at",
+        "due_at",
+        "status",
+        "resolution_record_id",
+        "resolved_at"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "title": "Private companion state v1.0"
+}

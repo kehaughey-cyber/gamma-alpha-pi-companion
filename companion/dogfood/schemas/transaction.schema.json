@@ -1,0 +1,113 @@
+{
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "1.0"
+    },
+    "id": {
+      "type": "string",
+      "format": "uuid"
+    },
+    "instance_id": {
+      "type": "string",
+      "format": "uuid"
+    },
+    "command_id": {
+      "type": "string",
+      "format": "uuid"
+    },
+    "expected_revision": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "sequence": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "ts": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "producer": {
+      "type": "string",
+      "enum": [
+        "claude-code",
+        "codex",
+        "manual"
+      ]
+    },
+    "session_id": {
+      "oneOf": [
+        {
+          "type": "null"
+        },
+        {
+          "type": "string",
+          "format": "uuid"
+        }
+      ]
+    },
+    "versions": {
+      "$ref": "state.schema.json#/$defs/versions"
+    },
+    "events": {
+      "type": "array",
+      "items": {
+        "$ref": "projection.schema.json#/$defs/event"
+      },
+      "minItems": 1
+    },
+    "records": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "path": {
+            "type": "string",
+            "minLength": 1
+          },
+          "created_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "markdown": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "path",
+          "created_at",
+          "markdown"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "state_after": {
+      "$ref": "state.schema.json"
+    }
+  },
+  "required": [
+    "schema_version",
+    "id",
+    "instance_id",
+    "command_id",
+    "expected_revision",
+    "sequence",
+    "ts",
+    "producer",
+    "session_id",
+    "versions",
+    "events",
+    "records",
+    "state_after"
+  ],
+  "additionalProperties": false,
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Private committed transaction v1.0"
+}

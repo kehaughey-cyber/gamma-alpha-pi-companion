@@ -1,0 +1,996 @@
+{
+  "schema_version": "1.0",
+  "approved": true,
+  "review_note": "Kevin exclusions/locations and annotated reverse scripture spans applied. Kevin explicitly approved the symbol-to-section mapping on 2026-10-22; pixel/placement geometry review remains pending, so symbol placements stay draft until visual approval.",
+  "images": {
+    "front": "704352d2123432c61a6db0fdd408348f1a7b1265d58ad119af0de1b949ea139a",
+    "back": "fce5bfe868433a0fff166b5039b27a34605ecb563e568f1b89e370b8b8766202"
+  },
+  "symbols": [
+    {
+      "id": "s-0008",
+      "face": "front",
+      "label": "The Triangle",
+      "section_ids": [
+        "book-01-section-0008"
+      ],
+      "required": true,
+      "element_id": "symbol-s-0008",
+      "rule": "all-mapped-sections-confirmed",
+      "placement": "draft",
+      "shape": "triangle",
+      "x": 435,
+      "y": 350
+    },
+    {
+      "id": "s-0009",
+      "face": "front",
+      "label": "Son, Brother, Father",
+      "section_ids": [
+        "book-01-section-0009",
+        "book-01-section-0010",
+        "book-01-section-0011",
+        "book-01-section-0012",
+        "book-01-section-0013"
+      ],
+      "required": true,
+      "element_id": "symbol-s-0009",
+      "rule": "all-mapped-sections-confirmed",
+      "placement": "draft",
+      "shape": "stages",
+      "x": 435,
+      "y": 390
+    },
+    {
+      "id": "s-0015",
+      "face": "front",
+      "label": "Love",
+      "section_ids": [
+        "book-01-section-0015",
+        "book-01-section-0016",
+        "book-01-section-0017",
+        "book-01-section-0018",
+        "book-01-section-0019",
+        "book-01-section-0020",
+        "book-01-section-0021"
+      ],
+      "required": true,
+      "element_id": "symbol-s-0015",
+      "rule": "all-mapped-sections-confirmed",
+      "placement": "draft",
+      "shape": "label",
+      "x": 435,
+      "y": 574
+    },
+    {
+      "id": "s-0022",
+      "face": "front",
+      "label": "Strength",
+      "section_ids": [
+        "book-01-section-0022",
+        "book-01-section-0023",
+        "book-01-section-0024",
+        "book-01-section-0025",
+        "book-01-section-0026",
+        "book-01-section-0027"
+      ],
+      "required": true,
+      "element_id": "symbol-s-0022",
+      "rule": "all-mapped-sections-confirmed",
+      "placement": "draft",
+      "shape": "label",
+      "x": 291,
+      "y": 370
+    },
+    {
+      "id": "s-0028",
+      "face": "front",
+      "label": "Vision",
+      "section_ids": [
+        "book-01-section-0028",
+        "book-01-section-0029",
+        "book-01-section-0030",
+        "book-01-section-0031",
+        "book-01-section-0032",
+        "book-01-section-0033"
+      ],
+      "required": true,
+      "element_id": "symbol-s-0028",
+      "rule": "all-mapped-sections-confirmed",
+      "placement": "draft",
+      "shape": "label",
+      "x": 572,
+      "y": 370
+    },
+    {
+      "id": "s-0034",
+      "face": "front",
+      "label": "The Hourglass",
+      "section_ids": [
+        "book-01-section-0034"
+      ],
+      "required": true,
+      "element_id": "symbol-s-0034",
+      "rule": "all-mapped-sections-confirmed",
+      "placement": "draft",
+      "shape": "hourglass",
+      "x": 430,
+      "y": 420
+    },
+    {
+      "id": "s-0035",
+      "face": "front",
+      "label": "The Plumb Bob",
+      "section_ids": [
+        "book-01-section-0035"
+      ],
+      "required": true,
+      "element_id": "symbol-s-0035",
+      "rule": "all-mapped-sections-confirmed",
+      "placement": "draft",
+      "shape": "plumb",
+      "x": 430,
+      "y": 617
+    },
+    {
+      "id": "s-0036",
+      "face": "front",
+      "label": "The Pendulum",
+      "section_ids": [
+        "book-01-section-0036"
+      ],
+      "required": true,
+      "element_id": "symbol-s-0036",
+      "rule": "all-mapped-sections-confirmed",
+      "placement": "draft",
+      "shape": "pendulum-point",
+      "x": 430,
+      "y": 661,
+      "placement_note": "point at the bottom",
+      "placement_source": "Kevin correction; pixel geometry remains draft"
+    },
+    {
+      "id": "s-0037",
+      "face": "front",
+      "label": "The Arrow Pointing Down",
+      "section_ids": [
+        "book-01-section-0037"
+      ],
+      "required": true,
+      "element_id": "symbol-s-0037",
+      "rule": "all-mapped-sections-confirmed",
+      "placement": "draft",
+      "shape": "arrow-connector",
+      "x": 430,
+      "y": 620,
+      "placement_note": "small section above the point",
+      "placement_source": "Kevin correction; pixel geometry remains draft"
+    },
+    {
+      "id": "s-0038",
+      "face": "front",
+      "label": "The Spear Pointing Down",
+      "section_ids": [
+        "book-01-section-0038"
+      ],
+      "required": true,
+      "element_id": "symbol-s-0038",
+      "rule": "all-mapped-sections-confirmed",
+      "placement": "draft",
+      "shape": "spear-stem",
+      "x": 430,
+      "y": 565,
+      "placement_note": "stem under the hourglass that runs through Love",
+      "placement_source": "Kevin correction; pixel geometry remains draft"
+    },
+    {
+      "id": "s-0039",
+      "face": "front",
+      "label": "The Level",
+      "section_ids": [
+        "book-01-section-0039"
+      ],
+      "required": true,
+      "element_id": "symbol-s-0039",
+      "rule": "all-mapped-sections-confirmed",
+      "placement": "draft",
+      "shape": "level-upper",
+      "x": 430,
+      "y": 268,
+      "placement_note": "section from the hourglass upward",
+      "placement_source": "Kevin correction; pixel geometry remains draft"
+    },
+    {
+      "id": "s-0040",
+      "face": "front",
+      "label": "Sun Rays",
+      "section_ids": [
+        "book-01-section-0040"
+      ],
+      "required": true,
+      "element_id": "symbol-s-0040",
+      "rule": "all-mapped-sections-confirmed",
+      "placement": "draft",
+      "shape": "rays",
+      "x": 435,
+      "y": 420
+    },
+    {
+      "id": "s-0041",
+      "face": "front",
+      "label": "A Circle of Clouds",
+      "section_ids": [
+        "book-01-section-0041"
+      ],
+      "required": true,
+      "element_id": "symbol-s-0041",
+      "rule": "all-mapped-sections-confirmed",
+      "placement": "draft",
+      "shape": "clouds",
+      "x": 435,
+      "y": 421
+    },
+    {
+      "id": "s-0042",
+      "face": "front",
+      "label": "360 Degrees",
+      "section_ids": [
+        "book-01-section-0042"
+      ],
+      "required": true,
+      "element_id": "symbol-s-0042",
+      "rule": "all-mapped-sections-confirmed",
+      "placement": "draft",
+      "shape": "circle-inner",
+      "x": 435,
+      "y": 421
+    },
+    {
+      "id": "s-0043",
+      "face": "front",
+      "label": "Sun and Moon",
+      "section_ids": [
+        "book-01-section-0043"
+      ],
+      "required": true,
+      "element_id": "symbol-s-0043",
+      "rule": "all-mapped-sections-confirmed",
+      "placement": "draft",
+      "shape": "sun-moon",
+      "x": 672,
+      "y": 157
+    },
+    {
+      "id": "s-0044",
+      "face": "front",
+      "label": "Axial Precession",
+      "section_ids": [
+        "book-01-section-0044"
+      ],
+      "required": true,
+      "element_id": "symbol-s-0044",
+      "rule": "all-mapped-sections-confirmed",
+      "placement": "draft",
+      "shape": "sun-center",
+      "x": 687,
+      "y": 155,
+      "placement_note": "circle at the center of the sun",
+      "placement_source": "Kevin correction; pixel geometry remains draft"
+    },
+    {
+      "id": "s-0045",
+      "face": "front",
+      "label": "The Four Seasons",
+      "section_ids": [
+        "book-01-section-0045",
+        "book-01-section-0046",
+        "book-01-section-0047",
+        "book-01-section-0048",
+        "book-01-section-0049",
+        "book-01-section-0050"
+      ],
+      "required": true,
+      "element_id": "symbol-s-0045",
+      "rule": "all-mapped-sections-confirmed",
+      "placement": "draft",
+      "shape": "seasons",
+      "x": 435,
+      "y": 421
+    },
+    {
+      "id": "s-0051",
+      "face": "front",
+      "label": "The Equinoxes and Solstices: Azimuth",
+      "section_ids": [
+        "book-01-section-0051"
+      ],
+      "required": true,
+      "element_id": "symbol-s-0051",
+      "rule": "all-mapped-sections-confirmed",
+      "placement": "draft",
+      "shape": "azimuth-lines",
+      "x": 435,
+      "y": 421,
+      "placement_note": "three mirrored lines: equinox through East/West, solstice extremes above and below center",
+      "placement_source": "Kevin correction; pixel geometry remains draft"
+    },
+    {
+      "id": "s-0052",
+      "face": "front",
+      "label": "Compass Rose",
+      "section_ids": [
+        "book-01-section-0052"
+      ],
+      "required": true,
+      "element_id": "symbol-s-0052",
+      "rule": "all-mapped-sections-confirmed",
+      "placement": "draft",
+      "shape": "compass",
+      "x": 435,
+      "y": 421
+    },
+    {
+      "id": "s-0053",
+      "face": "front",
+      "label": "Big Dipper and North Star",
+      "section_ids": [
+        "book-01-section-0053"
+      ],
+      "required": true,
+      "element_id": "symbol-s-0053",
+      "rule": "all-mapped-sections-confirmed",
+      "placement": "draft",
+      "shape": "stars",
+      "x": 435,
+      "y": 75
+    },
+    {
+      "id": "s-0054",
+      "face": "front",
+      "label": "The 50 Boxes: 7.2 Degrees",
+      "section_ids": [
+        "book-01-section-0054"
+      ],
+      "required": true,
+      "element_id": "symbol-s-0054",
+      "rule": "all-nti-aspects-confirmed",
+      "placement": "draft",
+      "shape": "nti-boxes",
+      "x": 0,
+      "y": 0,
+      "placement_note": "Uses the existing 45 NTI boxes; no additional chapter-gated light",
+      "placement_source": "Kevin: happens with the 45 aspects"
+    },
+    {
+      "id": "s-0056",
+      "face": "front",
+      "label": "The Flower of Life",
+      "section_ids": [
+        "book-01-section-0056"
+      ],
+      "required": true,
+      "element_id": "symbol-s-0056",
+      "rule": "all-mapped-sections-confirmed",
+      "placement": "draft",
+      "shape": "flower",
+      "x": 435,
+      "y": 421
+    },
+    {
+      "id": "s-0057",
+      "face": "back",
+      "label": "The Open Right Hand",
+      "section_ids": [
+        "book-01-section-0057"
+      ],
+      "required": true,
+      "element_id": "symbol-s-0057",
+      "rule": "all-mapped-sections-confirmed",
+      "placement": "draft",
+      "shape": "hand",
+      "x": 413,
+      "y": 342
+    },
+    {
+      "id": "s-0058",
+      "face": "back",
+      "label": "Standing in the Gap",
+      "section_ids": [
+        "book-01-section-0058"
+      ],
+      "required": true,
+      "element_id": "symbol-s-0058",
+      "rule": "all-mapped-sections-confirmed",
+      "placement": "draft",
+      "shape": "label",
+      "x": 413,
+      "y": 340
+    },
+    {
+      "id": "s-0059",
+      "face": "back",
+      "label": "God",
+      "section_ids": [
+        "book-01-section-0059"
+      ],
+      "required": true,
+      "element_id": "symbol-s-0059",
+      "rule": "all-mapped-sections-confirmed",
+      "placement": "draft",
+      "shape": "label",
+      "x": 413,
+      "y": 60
+    },
+    {
+      "id": "s-0060",
+      "face": "back",
+      "label": "Self",
+      "section_ids": [
+        "book-01-section-0060"
+      ],
+      "required": true,
+      "element_id": "symbol-s-0060",
+      "rule": "all-mapped-sections-confirmed",
+      "placement": "draft",
+      "shape": "vertical-label",
+      "x": 63,
+      "y": 410
+    },
+    {
+      "id": "s-0061",
+      "face": "back",
+      "label": "Family",
+      "section_ids": [
+        "book-01-section-0061"
+      ],
+      "required": true,
+      "element_id": "symbol-s-0061",
+      "rule": "all-mapped-sections-confirmed",
+      "placement": "draft",
+      "shape": "vertical-label",
+      "x": 765,
+      "y": 408
+    },
+    {
+      "id": "s-0062",
+      "face": "back",
+      "label": "Community",
+      "section_ids": [
+        "book-01-section-0062"
+      ],
+      "required": true,
+      "element_id": "symbol-s-0062",
+      "rule": "all-mapped-sections-confirmed",
+      "placement": "draft",
+      "shape": "label",
+      "x": 413,
+      "y": 753
+    },
+    {
+      "id": "s-0063",
+      "face": "back",
+      "label": "I AM",
+      "section_ids": [
+        "book-01-section-0063"
+      ],
+      "required": true,
+      "element_id": "symbol-s-0063",
+      "rule": "all-mapped-sections-confirmed",
+      "placement": "draft",
+      "shape": "label",
+      "x": 413,
+      "y": 111
+    },
+    {
+      "id": "s-0064",
+      "face": "back",
+      "label": "With Brothers",
+      "section_ids": [
+        "book-01-section-0064"
+      ],
+      "required": true,
+      "element_id": "symbol-s-0064",
+      "rule": "all-mapped-sections-confirmed",
+      "placement": "draft",
+      "shape": "label",
+      "x": 413,
+      "y": 701
+    },
+    {
+      "id": "s-0066",
+      "face": "back",
+      "label": "Nosce Te Ipsum",
+      "section_ids": [
+        "book-01-section-0066"
+      ],
+      "required": true,
+      "element_id": "symbol-s-0066",
+      "rule": "all-mapped-sections-confirmed",
+      "placement": "draft",
+      "shape": "label",
+      "x": 413,
+      "y": 655
+    },
+    {
+      "id": "s-0067",
+      "face": "back",
+      "label": "1024",
+      "section_ids": [
+        "book-01-section-0067"
+      ],
+      "required": true,
+      "element_id": "symbol-s-0067",
+      "rule": "all-mapped-sections-confirmed",
+      "placement": "draft",
+      "shape": "label",
+      "x": 584,
+      "y": 511
+    },
+    {
+      "id": "s-0068",
+      "face": "back",
+      "label": "Civilizations",
+      "section_ids": [
+        "book-01-section-0068",
+        "book-01-section-0069"
+      ],
+      "required": true,
+      "element_id": "symbol-s-0068",
+      "rule": "all-mapped-sections-confirmed",
+      "placement": "draft",
+      "shape": "languages",
+      "x": 413,
+      "y": 413
+    },
+    {
+      "id": "verse-01",
+      "face": "back",
+      "label": "Mark 12:30-31",
+      "section_ids": [
+        "book-01-section-0071"
+      ],
+      "required": true,
+      "element_id": "symbol-verse-01",
+      "rule": "all-mapped-sections-confirmed",
+      "placement": "draft",
+      "shape": "scripture-arc",
+      "x": 234.5,
+      "y": 103.83,
+      "clock_hour": 11,
+      "ring": "outer",
+      "placement_note": "11 oclock, outer ring",
+      "placement_source": "Kevin annotated reverse-face screenshot; approximate screenshot-to-SVG alignment, final visual approval pending",
+      "arc_geometry": {
+        "center": [
+          413,
+          413
+        ],
+        "radius": 353.51,
+        "start_degrees": 295.71,
+        "end_degrees": 331.63
+      }
+    },
+    {
+      "id": "verse-02",
+      "face": "back",
+      "label": "Ephesians 6:10-18",
+      "section_ids": [
+        "book-01-section-0072"
+      ],
+      "required": true,
+      "element_id": "symbol-verse-02",
+      "rule": "all-mapped-sections-confirmed",
+      "placement": "draft",
+      "shape": "scripture-arc",
+      "x": 258.5,
+      "y": 145.4,
+      "clock_hour": 11,
+      "ring": "inner",
+      "placement_note": "11 oclock, inner ring",
+      "placement_source": "Kevin annotated reverse-face screenshot; approximate screenshot-to-SVG alignment, final visual approval pending",
+      "arc_geometry": {
+        "center": [
+          413,
+          413
+        ],
+        "radius": 303.58,
+        "start_degrees": 306.69,
+        "end_degrees": 342.85
+      }
+    },
+    {
+      "id": "verse-03",
+      "face": "back",
+      "label": "1 Corinthians 13:4-8",
+      "section_ids": [
+        "book-01-section-0073"
+      ],
+      "required": true,
+      "element_id": "symbol-verse-03",
+      "rule": "all-mapped-sections-confirmed",
+      "placement": "draft",
+      "shape": "scripture-arc",
+      "x": 145.4,
+      "y": 258.5,
+      "clock_hour": 10,
+      "ring": "inner",
+      "placement_note": "10 oclock, inner ring",
+      "placement_source": "Kevin annotated reverse-face screenshot; approximate screenshot-to-SVG alignment, final visual approval pending",
+      "arc_geometry": {
+        "center": [
+          413,
+          413
+        ],
+        "radius": 300.26,
+        "start_degrees": 265.71,
+        "end_degrees": 297.54
+      }
+    },
+    {
+      "id": "verse-04",
+      "face": "back",
+      "label": "Matthew 6:33",
+      "section_ids": [
+        "book-01-section-0074"
+      ],
+      "required": true,
+      "element_id": "symbol-verse-04",
+      "rule": "all-mapped-sections-confirmed",
+      "placement": "draft",
+      "shape": "scripture-arc",
+      "x": 591.5,
+      "y": 103.83,
+      "clock_hour": 1,
+      "ring": "outer",
+      "placement_note": "1 oclock, outer ring",
+      "placement_source": "Kevin annotated reverse-face screenshot; approximate screenshot-to-SVG alignment, final visual approval pending",
+      "arc_geometry": {
+        "center": [
+          413,
+          413
+        ],
+        "radius": 358.91,
+        "start_degrees": 20.33,
+        "end_degrees": 59.38
+      }
+    },
+    {
+      "id": "verse-05",
+      "face": "back",
+      "label": "Exodus 3:14",
+      "section_ids": [
+        "book-01-section-0075"
+      ],
+      "required": true,
+      "element_id": "symbol-verse-05",
+      "rule": "all-mapped-sections-confirmed",
+      "placement": "draft",
+      "shape": "scripture-arc",
+      "x": 567.5,
+      "y": 145.4,
+      "clock_hour": 1,
+      "ring": "inner",
+      "placement_note": "1 oclock, inner ring",
+      "placement_source": "Kevin annotated reverse-face screenshot; approximate screenshot-to-SVG alignment, final visual approval pending",
+      "arc_geometry": {
+        "center": [
+          413,
+          413
+        ],
+        "radius": 308.38,
+        "start_degrees": 17.0,
+        "end_degrees": 49.33
+      }
+    },
+    {
+      "id": "verse-06",
+      "face": "back",
+      "label": "Romans 10:9-11",
+      "section_ids": [
+        "book-01-section-0076"
+      ],
+      "required": true,
+      "element_id": "symbol-verse-06",
+      "rule": "all-mapped-sections-confirmed",
+      "placement": "draft",
+      "shape": "scripture-arc",
+      "x": 680.6,
+      "y": 258.5,
+      "clock_hour": 2,
+      "ring": "inner",
+      "placement_note": "2 oclock, inner ring",
+      "placement_source": "Kevin annotated reverse-face screenshot; approximate screenshot-to-SVG alignment, final visual approval pending",
+      "arc_geometry": {
+        "center": [
+          413,
+          413
+        ],
+        "radius": 313.96,
+        "start_degrees": 56.92,
+        "end_degrees": 96.27
+      }
+    },
+    {
+      "id": "verse-07",
+      "face": "back",
+      "label": "Ephesians 5:25",
+      "section_ids": [
+        "book-01-section-0077"
+      ],
+      "required": true,
+      "element_id": "symbol-verse-07",
+      "rule": "all-mapped-sections-confirmed",
+      "placement": "draft",
+      "shape": "scripture-arc",
+      "x": 680.6,
+      "y": 567.5,
+      "clock_hour": 4,
+      "ring": "inner",
+      "placement_note": "4 oclock, inner ring",
+      "placement_source": "Kevin annotated reverse-face screenshot; approximate screenshot-to-SVG alignment, final visual approval pending",
+      "arc_geometry": {
+        "center": [
+          413,
+          413
+        ],
+        "radius": 306.05,
+        "start_degrees": 105.91,
+        "end_degrees": 134.69
+      }
+    },
+    {
+      "id": "verse-08",
+      "face": "back",
+      "label": "John 15:13",
+      "section_ids": [
+        "book-01-section-0078"
+      ],
+      "required": true,
+      "element_id": "symbol-verse-08",
+      "rule": "all-mapped-sections-confirmed",
+      "placement": "draft",
+      "shape": "scripture-arc",
+      "x": 722.17,
+      "y": 591.5,
+      "clock_hour": 4,
+      "ring": "outer",
+      "placement_note": "4 oclock, outer ring",
+      "placement_source": "Kevin annotated reverse-face screenshot; approximate screenshot-to-SVG alignment, final visual approval pending",
+      "arc_geometry": {
+        "center": [
+          413,
+          413
+        ],
+        "radius": 364.86,
+        "start_degrees": 115.19,
+        "end_degrees": 142.9
+      }
+    },
+    {
+      "id": "verse-09",
+      "face": "back",
+      "label": "James 2:17",
+      "section_ids": [
+        "book-01-section-0079"
+      ],
+      "required": true,
+      "element_id": "symbol-verse-09",
+      "rule": "all-mapped-sections-confirmed",
+      "placement": "draft",
+      "shape": "scripture-arc",
+      "x": 145.4,
+      "y": 567.5,
+      "clock_hour": 8,
+      "ring": "inner",
+      "placement_note": "8 oclock, inner ring",
+      "placement_source": "Kevin clock/ring reference; arc endpoints remain draft"
+    },
+    {
+      "id": "verse-10",
+      "face": "back",
+      "label": "Isaiah 58:6-8",
+      "section_ids": [
+        "book-01-section-0080"
+      ],
+      "required": true,
+      "element_id": "symbol-verse-10",
+      "rule": "all-mapped-sections-confirmed",
+      "placement": "draft",
+      "shape": "scripture-arc",
+      "x": 103.83,
+      "y": 591.5,
+      "clock_hour": 8,
+      "ring": "outer",
+      "placement_note": "8 oclock, outer ring",
+      "placement_source": "Kevin annotated reverse-face screenshot; approximate screenshot-to-SVG alignment, final visual approval pending",
+      "arc_geometry": {
+        "center": [
+          413,
+          413
+        ],
+        "radius": 350.52,
+        "start_degrees": 217.52,
+        "end_degrees": 246.93
+      }
+    },
+    {
+      "id": "verse-11",
+      "face": "back",
+      "label": "Isaiah 41:10",
+      "section_ids": [
+        "book-01-section-0081"
+      ],
+      "required": true,
+      "element_id": "symbol-verse-11",
+      "rule": "all-mapped-sections-confirmed",
+      "placement": "draft",
+      "shape": "scripture-underline",
+      "x": 412,
+      "y": 255,
+      "placement_note": "over the palm between Standing in the Gap and the cuneiform",
+      "placement_source": "Kevin annotated reverse-face screenshot; approximate screenshot-to-SVG alignment, final visual approval pending",
+      "underline_geometry": {
+        "x1": 328.48,
+        "x2": 533.24,
+        "y": 251.1
+      }
+    },
+    {
+      "id": "verse-12",
+      "face": "back",
+      "label": "Ezekiel 22:30",
+      "section_ids": [
+        "book-01-section-0082"
+      ],
+      "required": true,
+      "element_id": "symbol-verse-12",
+      "rule": "all-mapped-sections-confirmed",
+      "placement": "draft",
+      "shape": "scripture-underline",
+      "x": 332,
+      "y": 622,
+      "placement_note": "under the Chinese character and above Nosce Te Ipsum",
+      "placement_source": "Kevin annotated reverse-face screenshot; approximate screenshot-to-SVG alignment, final visual approval pending",
+      "underline_geometry": {
+        "x1": 252.29,
+        "x2": 415.38,
+        "y": 623.71
+      }
+    },
+    {
+      "id": "verse-13",
+      "face": "back",
+      "label": "Isaiah 6:8",
+      "section_ids": [
+        "book-01-section-0083"
+      ],
+      "required": true,
+      "element_id": "symbol-verse-13",
+      "rule": "all-mapped-sections-confirmed",
+      "placement": "draft",
+      "shape": "scripture-underline",
+      "x": 497,
+      "y": 622,
+      "placement_note": "right of Ezekiel 22:30 and above Nosce Te Ipsum",
+      "placement_source": "Kevin annotated reverse-face screenshot; approximate screenshot-to-SVG alignment, final visual approval pending",
+      "underline_geometry": {
+        "x1": 446.33,
+        "x2": 558.24,
+        "y": 622.52
+      }
+    }
+  ],
+  "excluded_from_illumination": [
+    {
+      "id": "s-0003",
+      "label": "Symbols",
+      "section_ids": [
+        "book-01-section-0003"
+      ],
+      "reason": "Kevin: disregard for independent illumination; retain corpus reading"
+    },
+    {
+      "id": "s-0004",
+      "label": "Phi (Φ)",
+      "section_ids": [
+        "book-01-section-0004"
+      ],
+      "reason": "Kevin: disregard for independent illumination; retain corpus reading"
+    },
+    {
+      "id": "s-0005",
+      "label": "Touchstones",
+      "section_ids": [
+        "book-01-section-0005"
+      ],
+      "reason": "Kevin: disregard for independent illumination; retain corpus reading"
+    },
+    {
+      "id": "s-0006",
+      "label": "The Coin",
+      "section_ids": [
+        "book-01-section-0006"
+      ],
+      "reason": "Kevin: disregard for independent illumination; retain corpus reading"
+    },
+    {
+      "id": "s-0007",
+      "label": "The Circle",
+      "section_ids": [
+        "book-01-section-0007"
+      ],
+      "reason": "Kevin: disregard for independent illumination; retain corpus reading"
+    },
+    {
+      "id": "s-0014",
+      "label": "Love, Strength and Vision",
+      "section_ids": [
+        "book-01-section-0014",
+        "book-01-section-0015",
+        "book-01-section-0016",
+        "book-01-section-0017",
+        "book-01-section-0018",
+        "book-01-section-0019",
+        "book-01-section-0020",
+        "book-01-section-0021",
+        "book-01-section-0022",
+        "book-01-section-0023",
+        "book-01-section-0024",
+        "book-01-section-0025",
+        "book-01-section-0026",
+        "book-01-section-0027",
+        "book-01-section-0028",
+        "book-01-section-0029",
+        "book-01-section-0030",
+        "book-01-section-0031",
+        "book-01-section-0032",
+        "book-01-section-0033"
+      ],
+      "reason": "Kevin: disregard for independent illumination; retain corpus reading"
+    },
+    {
+      "id": "s-0055",
+      "label": "Azure Blue",
+      "section_ids": [
+        "book-01-section-0055"
+      ],
+      "reason": "Kevin: disregard for independent illumination; retain corpus reading"
+    },
+    {
+      "id": "s-0065",
+      "label": "I Am With Brothers",
+      "section_ids": [
+        "book-01-section-0065"
+      ],
+      "reason": "Kevin: disregard for independent illumination; retain corpus reading"
+    },
+    {
+      "id": "s-0070",
+      "label": "The Verses",
+      "section_ids": [
+        "book-01-section-0070",
+        "book-01-section-0071",
+        "book-01-section-0072",
+        "book-01-section-0073",
+        "book-01-section-0074",
+        "book-01-section-0075",
+        "book-01-section-0076",
+        "book-01-section-0077",
+        "book-01-section-0078",
+        "book-01-section-0079",
+        "book-01-section-0080",
+        "book-01-section-0081",
+        "book-01-section-0082",
+        "book-01-section-0083",
+        "book-01-section-0084"
+      ],
+      "reason": "Kevin: disregard for independent illumination; retain corpus reading"
+    },
+    {
+      "id": "fibonacci",
+      "label": "Fibonacci spiral",
+      "section_ids": [],
+      "reason": "Kevin: disregard for independent illumination; retain corpus reading"
+    }
+  ]
+}

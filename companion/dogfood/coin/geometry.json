@@ -1,0 +1,274 @@
+{
+  "schema_version": "1.0",
+  "source_image": "brand/assets/coin-front.png",
+  "source_image_sha256": "704352d2123432c61a6db0fdd408348f1a7b1265d58ad119af0de1b949ea139a",
+  "alignment_status": "visual alignment v0; semantic mapping review remains step 3.2",
+  "angle_origin": "north, clockwise",
+  "view_box": [
+    0,
+    0,
+    870,
+    842
+  ],
+  "center": [
+    432,
+    421
+  ],
+  "inner_radius": 296,
+  "outer_radius": 314,
+  "slot_count": 50,
+  "degrees_per_slot": 7.2,
+  "box_width_degrees": 6.0,
+  "slots": [
+    {
+      "index": 0,
+      "aspect_id": null,
+      "obscured_by": "north triangle apex"
+    },
+    {
+      "index": 1,
+      "aspect_id": "nti-31",
+      "obscured_by": null
+    },
+    {
+      "index": 2,
+      "aspect_id": "nti-32",
+      "obscured_by": null
+    },
+    {
+      "index": 3,
+      "aspect_id": "nti-33",
+      "obscured_by": null
+    },
+    {
+      "index": 4,
+      "aspect_id": "nti-34",
+      "obscured_by": null
+    },
+    {
+      "index": 5,
+      "aspect_id": "nti-35",
+      "obscured_by": null
+    },
+    {
+      "index": 6,
+      "aspect_id": null,
+      "obscured_by": "sun / compass overlay"
+    },
+    {
+      "index": 7,
+      "aspect_id": "nti-36",
+      "obscured_by": null
+    },
+    {
+      "index": 8,
+      "aspect_id": "nti-37",
+      "obscured_by": null
+    },
+    {
+      "index": 9,
+      "aspect_id": "nti-38",
+      "obscured_by": null
+    },
+    {
+      "index": 10,
+      "aspect_id": "nti-39",
+      "obscured_by": null
+    },
+    {
+      "index": 11,
+      "aspect_id": "nti-40",
+      "obscured_by": null
+    },
+    {
+      "index": 12,
+      "aspect_id": "nti-41",
+      "obscured_by": null
+    },
+    {
+      "index": 13,
+      "aspect_id": "nti-42",
+      "obscured_by": null
+    },
+    {
+      "index": 14,
+      "aspect_id": "nti-43",
+      "obscured_by": null
+    },
+    {
+      "index": 15,
+      "aspect_id": "nti-44",
+      "obscured_by": null
+    },
+    {
+      "index": 16,
+      "aspect_id": "nti-45",
+      "obscured_by": null
+    },
+    {
+      "index": 17,
+      "aspect_id": null,
+      "obscured_by": "right triangle corner"
+    },
+    {
+      "index": 18,
+      "aspect_id": "nti-01",
+      "obscured_by": null
+    },
+    {
+      "index": 19,
+      "aspect_id": "nti-02",
+      "obscured_by": null
+    },
+    {
+      "index": 20,
+      "aspect_id": "nti-03",
+      "obscured_by": null
+    },
+    {
+      "index": 21,
+      "aspect_id": "nti-04",
+      "obscured_by": null
+    },
+    {
+      "index": 22,
+      "aspect_id": "nti-05",
+      "obscured_by": null
+    },
+    {
+      "index": 23,
+      "aspect_id": "nti-06",
+      "obscured_by": null
+    },
+    {
+      "index": 24,
+      "aspect_id": "nti-07",
+      "obscured_by": null
+    },
+    {
+      "index": 25,
+      "aspect_id": "nti-08",
+      "obscured_by": null
+    },
+    {
+      "index": 26,
+      "aspect_id": "nti-09",
+      "obscured_by": null
+    },
+    {
+      "index": 27,
+      "aspect_id": "nti-10",
+      "obscured_by": null
+    },
+    {
+      "index": 28,
+      "aspect_id": "nti-11",
+      "obscured_by": null
+    },
+    {
+      "index": 29,
+      "aspect_id": "nti-12",
+      "obscured_by": null
+    },
+    {
+      "index": 30,
+      "aspect_id": "nti-13",
+      "obscured_by": null
+    },
+    {
+      "index": 31,
+      "aspect_id": "nti-14",
+      "obscured_by": null
+    },
+    {
+      "index": 32,
+      "aspect_id": "nti-15",
+      "obscured_by": null
+    },
+    {
+      "index": 33,
+      "aspect_id": null,
+      "obscured_by": "left triangle corner"
+    },
+    {
+      "index": 34,
+      "aspect_id": "nti-16",
+      "obscured_by": null
+    },
+    {
+      "index": 35,
+      "aspect_id": "nti-17",
+      "obscured_by": null
+    },
+    {
+      "index": 36,
+      "aspect_id": "nti-18",
+      "obscured_by": null
+    },
+    {
+      "index": 37,
+      "aspect_id": "nti-19",
+      "obscured_by": null
+    },
+    {
+      "index": 38,
+      "aspect_id": "nti-20",
+      "obscured_by": null
+    },
+    {
+      "index": 39,
+      "aspect_id": "nti-21",
+      "obscured_by": null
+    },
+    {
+      "index": 40,
+      "aspect_id": "nti-22",
+      "obscured_by": null
+    },
+    {
+      "index": 41,
+      "aspect_id": "nti-23",
+      "obscured_by": null
+    },
+    {
+      "index": 42,
+      "aspect_id": "nti-24",
+      "obscured_by": null
+    },
+    {
+      "index": 43,
+      "aspect_id": "nti-25",
+      "obscured_by": null
+    },
+    {
+      "index": 44,
+      "aspect_id": null,
+      "obscured_by": "stars / compass overlay"
+    },
+    {
+      "index": 45,
+      "aspect_id": "nti-26",
+      "obscured_by": null
+    },
+    {
+      "index": 46,
+      "aspect_id": "nti-27",
+      "obscured_by": null
+    },
+    {
+      "index": 47,
+      "aspect_id": "nti-28",
+      "obscured_by": null
+    },
+    {
+      "index": 48,
+      "aspect_id": "nti-29",
+      "obscured_by": null
+    },
+    {
+      "index": 49,
+      "aspect_id": "nti-30",
+      "obscured_by": null
+    }
+  ]
+}

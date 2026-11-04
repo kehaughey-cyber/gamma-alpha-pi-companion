@@ -1,0 +1,542 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Private session and NTI command input v1.0",
+  "oneOf": [
+    {
+      "type": "object",
+      "properties": {
+        "action": {
+          "type": "string",
+          "const": "session.open"
+        },
+        "command_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "expected_revision": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "producer": {
+          "type": "string",
+          "enum": [
+            "claude-code",
+            "codex",
+            "manual"
+          ]
+        },
+        "time_budget_minutes": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "focus_aspect_id": {
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "string",
+              "pattern": "^nti-(0[1-9]|[1-3][0-9]|4[0-5])$"
+            }
+          ]
+        }
+      },
+      "required": [
+        "action",
+        "command_id",
+        "expected_revision",
+        "producer",
+        "time_budget_minutes"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "action": {
+          "type": "string",
+          "const": "session.resume"
+        },
+        "command_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "expected_revision": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "producer": {
+          "type": "string",
+          "enum": [
+            "claude-code",
+            "codex",
+            "manual"
+          ]
+        },
+        "session_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "focus_aspect_id": {
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "string",
+              "pattern": "^nti-(0[1-9]|[1-3][0-9]|4[0-5])$"
+            }
+          ]
+        }
+      },
+      "required": [
+        "action",
+        "command_id",
+        "expected_revision",
+        "producer",
+        "session_id"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "action": {
+          "type": "string",
+          "const": "session.close"
+        },
+        "command_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "expected_revision": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "producer": {
+          "type": "string",
+          "enum": [
+            "claude-code",
+            "codex",
+            "manual"
+          ]
+        },
+        "session_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "outcome": {
+          "type": "string",
+          "enum": [
+            "completed",
+            "interrupted"
+          ]
+        }
+      },
+      "required": [
+        "action",
+        "command_id",
+        "expected_revision",
+        "producer",
+        "session_id",
+        "outcome"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "action": {
+          "type": "string",
+          "const": "assessment.save"
+        },
+        "command_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "expected_revision": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "producer": {
+          "type": "string",
+          "enum": [
+            "claude-code",
+            "codex",
+            "manual"
+          ]
+        },
+        "session_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "aspect_id": {
+          "type": "string",
+          "pattern": "^nti-(0[1-9]|[1-3][0-9]|4[0-5])$"
+        },
+        "question": {
+          "type": "integer",
+          "const": 1
+        },
+        "rating": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 10
+        },
+        "answer": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "action",
+        "command_id",
+        "expected_revision",
+        "producer",
+        "session_id",
+        "aspect_id",
+        "question",
+        "rating",
+        "answer"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "action": {
+          "type": "string",
+          "const": "assessment.save"
+        },
+        "command_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "expected_revision": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "producer": {
+          "type": "string",
+          "enum": [
+            "claude-code",
+            "codex",
+            "manual"
+          ]
+        },
+        "session_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "aspect_id": {
+          "type": "string",
+          "pattern": "^nti-(0[1-9]|[1-3][0-9]|4[0-5])$"
+        },
+        "question": {
+          "type": "integer",
+          "const": 2
+        },
+        "rating": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 10
+        },
+        "answer": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "action",
+        "command_id",
+        "expected_revision",
+        "producer",
+        "session_id",
+        "aspect_id",
+        "question",
+        "rating",
+        "answer"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "action": {
+          "type": "string",
+          "const": "assessment.save"
+        },
+        "command_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "expected_revision": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "producer": {
+          "type": "string",
+          "enum": [
+            "claude-code",
+            "codex",
+            "manual"
+          ]
+        },
+        "session_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "aspect_id": {
+          "type": "string",
+          "pattern": "^nti-(0[1-9]|[1-3][0-9]|4[0-5])$"
+        },
+        "question": {
+          "type": "integer",
+          "const": 3
+        },
+        "rating": {
+          "type": "null"
+        },
+        "answer": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "action",
+        "command_id",
+        "expected_revision",
+        "producer",
+        "session_id",
+        "aspect_id",
+        "question",
+        "answer"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "action": {
+          "type": "string",
+          "const": "discovery.confirm"
+        },
+        "command_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "expected_revision": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "producer": {
+          "type": "string",
+          "enum": [
+            "claude-code",
+            "codex",
+            "manual"
+          ]
+        },
+        "session_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "aspect_id": {
+          "type": "string",
+          "pattern": "^nti-(0[1-9]|[1-3][0-9]|4[0-5])$"
+        },
+        "confirmed": {
+          "type": "boolean",
+          "const": true
+        },
+        "confirmation": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "action",
+        "command_id",
+        "expected_revision",
+        "producer",
+        "session_id",
+        "aspect_id",
+        "confirmed",
+        "confirmation"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "action": {
+          "type": "string",
+          "const": "corpus.checkpoint"
+        },
+        "command_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "expected_revision": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "producer": {
+          "type": "string",
+          "enum": [
+            "codex",
+            "claude-code",
+            "manual"
+          ]
+        },
+        "session_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "section_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "stage": {
+          "type": "string",
+          "enum": [
+            "reading",
+            "reflection"
+          ]
+        },
+        "text": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_hash": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        }
+      },
+      "required": [
+        "action",
+        "command_id",
+        "expected_revision",
+        "producer",
+        "session_id",
+        "section_id",
+        "stage",
+        "text",
+        "source_hash"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "action": {
+          "type": "string",
+          "const": "corpus.complete"
+        },
+        "command_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "expected_revision": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "producer": {
+          "type": "string",
+          "enum": [
+            "codex",
+            "claude-code",
+            "manual"
+          ]
+        },
+        "session_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "section_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_hash": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "confirmed": {
+          "type": "boolean",
+          "const": true
+        },
+        "confirmation": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "action",
+        "command_id",
+        "expected_revision",
+        "producer",
+        "session_id",
+        "section_id",
+        "source_hash",
+        "confirmed",
+        "confirmation"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "action": {
+          "type": "string",
+          "const": "corpus.authorize"
+        },
+        "command_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "expected_revision": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "producer": {
+          "type": "string",
+          "enum": [
+            "codex",
+            "claude-code",
+            "manual"
+          ]
+        },
+        "session_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "confirmed": {
+          "type": "boolean",
+          "const": true
+        },
+        "basis": {
+          "type": "string",
+          "enum": [
+            "own-big-brother",
+            "alpha-author"
+          ]
+        },
+        "declaration": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "action",
+        "command_id",
+        "expected_revision",
+        "producer",
+        "session_id",
+        "confirmed",
+        "basis",
+        "declaration"
+      ],
+      "additionalProperties": false
+    }
+  ]
+}

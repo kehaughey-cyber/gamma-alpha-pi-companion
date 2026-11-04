@@ -1,0 +1,188 @@
+<svg viewBox="0 0 870 842">
+  <g id="symbol-s-0008" data-face="front">
+    <polygon points="435,110 156,587 714,587" />
+  </g>
+  <g id="symbol-s-0009" data-face="front">
+    <text x="435" y="177">F</text>
+    <text x="201" y="575">S</text>
+    <text x="665" y="575">B</text>
+  </g>
+  <g id="symbol-s-0015" data-face="front">
+    <text x="435" y="574">Love</text>
+  </g>
+  <g id="symbol-s-0022" data-face="front">
+    <text x="291" y="370">Strength</text>
+  </g>
+  <g id="symbol-s-0028" data-face="front">
+    <text x="572" y="370">Vision</text>
+  </g>
+  <g id="symbol-s-0034" data-face="front">
+    <path d="M370 338 H490 L454 399 V448 L482 490 H378 L407 448 V399 Z" />
+  </g>
+  <g id="symbol-s-0035" data-face="front">
+    <path d="M430 522 V631 M407 646 L430 631 L454 646 L430 689 Z" />
+  </g>
+  <g id="symbol-s-0036" data-face="front">
+    <path d="M407 646 L430 631 L454 646 L430 689 Z" />
+  </g>
+  <g id="symbol-s-0037" data-face="front">
+    <path d="M419 609 H441 V631 L430 640 L419 631 Z" />
+  </g>
+  <g id="symbol-s-0038" data-face="front">
+    <path d="M423 520 V609 H437 V520 Z" />
+  </g>
+  <g id="symbol-s-0039" data-face="front">
+    <path d="M363 325 H498 V341 H363 Z M369 325 L430 194 L492 325 M430 194 V325" />
+  </g>
+  <g id="symbol-s-0040" data-face="front">
+    <line x1="520.0" y1="421.0" x2="590.0" y2="421.0" />
+    <line x1="517.1" y1="443.0" x2="584.7" y2="461.1" />
+    <line x1="508.6" y1="463.5" x2="569.2" y2="498.5" />
+    <line x1="495.1" y1="481.1" x2="544.6" y2="530.6" />
+    <line x1="477.5" y1="494.6" x2="512.5" y2="555.2" />
+    <line x1="457.0" y1="503.1" x2="475.1" y2="570.7" />
+    <line x1="435.0" y1="506.0" x2="435.0" y2="576.0" />
+    <line x1="413.0" y1="503.1" x2="394.9" y2="570.7" />
+    <line x1="392.5" y1="494.6" x2="357.5" y2="555.2" />
+    <line x1="374.9" y1="481.1" x2="325.4" y2="530.6" />
+    <line x1="361.4" y1="463.5" x2="300.8" y2="498.5" />
+    <line x1="352.9" y1="443.0" x2="285.3" y2="461.1" />
+    <line x1="350.0" y1="421.0" x2="280.0" y2="421.0" />
+    <line x1="352.9" y1="399.0" x2="285.3" y2="380.9" />
+    <line x1="361.4" y1="378.5" x2="300.8" y2="343.5" />
+    <line x1="374.9" y1="360.9" x2="325.4" y2="311.4" />
+    <line x1="392.5" y1="347.4" x2="357.5" y2="286.8" />
+    <line x1="413.0" y1="338.9" x2="394.9" y2="271.3" />
+    <line x1="435.0" y1="336.0" x2="435.0" y2="266.0" />
+    <line x1="457.0" y1="338.9" x2="475.1" y2="271.3" />
+    <line x1="477.5" y1="347.4" x2="512.5" y2="286.8" />
+    <line x1="495.1" y1="360.9" x2="544.6" y2="311.4" />
+    <line x1="508.6" y1="378.5" x2="569.2" y2="343.5" />
+    <line x1="517.1" y1="399.0" x2="584.7" y2="380.9" />
+  </g>
+  <g id="symbol-s-0041" data-face="front">
+    <path d="M 775.0 421.0 q 5,-20 20,-10 q 20,-12 30,10 Z" />
+    <path d="M 726.8 601.0 q 5,-20 20,-10 q 20,-12 30,10 Z" />
+    <path d="M 595.0 732.8 q 5,-20 20,-10 q 20,-12 30,10 Z" />
+    <path d="M 415.0 781.0 q 5,-20 20,-10 q 20,-12 30,10 Z" />
+    <path d="M 235.0 732.8 q 5,-20 20,-10 q 20,-12 30,10 Z" />
+    <path d="M 103.2 601.0 q 5,-20 20,-10 q 20,-12 30,10 Z" />
+    <path d="M 55.0 421.0 q 5,-20 20,-10 q 20,-12 30,10 Z" />
+    <path d="M 103.2 241.0 q 5,-20 20,-10 q 20,-12 30,10 Z" />
+    <path d="M 235.0 109.2 q 5,-20 20,-10 q 20,-12 30,10 Z" />
+    <path d="M 415.0 61.0 q 5,-20 20,-10 q 20,-12 30,10 Z" />
+    <path d="M 595.0 109.2 q 5,-20 20,-10 q 20,-12 30,10 Z" />
+    <path d="M 726.8 241.0 q 5,-20 20,-10 q 20,-12 30,10 Z" />
+  </g>
+  <g id="symbol-s-0042" data-face="front">
+    <circle cx="435" cy="421" r="300" />
+  </g>
+  <g id="symbol-s-0043" data-face="front">
+    <circle cx="687" cy="155" r="37" />
+    <path d="M192 637 C138 638 140 706 192 709 C157 685 157 661 192 637" />
+  </g>
+  <g id="symbol-s-0044" data-face="front">
+    <circle cx="687" cy="155" r="37" />
+  </g>
+  <g id="symbol-s-0045" data-face="front">
+    <text x="103" y="276">✿</text>
+    <text x="687" y="157">☀</text>
+    <text x="768" y="490">♧</text>
+    <text x="282" y="738">❄</text>
+  </g>
+  <g id="symbol-s-0051" data-face="front">
+    <path d="M93 421 H775 M145 316 L725 526 M145 526 L725 316" />
+  </g>
+  <g id="symbol-s-0052" data-face="front">
+    <path d="M435 35 L418 85 H451 Z M435 802 L418 752 H451 Z M35 421 L85 405 V437 Z M825 421 L775 405 V437 Z" />
+  </g>
+  <g id="symbol-s-0053" data-face="front">
+    <path d="M435 36 L445 62 L472 64 L451 82 L457 108 L435 93 L412 108 L418 82 L397 64 L424 62 Z M164 153 L215 167 L235 194 L260 219 L255 255 L309 273 L326 241" />
+  </g>
+  <g id="symbol-s-0054" data-face="front" />
+  <g id="symbol-s-0056" data-face="front">
+    <circle cx="540.0" cy="421.0" r="105" />
+    <circle cx="487.5" cy="511.9" r="105" />
+    <circle cx="382.5" cy="511.9" r="105" />
+    <circle cx="330.0" cy="421.0" r="105" />
+    <circle cx="382.5" cy="330.1" r="105" />
+    <circle cx="487.5" cy="330.1" r="105" />
+  </g>
+  <g id="symbol-s-0057" data-face="back">
+    <path d="M334 435 Q259 388 268 318 L319 226 L362 162 Q381 150 391 181 L372 248 L414 175 Q433 159 441 185 L416 267 L459 209 Q478 200 481 226 L450 300 L489 254 Q511 245 515 274 L494 332 Q540 363 521 408 L459 487 Q456 535 416 553 Q381 554 375 512 Z" />
+  </g>
+  <g id="symbol-s-0058" data-face="back">
+    <text x="413" y="340">Standing in the Gap</text>
+  </g>
+  <g id="symbol-s-0059" data-face="back">
+    <text x="413" y="60">God</text>
+  </g>
+  <g id="symbol-s-0060" data-face="back">
+    <text x="63" y="410" transform="rotate(-90 63 410)">Self</text>
+  </g>
+  <g id="symbol-s-0061" data-face="back">
+    <text x="765" y="408" transform="rotate(-90 765 408)">Family</text>
+  </g>
+  <g id="symbol-s-0062" data-face="back">
+    <text x="413" y="753">Community</text>
+  </g>
+  <g id="symbol-s-0063" data-face="back">
+    <text x="413" y="111">I AM</text>
+  </g>
+  <g id="symbol-s-0064" data-face="back">
+    <text x="413" y="701">With Brothers</text>
+  </g>
+  <g id="symbol-s-0066" data-face="back">
+    <text x="413" y="655">Nosce Te Ipsum</text>
+  </g>
+  <g id="symbol-s-0067" data-face="back">
+    <text x="584" y="511">1024</text>
+  </g>
+  <g id="symbol-s-0068" data-face="back">
+    <text x="211" y="310">Adam</text>
+    <text x="612" y="375">Hombre</text>
+    <text x="598" y="474">мужчина</text>
+    <text x="285" y="568">夫</text>
+    <text x="250" y="244">वीर</text>
+    <text x="532" y="560">رجل</text>
+  </g>
+  <g id="symbol-verse-01" data-face="back">
+    <path stroke-width="15" stroke-linecap="round" opacity="0.65" d="M94.49 259.64 A353.51 353.51 0 0 1 245.05 101.93" />
+  </g>
+  <g id="symbol-verse-02" data-face="back">
+    <path stroke-width="15" stroke-linecap="round" opacity="0.65" d="M169.57 231.62 A303.58 303.58 0 0 1 323.47 122.92" />
+  </g>
+  <g id="symbol-verse-03" data-face="back">
+    <path stroke-width="15" stroke-linecap="round" opacity="0.65" d="M113.59 435.49 A300.26 300.26 0 0 1 146.76 274.19" />
+  </g>
+  <g id="symbol-verse-04" data-face="back">
+    <path stroke-width="15" stroke-linecap="round" opacity="0.65" d="M537.69 76.45 A358.91 358.91 0 0 1 721.88 230.22" />
+  </g>
+  <g id="symbol-verse-05" data-face="back">
+    <path stroke-width="15" stroke-linecap="round" opacity="0.65" d="M503.18 118.10 A308.38 308.38 0 0 1 646.88 212.01" />
+  </g>
+  <g id="symbol-verse-06" data-face="back">
+    <path stroke-width="15" stroke-linecap="round" opacity="0.65" d="M676.08 241.64 A313.96 313.96 0 0 1 725.09 447.28" />
+  </g>
+  <g id="symbol-verse-07" data-face="back">
+    <path stroke-width="15" stroke-linecap="round" opacity="0.65" d="M707.32 496.92 A306.05 306.05 0 0 1 630.57 628.24" />
+  </g>
+  <g id="symbol-verse-08" data-face="back">
+    <path stroke-width="15" stroke-linecap="round" opacity="0.65" d="M743.16 568.30 A364.86 364.86 0 0 1 633.11 703.99" />
+  </g>
+  <g id="symbol-verse-09" data-face="back">
+    <path stroke-width="17" opacity="0.65" d="M187.01 623.74 A309 309 0 0 1 117.50 503.34" />
+  </g>
+  <g id="symbol-verse-10" data-face="back">
+    <path stroke-width="15" stroke-linecap="round" opacity="0.65" d="M199.51 691.01 A350.52 350.52 0 0 1 90.51 550.36" />
+  </g>
+  <g id="symbol-verse-11" data-face="back">
+    <path stroke-width="9" stroke-linecap="round" d="M328.48 251.10 H533.24" />
+  </g>
+  <g id="symbol-verse-12" data-face="back">
+    <path stroke-width="9" stroke-linecap="round" d="M252.29 623.71 H415.38" />
+  </g>
+  <g id="symbol-verse-13" data-face="back">
+    <path stroke-width="9" stroke-linecap="round" d="M446.33 622.52 H558.24" />
+  </g>
+</svg>

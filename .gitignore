@@ -1,0 +1,27 @@
+# OS junk
+.DS_Store
+__MACOSX/
+Thumbs.db
+desktop.ini
+~$*
+*.tmp
+
+# Python
+__pycache__/
+*.pyc
+/.venv/
+
+# YOUR PRIVATE WALK — never commit. Your words live on your machine and stay there.
+# The companion saves your state under its state directory (this default, or an external
+# GAP_STATE_DIR outside this folder). These rules keep any of it from being committed.
+/companion/dogfood/state/
+/companion/dogfood/test-output/
+**/pending/
+**/iam/
+**/handoff/
+**/*.jsonl
+
+# Local scratch
+scratch/
+tmp/
+*.log

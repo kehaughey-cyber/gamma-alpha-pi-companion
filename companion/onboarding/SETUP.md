@@ -39,11 +39,13 @@ in the folder you made; it is not touching the rest of your computer.
 
 ## When you come back later
 
-You do not start over. Open Claude Code in the same folder and send:
+You do not start over, and you do not need to remember any instructions. Open Claude Code in
+the same folder and type:
 
-> Read companion/dogfood/adapters/claude-code.md and resume my GAP Companion session.
+> /walk
 
-It picks the walk up where you left off.
+Start typing `/` and it shows up in the menu — pick it. It picks your walk up right where you
+left off. (The very first time, use the one paste above; after that, `/walk` is all you need.)
 
 ## A note on what stays where
 

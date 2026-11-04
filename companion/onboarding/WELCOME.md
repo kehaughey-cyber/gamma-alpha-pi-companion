@@ -25,9 +25,9 @@ form. Say as much or as little as you want. Then it walks you through the first 
 the corpus, one step at a time. Answer from instinct. There are no right answers, only
 honest ones, and only you know which is which.
 
-At each step you choose: **keep walking**, or **pause and rest**. Pausing is never the
-lesser choice, and the companion will never push you to go on. Stop whenever you want;
-your place is saved and you pick back up where you left off.
+At each step you choose: **keep walking**, or **seal and rest for now**. Sealing saves the
+step you just finished, so resting never loses ground — and the companion will never push
+you to go on. Stop whenever you want; you pick back up where you left off.
 
 ## Your privacy
 

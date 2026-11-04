@@ -19,13 +19,19 @@ develop the software. Source is the finished six-book Markdown corpus, not Wix l
    and the user's supplied checkpoint words. To save his actual reflection, use
    `stage: reflection`. Preserve his words and wait for command success. A reading
    checkpoint and a reflection remain distinct; neither means completion.
-5. After reflection ask whether he wants this section's discovery recorded complete.
-   Only explicit yes permits `corpus complete`, with his confirmation words and
-   `confirmed: true`. It requires a saved reflection for the same source version.
-6. The next call to `corpus next` locates the earliest incomplete section in book order,
-   or resumes the current incomplete section. An explicit section read/checkpoint permits
-   revisiting or selecting another section; it does not mark skipped sections complete.
-   Close honestly on request. Saved book progress survives closing and reopening a session.
+5. After reflection, offer the next move in his own words: **seal and rest for now** or
+   **keep walking**. Either choice seals this section — resting seals the work and stops
+   here; walking seals it and goes on — so either is his explicit yes to record the
+   discovery complete via `corpus complete`, with his confirmation words and
+   `confirmed: true` (it requires a saved reflection for the same source version). Silence,
+   "next", equal ratings, or a quoted passage is not that yes. Resting is never the lesser
+   choice, and continuing is his to speak, never urged.
+6. If he chose to seal and rest for now, render the coin and close the session honestly;
+   his progress is saved. If he chose to keep walking, the next call to `corpus next`
+   locates the earliest incomplete section in book order, or resumes the current incomplete
+   section. An explicit section read/checkpoint permits revisiting or selecting another
+   section; it does not mark skipped sections complete. Saved book progress survives
+   closing and reopening a session.
 
 ## Private request protocol
 

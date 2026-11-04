@@ -27,7 +27,7 @@ PROVIDERS = ("claude-code", "codex")
 DEFAULT_OPERATING_RULES = (
     "Present each section's full content faithfully before synthesizing; trim repetition, never depth.",
     "Reflect each answer back at depth, tying the man's own threads together.",
-    "Offer the between-sections choice as exactly Keep walking / Pause and rest; pausing is never lesser; never pressure.",
+    "Offer the between-sections choice in his words as Seal and rest for now / Keep walking; resting seals the work and is never lesser; never pressure.",
     "Capture every honestly-reached I AM into the private I AM file, his words only.",
     "Meet the man where he is on the spectrum (building, not only recovery).",
     "Human-only boundaries and crisis handoff always take precedence.",

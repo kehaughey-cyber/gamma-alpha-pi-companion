@@ -47,6 +47,24 @@ the same folder and type:
 Start typing `/` and it shows up in the menu — pick it. It picks your walk up right where you
 left off. (The very first time, use the one paste above; after that, `/walk` is all you need.)
 
+## Using it on your phone (by voice)
+
+The walk runs on your computer, but you can drive it from your phone by voice — it is how
+Kevin uses it. The computer does the work; the phone is just a window into it.
+
+1. On your computer, keep it awake with Claude open to your session (the one you start with
+   `/walk`).
+2. In Claude, open the menu at the top — the one showing **This computer**, your folder, and
+   the branch — and switch on **Remote Control**.
+3. On your phone, open the Claude app, signed in to the same account. Your computer's session
+   shows up — open it.
+4. Tap the **microphone** to talk instead of typing. When it finishes, tap the **speaker** to
+   hear the next part read back.
+
+Your computer has to stay on and Claude has to stay open for the phone to find it. If the
+phone cannot see the session, check that Claude is still open on the computer and Remote
+Control is still on. Reading and typing at the computer works just as well — do what fits you.
+
 ## A note on what stays where
 
 Everything you say in a session is saved **on your computer**, in that folder, and is not

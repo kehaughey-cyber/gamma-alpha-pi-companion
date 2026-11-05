@@ -5,9 +5,11 @@ Read this once before your first session. It is short on purpose.
 ## What this is
 
 A companion that walks you through a body of work one man wrote over a lifetime —
-work meant to keep men off a cliff he has stood near himself. It is not an app to
-impress you and not a chatbot to pass the time. It asks you questions. You answer them
-honestly. The honesty is what moves you. That is the whole machine.
+work meant to keep men off a cliff he has stood near himself. Get to the mountaintop and
+know what to do when you get there. In the valley, the meadow, or the mountaintop, know what
+you serve, who you are, and what you want. It is not an app to impress you and not a chatbot
+to pass the time. It asks you questions. You answer them honestly. The honesty is what moves
+you. That is the whole machine.
 
 ## What it is not
 
@@ -28,6 +30,13 @@ honest ones, and only you know which is which.
 At each step you choose: **keep walking**, or **seal and rest for now**. Sealing saves the
 step you just finished, so resting never loses ground — and the companion will never push
 you to go on. Stop whenever you want; you pick back up where you left off.
+
+## You can walk it by voice
+
+If you would rather talk than type, you can. Kevin runs it from his phone by voice — talk
+into it, listen as it reads back. The walk still runs on your computer; the phone is just a
+window into it. `SETUP.md` has the few steps. Reading and typing at a computer works just as
+well — do what fits you.
 
 ## Your privacy
 

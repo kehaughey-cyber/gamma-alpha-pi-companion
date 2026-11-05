@@ -5,11 +5,11 @@ Read this once before your first session. It is short on purpose.
 ## What this is
 
 A companion that walks you through a body of work one man wrote over a lifetime —
-work meant to keep men off a cliff he has stood near himself. Get to the mountaintop and
-know what to do when you get there. In the valley, the meadow, or the mountaintop, know what
-you serve, who you are, and what you want. It is not an app to impress you and not a chatbot
-to pass the time. It asks you questions. You answer them honestly. The honesty is what moves
-you. That is the whole machine.
+work meant to keep men off a cliff he has stood near himself. Get to the mountain top and
+know what to do when they get there. If you are in the valley, the meadow or the mountaintop;
+know what you serve, who you are and what you want. It is not an app to impress you and not a
+chatbot to pass the time. It asks you questions. You answer them honestly. The honesty is
+what moves you. That is the whole machine.
 
 ## What it is not
 

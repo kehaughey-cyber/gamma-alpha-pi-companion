@@ -22,13 +22,15 @@ schema. Writes require an active session, revision, command UUID, and actual pro
 The source hash must match the section returned by `read`. Reading is read-only;
 checkpointing persists reading/reflection separately; completion requires a reflection
 and the user's explicit confirmation. Exact retries produce no duplicate event.
-`next` resumes an incomplete checkpoint, otherwise finds the first missing section.
-All six books complete returns `section: null`. Big Brother access requires an explicit
-human authorization declaration, independently of all other progress.
+`next` resumes an incomplete checkpoint, otherwise finds the first missing section on
+the four-book main walk (Coin, Brother, Field Manual, Nosce Te Ipsum). Completing that
+main walk returns `section: null`. Book of the Father is elective and is not auto-advanced
+as step 5. Big Brother access requires an explicit human authorization declaration,
+independently of all other progress.
 
 ## Section identity and source updates
 
-`content/sections.json` has 516 sections across the six books. It indexes ATX headings
+`content/sections.json` indexes the six corpus books. The main walk uses the first four. It indexes ATX headings
 outside fenced code, including structural headings. Each excerpt ends before the next
 heading; nested heading paths disambiguate repeated labels. IDs are permanently assigned
 manifest identities, not slugs regenerated from headings. Line/excerpt references and

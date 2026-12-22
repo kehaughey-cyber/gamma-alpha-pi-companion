@@ -23,7 +23,7 @@ def validate_request(request):
 def _next_question(segment):
     if segment["discovery"] is not None:
         return None
-    return next((q for q in range(1, 4) if segment["answers"][f"q{q}_ref"] is None), None)
+    return next((q for q in range(1, 6) if segment["answers"][f"q{q}_ref"] is None), None)
 
 
 def _segment(state, aspect_id):
@@ -127,12 +127,14 @@ def _build(request, state, stamp, store=None):
                 segment["answers"][f"q{question}_ref"] = record_id
                 if question in (1, 2):
                     segment["current" if question == 1 else "desired"] = request["rating"]
+                elif "rating" in request and request["rating"] is not None:
+                    raise StorageError("Only Q1 and Q2 take a rating")
                 records.append({**descriptor, "markdown": request["answer"]})
                 payload["question"] = question
                 event_type = "assessment_saved"
             else:
                 if any(ref is None for ref in segment["answers"].values()):
-                    raise StorageError("Discovery requires saved Q1, Q2, and Q3 before confirmation")
+                    raise StorageError("Discovery requires saved Q1 through Q5 before confirmation")
                 # validate_request requires the literal boolean true and user words.
                 segment["discovery"] = {"completed_at": stamp, "confirmation_record_id": record_id}
                 records.append({**descriptor, "markdown": request["confirmation"]})

@@ -147,7 +147,7 @@ def render_document(projection, demo=False):
         "@@SYMBOL_COUNT@@": str(sum(symbol_flags.values())),
         "@@SYMBOL_TOTAL@@": str(len(symbol_flags)),
         "@@MAP_STATUS@@": ('Reviewed mapping' if projection['symbol_map_approved'] else
-                           'Draft mapping · Kevin’s review pending · unresolved elements stay unlit'),
+                           'Approved section mapping · pixel placement draft · unresolved elements stay unlit'),
         "@@FULL_CLASS@@": 'full-discovery' if projection['full_discovery'] else '',
         "@@BOXES@@": "\n".join(paths), "@@METERS@@": "\n".join(meters),
         "@@GROUPS@@": "\n".join(groups), "@@COUNT@@": str(discovered),

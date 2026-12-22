@@ -134,7 +134,7 @@ def _unique_ids(items, path):
 def _record_references(value):
     if isinstance(value, dict):
         for key, item in value.items():
-            if (key.endswith("_record_id") or key in {"record_id", "q1_ref", "q2_ref", "q3_ref"}) and item is not None:
+            if (key.endswith("_record_id") or key in {"record_id", "q1_ref", "q2_ref", "q3_ref", "q4_ref", "q5_ref"}) and item is not None:
                 yield item
             elif key.endswith("_record_ids"):
                 yield from item
@@ -145,7 +145,20 @@ def _record_references(value):
             yield from _record_references(item)
 
 
+def _migrate_legacy_answers(state):
+    """Accept pre-Q4/Q5 snapshots so existing private instances still load."""
+    if not isinstance(state, dict) or not isinstance(state.get("segments"), list):
+        return state
+    for segment in state["segments"]:
+        answers = segment.get("answers") if isinstance(segment, dict) else None
+        if isinstance(answers, dict):
+            answers.setdefault("q4_ref", None)
+            answers.setdefault("q5_ref", None)
+    return state
+
+
 def validate_state(state):
+    state = _migrate_legacy_answers(state)
     _validate_schema(state, "state.schema.json")
     aspects = load_catalog()["aspects"]
     if [s["id"] for s in state["segments"]] != [a["id"] for a in aspects]:
@@ -169,8 +182,12 @@ def validate_state(state):
         for question, rating in (("q1_ref", "current"), ("q2_ref", "desired")):
             if (segment["answers"][question] is None) != (segment[rating] is None):
                 _fail("$.segments", "rating and answer reference disagree")
-        if segment["discovery"] is not None and any(ref is None for ref in segment["answers"].values()):
-            _fail("$.segments", "discovery requires Q1/Q2/Q3 references")
+        answers = segment["answers"]
+        if segment["discovery"] is not None:
+            legacy = answers.get("q4_ref") is None and answers.get("q5_ref") is None
+            required = ("q1_ref", "q2_ref", "q3_ref") if legacy else ("q1_ref", "q2_ref", "q3_ref", "q4_ref", "q5_ref")
+            if any(answers[key] is None for key in required):
+                _fail("$.segments", "discovery requires the saved NTI answers before confirmation")
         if segment["achievement"] is not None and segment["discovery"] is None:
             _fail("$.segments", "achievement requires a separate discovery record")
         if segment["achievement"] is not None and (segment["achievement"]["confirmation_record_id"]
@@ -248,7 +265,8 @@ def new_state():
                     "guide_method_authorized_at": None},
         "active_session": None, "progression": {"section_id": None, "checkpoint_record_id": None},
         "segments": [{"id": aspect["id"], "current": None, "desired": None,
-                      "answers": {"q1_ref": None, "q2_ref": None, "q3_ref": None},
+                      "answers": {"q1_ref": None, "q2_ref": None, "q3_ref": None,
+                                  "q4_ref": None, "q5_ref": None},
                       "discovery": None, "achievement": None}
                      for aspect in load_catalog()["aspects"]],
         "section_completions": {}, "symbol_progress": {}, "goals": [], "commitments": [],

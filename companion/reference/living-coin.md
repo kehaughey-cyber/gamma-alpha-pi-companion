@@ -24,34 +24,38 @@ the circle is still complete. The 45 visible segments carry the assessment.
 ## The 45 visible segments
 
 Three tenets, five constituents each, three sub-components each. A brother assesses each
-sub-component with the three NTI questions (current state / desired state / life at goal).
-Progression within a constituent is foundational-first (sub-components 1 and 2 before 3);
-across constituents and tenets a man moves freely, the way real men grow.
+sub-component with the NTI ladder and questions (current state / desired state / life at
+goal / what closes the distance / one next action). Nosce Te Ipsum says: if one domain is
+where the real distance sits, start there. Do not require foundational-first order inside
+a constituent. Across constituents and tenets a man moves freely, the way real men grow.
+Corpus-section sealing records that he walked a passage. NTI 45-aspect discovery records
+that he completed a trait assessment. The two stay separate.
 
-**LOVE** — how a man gives and receives at every level of his life.
-- **God** — the vertical relationship, the source from which horizontal love flows.
-- **Self** — how a man stewards the life he was given; you cannot love others well otherwise.
-- **Family** — presence, provision, protection, investment in their flourishing.
-- **Community** — love extended outward past the household.
-- **Creation** — stewardship of the world entrusted to his care.
+**LOVE**: how a man gives and receives at every level of his life.
+- **God**: the vertical relationship, the source from which horizontal love flows.
+- **Self**: how a man stewards the life he was given; you cannot love others well otherwise.
+- **Family**: presence, provision, protection, investment in their flourishing.
+- **Community**: love extended outward past the household.
+- **Creation**: stewardship of the world entrusted to his care.
 
-**STRENGTH** — a man's developed capability across every domain.
-- **Physical** — the first domain of discipline; intentionality, not athleticism.
-- **Mental** — clarity, discernment, strategic capacity.
-- **Emotional** — mastery of feeling, not suppression; relational capacity.
-- **Spiritual** — purpose, transcendence, the anchoring vertical relationship.
-- **Financial** — provision, stewardship, generational legacy.
+**STRENGTH**: a man's developed capability across every domain.
+- **Physical**: the first domain of discipline; intentionality, not athleticism.
+- **Mental**: clarity, discernment, strategic capacity.
+- **Emotional**: mastery of feeling, not suppression; relational capacity.
+- **Spiritual**: purpose, transcendence, the anchoring vertical relationship.
+- **Financial**: provision, stewardship, generational legacy.
 
-**VISION** — a man's clarity about where he is going and why.
-- **Personal** — his own life, goals, and the alignment of daily action to aspiration.
-- **Faith** — how faith guides his direction.
-- **Family** — where his family is going and what he is doing to get them there.
-- **Community** — his responsibility beyond his own household.
-- **Creative** — the creative contribution God placed in him.
+**VISION**: a man's clarity about where he is going and why.
+- **Personal**: his own life, goals, and the alignment of daily action to aspiration.
+- **Faith**: how faith guides his direction.
+- **Family**: where his family is going and what he is doing to get them there.
+- **Community**: his responsibility beyond his own household.
+- **Creative**: the creative contribution God placed in him.
 
 The three sub-components under each subject are named in full in the fillable instrument,
-`operations/instruments/self-assessment.md` (all 45, e.g. Love→God→{Seek God First, Obey His
-Commands, Constant Communication}). That file is the assessment; this is the map.
+`operations/instruments/self-assessment.md` (all 45, e.g. Love, God: Seek God First, Obey His
+Commandments, Constant Communion). Those names follow the Nosce Te Ipsum corpus headings.
+That file is the assessment; this is the map.
 
 ## The coin's four meanings
 
@@ -67,14 +71,14 @@ and leave it floating; always land it in the brother's life.
 The full one-line key for every element on both faces is `coin-symbols.md`. A few load-bearing
 ones:
 
-- **Triangle and hourglass** — the three tenets (Love at the base, Strength and Vision at
+- **Triangle and hourglass**: the three tenets (Love at the base, Strength and Vision at
   the sides) around the hourglass of time; what a man builds in the three is what remains.
-- **Compass rose and north star** — external orientation on the coin, internal orientation
+- **Compass rose and north star**: external orientation on the coin, internal orientation
   built through Nosce Te Ipsum (values/principles, and Vision as the fixed point).
-- **The languages of the world** — man in every tongue; the call is universal, the path worn.
-- **Ezekiel 22:30 / Isaiah 6:8** — "I looked for someone to stand in the gap" / "Here am I,
+- **The languages of the world**: man in every tongue; the call is universal, the path worn.
+- **Ezekiel 22:30 / Isaiah 6:8**: "I looked for someone to stand in the gap" / "Here am I,
   send me": the complete arc of the calling, the coin the record of preparation.
-- **I AM** (top of the coin) — three layers at once: the divine name (Exodus 3:14), the
+- **I AM** (top of the coin), three layers at once: the divine name (Exodus 3:14), the
   subconscious instruction (what follows I AM becomes identity), and the declaration (I AM
   WITH BROTHERS). Used in ordinary curriculum as an anchor; crisis/pastoral handoff
   takes precedence over a guided exercise. Full

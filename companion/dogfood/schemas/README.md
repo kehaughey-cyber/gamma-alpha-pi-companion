@@ -6,8 +6,10 @@ durable writes, and recovery; see `../STORAGE.md`. Imports create no personal fi
 ## Catalog authority
 
 `../content/aspects.json` contains exactly the 45 numbered labels, subjects, and tenets
-from `operations/instruments/self-assessment.md`. Permanent IDs `nti-01` through `nti-45`
-follow the original numbering. The catalog contains no generated rating descriptions.
+from `operations/instruments/self-assessment.md`, which follows the Nosce Te Ipsum corpus
+headings. Permanent IDs `nti-01` through `nti-45` follow the original numbering. Older
+instrument labels remain as aliases. The 1-to-10 ladders live in `../content/ladders.json`
+and are checked against `corpus/nosce-te-ipsum/nosce-te-ipsum.md`.
 The source SHA-256 hashes UTF-8 text with BOM removed and CRLF/CR normalized to LF, so
 Git checkout line endings cannot create a false content change. Actual content changes
 require review of the catalog and source hash together. Never renumber IDs after an edit.
@@ -36,8 +38,9 @@ completion requirements, transaction revisions, provenance, and duplicate identi
 ## Meaning and privacy
 
 Ratings are null or integers 1–10; booleans and floating-point ratings are rejected.
-Q1/Q2/Q3 references can be saved incrementally. Completed discovery requires all three
-answers and a confirmation record. Achievement requires its own separate confirmation;
+Q1 through Q5 references can be saved incrementally. Completed discovery requires all five
+answers and a confirmation record. Legacy discoveries confirmed with only Q1/Q2/Q3 remain
+readable. Achievement requires its own separate confirmation;
 equal current/desired ratings never confer it. Validation checks records and workflow,
 not whether the user's answer is true. The command/driver layers must obtain the actual
 user confirmation; the model validator cannot authenticate a conversation.

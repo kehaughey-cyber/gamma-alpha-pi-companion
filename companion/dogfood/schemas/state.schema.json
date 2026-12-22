@@ -327,12 +327,36 @@
                   "format": "uuid"
                 }
               ]
+            },
+            "q4_ref": {
+              "oneOf": [
+                {
+                  "type": "null"
+                },
+                {
+                  "type": "string",
+                  "format": "uuid"
+                }
+              ]
+            },
+            "q5_ref": {
+              "oneOf": [
+                {
+                  "type": "null"
+                },
+                {
+                  "type": "string",
+                  "format": "uuid"
+                }
+              ]
             }
           },
           "required": [
             "q1_ref",
             "q2_ref",
-            "q3_ref"
+            "q3_ref",
+            "q4_ref",
+            "q5_ref"
           ],
           "additionalProperties": false
         },
@@ -424,7 +448,7 @@
                 "integer"
               ],
               "minimum": 1,
-              "maximum": 3
+              "maximum": 5
             },
             "aspect_id": {
               "oneOf": [

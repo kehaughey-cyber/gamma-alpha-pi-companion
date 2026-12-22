@@ -1,0 +1,2121 @@
+{
+  "schema_version": "1.0",
+  "source": "corpus/nosce-te-ipsum/nosce-te-ipsum.md",
+  "aspects": [
+    {
+      "id": "nti-01",
+      "label": "Seek God First",
+      "heading": "God · Seek God First",
+      "rungs": [
+        {
+          "level": 1,
+          "text": "Minimal spiritual awareness: Little to no interest in spiritual matters."
+        },
+        {
+          "level": 2,
+          "text": "Casual interest: Occasional thoughts or questions about God."
+        },
+        {
+          "level": 3,
+          "text": "Basic understanding: A foundational knowledge of religious or spiritual beliefs."
+        },
+        {
+          "level": 4,
+          "text": "Regular prayer or meditation: A consistent practice of connecting with a higher power."
+        },
+        {
+          "level": 5,
+          "text": "Active seeking: Deliberate effort to understand God’s will."
+        },
+        {
+          "level": 6,
+          "text": "Prioritizing spiritual growth: Making time for spiritual practices."
+        },
+        {
+          "level": 7,
+          "text": "Seeking God’s guidance in daily life: Consulting God in decisions."
+        },
+        {
+          "level": 8,
+          "text": "Sharing faith with others: Evangelizing or mentoring."
+        },
+        {
+          "level": 9,
+          "text": "Deepening spiritual understanding: Studying religious texts or attending retreats."
+        },
+        {
+          "level": 10,
+          "text": "Experiencing a profound spiritual transformation: A life-changing encounter with God."
+        }
+      ]
+    },
+    {
+      "id": "nti-02",
+      "label": "Obey His Commandments",
+      "heading": "God · Obey His Commandments",
+      "rungs": [
+        {
+          "level": 1,
+          "text": "Disregard for religious laws: Little to no adherence to religious rules."
+        },
+        {
+          "level": 2,
+          "text": "Selective obedience: Obeying only some religious laws."
+        },
+        {
+          "level": 3,
+          "text": "Minimal effort to obey: A passive approach to following religious rules."
+        },
+        {
+          "level": 4,
+          "text": "Consistent effort to obey: Following Christ out of love rather than obligation or fear."
+        },
+        {
+          "level": 5,
+          "text": "Seeking to understand the reasons behind the laws: A deeper level of obedience."
+        },
+        {
+          "level": 6,
+          "text": "Obeying even when difficult: Demonstrating commitment."
+        },
+        {
+          "level": 7,
+          "text": "Inspiring others to obey: Encouraging others to follow Christ."
+        },
+        {
+          "level": 8,
+          "text": "Living a life that exemplifies obedience: A life that reflects the teachings."
+        },
+        {
+          "level": 9,
+          "text": "Teaching others to obey: Sharing knowledge and wisdom."
+        },
+        {
+          "level": 10,
+          "text": "Experiencing the blessings of obedience: A life marked by God’s favor."
+        }
+      ]
+    },
+    {
+      "id": "nti-03",
+      "label": "Constant Communion",
+      "heading": "God · Constant Communion",
+      "rungs": [
+        {
+          "level": 1,
+          "text": "Rarely speaks to God: Little to no communication with God."
+        },
+        {
+          "level": 2,
+          "text": "Occasional prayer: Infrequent communication with God."
+        },
+        {
+          "level": 3,
+          "text": "Superficial prayer: Prayer focused on self-interest."
+        },
+        {
+          "level": 4,
+          "text": "Regular prayer: Consistent communication with God."
+        },
+        {
+          "level": 5,
+          "text": "Heartfelt prayer: Honest and open communication with God."
+        },
+        {
+          "level": 6,
+          "text": "Constant awareness of God’s presence: Feeling connected to God throughout the day."
+        },
+        {
+          "level": 7,
+          "text": "Seeking God’s guidance in every decision: Consulting God in all matters."
+        },
+        {
+          "level": 8,
+          "text": "Sharing thoughts and feelings with God: Open and honest dialogue."
+        },
+        {
+          "level": 9,
+          "text": "Experiencing God’s voice: Recognizing God’s guidance and direction."
+        },
+        {
+          "level": 10,
+          "text": "Living in constant communion with God: A life of intimate relationship."
+        }
+      ]
+    },
+    {
+      "id": "nti-04",
+      "label": "Stewardship of the Body",
+      "heading": "Self · Stewardship of the Body",
+      "rungs": [
+        {
+          "level": 1,
+          "text": "Neglectful: Little to no care for physical health."
+        },
+        {
+          "level": 2,
+          "text": "Minimal care: Basic hygiene and some physical activity."
+        },
+        {
+          "level": 3,
+          "text": "Occasional care: Sporadic exercise and unhealthy eating habits."
+        },
+        {
+          "level": 4,
+          "text": "Regular care: Consistent exercise and a balanced diet."
+        },
+        {
+          "level": 5,
+          "text": "Conscious care: Mindful eating, regular exercise, and adequate sleep."
+        },
+        {
+          "level": 6,
+          "text": "Preventive care: Regular check-ups and preventative measures."
+        },
+        {
+          "level": 7,
+          "text": "Optimal health: Peak physical condition and vitality."
+        },
+        {
+          "level": 8,
+          "text": "Transformative health: Using the body as a tool for spiritual growth."
+        },
+        {
+          "level": 9,
+          "text": "Inspiring others to health: Encouraging others to prioritize health."
+        },
+        {
+          "level": 10,
+          "text": "Mastering the body: Achieving peak physical and mental performance."
+        }
+      ]
+    },
+    {
+      "id": "nti-05",
+      "label": "Renewal of the Mind",
+      "heading": "Self · Renewal of the Mind",
+      "rungs": [
+        {
+          "level": 1,
+          "text": "Stagnant mind: Little to no intellectual stimulation."
+        },
+        {
+          "level": 2,
+          "text": "Passive consumption: Consuming media without critical thinking."
+        },
+        {
+          "level": 3,
+          "text": "Occasional learning: Sporadic reading or taking courses."
+        },
+        {
+          "level": 4,
+          "text": "Regular learning: Consistent reading, learning, and exploring new ideas."
+        },
+        {
+          "level": 5,
+          "text": "Lifelong learning: A commitment to continuous growth and development."
+        },
+        {
+          "level": 6,
+          "text": "Critical thinking: Analyzing information and forming independent opinions."
+        },
+        {
+          "level": 7,
+          "text": "Creative thinking: Generating new ideas and innovative solutions."
+        },
+        {
+          "level": 8,
+          "text": "Transformative thinking: Using the mind to understand deeper truths."
+        },
+        {
+          "level": 9,
+          "text": "Inspiring others to think: Encouraging others to think critically and creatively."
+        },
+        {
+          "level": 10,
+          "text": "Mastering the mind: Achieving a state of mental clarity and focus."
+        }
+      ]
+    },
+    {
+      "id": "nti-06",
+      "label": "Love Your Neighbor as Yourself",
+      "heading": "Self · Love Your Neighbor as Yourself",
+      "rungs": [
+        {
+          "level": 1,
+          "text": "Self-centered: Primarily focused on personal needs and desires."
+        },
+        {
+          "level": 2,
+          "text": "Limited empathy: Able to recognize the needs of others but unwilling to help."
+        },
+        {
+          "level": 3,
+          "text": "Occasional acts of kindness: Sporadic acts of generosity and compassion."
+        },
+        {
+          "level": 4,
+          "text": "Regular acts of kindness: Consistent acts of service and charity."
+        },
+        {
+          "level": 5,
+          "text": "Active compassion: Seeking opportunities to help others."
+        },
+        {
+          "level": 6,
+          "text": "Empathy and understanding: The ability to understand and share the feelings of others."
+        },
+        {
+          "level": 7,
+          "text": "Forgiveness and reconciliation: Willingness to forgive and reconcile with others."
+        },
+        {
+          "level": 8,
+          "text": "Sacrificial love: Putting the needs of others before one’s own."
+        },
+        {
+          "level": 9,
+          "text": "Inspiring love in others: Encouraging others to love and serve."
+        },
+        {
+          "level": 10,
+          "text": "Living a life of unconditional love: A life characterized by compassion and kindness."
+        }
+      ]
+    },
+    {
+      "id": "nti-07",
+      "label": "Loving Your Wife",
+      "heading": "Family · Loving Your Wife",
+      "rungs": [
+        {
+          "level": 1,
+          "text": "Neglectful: Little to no care or attention to spouse."
+        },
+        {
+          "level": 2,
+          "text": "Minimal effort: Basic needs are met, but emotional connection is lacking."
+        },
+        {
+          "level": 3,
+          "text": "Occasional affection: Sporadic acts of love and kindness."
+        },
+        {
+          "level": 4,
+          "text": "Regular affection: Consistent expressions of love and support."
+        },
+        {
+          "level": 5,
+          "text": "Conscious effort to understand: Actively seeking to understand spouse’s needs and desires."
+        },
+        {
+          "level": 6,
+          "text": "Prioritizing the relationship: Making time for quality time and intimacy."
+        },
+        {
+          "level": 7,
+          "text": "Sacrificial love: Putting the needs of the spouse before one’s own."
+        },
+        {
+          "level": 8,
+          "text": "Deep spiritual connection: Sharing a deep spiritual bond with the spouse."
+        },
+        {
+          "level": 9,
+          "text": "Inspiring the spouse: Encouraging the spouse’s growth and development."
+        },
+        {
+          "level": 10,
+          "text": "Unconditional love: A love that endures through all circumstances."
+        }
+      ]
+    },
+    {
+      "id": "nti-08",
+      "label": "Children and Parents",
+      "heading": "Family · Children and Parents",
+      "rungs": [
+        {
+          "level": 1,
+          "text": "Neglectful: Little to no involvement in the lives of children or parents."
+        },
+        {
+          "level": 2,
+          "text": "Minimal involvement: Basic care and support, but limited emotional connection."
+        },
+        {
+          "level": 3,
+          "text": "Occasional quality time: Sporadic time spent with children or parents."
+        },
+        {
+          "level": 4,
+          "text": "Regular quality time: Consistent time spent building relationships."
+        },
+        {
+          "level": 5,
+          "text": "Active parenting: Providing guidance, discipline, and support."
+        },
+        {
+          "level": 6,
+          "text": "Nurturing spiritual growth: Teaching children about faith and values."
+        },
+        {
+          "level": 7,
+          "text": "Sacrificial love: Putting the needs of children or parents before one’s own."
+        },
+        {
+          "level": 8,
+          "text": "Inspiring future generations: Encouraging children to reach their full potential."
+        },
+        {
+          "level": 9,
+          "text": "Honoring parents: Respecting and caring for aging parents."
+        },
+        {
+          "level": 10,
+          "text": "Leaving a legacy of love: Creating a lasting impact on future generations."
+        }
+      ]
+    },
+    {
+      "id": "nti-09",
+      "label": "Provision",
+      "heading": "Family · Provision",
+      "rungs": [
+        {
+          "level": 1,
+          "text": "Bare minimum: Struggling to meet basic needs."
+        },
+        {
+          "level": 2,
+          "text": "Minimal provision: Meeting basic needs with little to no savings."
+        },
+        {
+          "level": 3,
+          "text": "Occasional abundance: Sporadic financial stability and comfort."
+        },
+        {
+          "level": 4,
+          "text": "Consistent provision: Reliable income to meet basic needs and some wants."
+        },
+        {
+          "level": 5,
+          "text": "Strategic planning: Budgeting and saving for future goals."
+        },
+        {
+          "level": 6,
+          "text": "Generous giving: Donating to charitable causes."
+        },
+        {
+          "level": 7,
+          "text": "Financial security: Comfortable income and significant savings."
+        },
+        {
+          "level": 8,
+          "text": "Creating wealth: Investing in assets and building wealth."
+        },
+        {
+          "level": 9,
+          "text": "Generational wealth: Providing for future generations."
+        },
+        {
+          "level": 10,
+          "text": "Philanthropic impact: Making a significant difference through giving."
+        }
+      ]
+    },
+    {
+      "id": "nti-10",
+      "label": "Seek the Community’s Welfare",
+      "heading": "Community · Seek the Community’s Welfare",
+      "rungs": [
+        {
+          "level": 1,
+          "text": "Isolation: Minimal to no interaction with the community."
+        },
+        {
+          "level": 2,
+          "text": "Passive observer: Aware of community issues but takes no action."
+        },
+        {
+          "level": 3,
+          "text": "Occasional participation: Sporadic involvement in community events."
+        },
+        {
+          "level": 4,
+          "text": "Regular participation: Consistent attendance at community meetings and events."
+        },
+        {
+          "level": 5,
+          "text": "Active engagement: Volunteering time and resources."
+        },
+        {
+          "level": 6,
+          "text": "Leadership roles: Taking on leadership positions in community organizations."
+        },
+        {
+          "level": 7,
+          "text": "Initiating change: Proposing and implementing new community initiatives."
+        },
+        {
+          "level": 8,
+          "text": "Advocacy: Fighting for social justice and equality."
+        },
+        {
+          "level": 9,
+          "text": "Mentorship: Guiding and inspiring younger generations."
+        },
+        {
+          "level": 10,
+          "text": "Transformative impact: Significantly improving the quality of life for the community."
+        }
+      ]
+    },
+    {
+      "id": "nti-11",
+      "label": "Love in Practical Action",
+      "heading": "Community · Love in Practical Action",
+      "rungs": [
+        {
+          "level": 1,
+          "text": "Self-focused: Prioritizing personal needs over community needs."
+        },
+        {
+          "level": 2,
+          "text": "Minimal kindness: Occasional acts of kindness towards others."
+        },
+        {
+          "level": 3,
+          "text": "Superficial acts of kindness: Performing acts of kindness for recognition."
+        },
+        {
+          "level": 4,
+          "text": "Consistent acts of kindness: Regularly helping others in need."
+        },
+        {
+          "level": 5,
+          "text": "Empathetic action: Responding to the needs of others with compassion."
+        },
+        {
+          "level": 6,
+          "text": "Sacrificial love: Putting the needs of others before one’s own."
+        },
+        {
+          "level": 7,
+          "text": "Community service: Actively volunteering time and resources."
+        },
+        {
+          "level": 8,
+          "text": "Mentorship and guidance: Sharing knowledge and experience with others."
+        },
+        {
+          "level": 9,
+          "text": "Inspiring others to love: Motivating others to serve their communities."
+        },
+        {
+          "level": 10,
+          "text": "Living a life of selfless service: A life dedicated to helping others."
+        }
+      ]
+    },
+    {
+      "id": "nti-12",
+      "label": "Alleviate the Burdens of Others",
+      "heading": "Community · Alleviate the Burdens of Others",
+      "rungs": [
+        {
+          "level": 1,
+          "text": "Indifference: Ignoring the suffering of others."
+        },
+        {
+          "level": 2,
+          "text": "Minimal compassion: Feeling sympathy but taking no action."
+        },
+        {
+          "level": 3,
+          "text": "Occasional charity: Sporadic donations to charitable causes."
+        },
+        {
+          "level": 4,
+          "text": "Regular giving: Consistent financial support to charitable organizations."
+        },
+        {
+          "level": 5,
+          "text": "Volunteer work: Actively volunteering time to help those in need."
+        },
+        {
+          "level": 6,
+          "text": "Advocacy: Fighting for social justice and equality."
+        },
+        {
+          "level": 7,
+          "text": "Mentorship and support: Providing guidance and support to those in need."
+        },
+        {
+          "level": 8,
+          "text": "Initiating change: Creating programs and initiatives to address social problems."
+        },
+        {
+          "level": 9,
+          "text": "Sacrificial service: Putting one’s own needs aside to help others."
+        },
+        {
+          "level": 10,
+          "text": "Transformative impact: Significantly reducing suffering and improving lives."
+        }
+      ]
+    },
+    {
+      "id": "nti-13",
+      "label": "Stewardship of Creation",
+      "heading": "Creation · Stewardship of Creation",
+      "rungs": [
+        {
+          "level": 1,
+          "text": "Neglectful: Disregard for the environment and its resources."
+        },
+        {
+          "level": 2,
+          "text": "Minimal awareness: Basic understanding of environmental issues."
+        },
+        {
+          "level": 3,
+          "text": "Occasional conservation: Sporadic efforts to reduce waste and conserve energy."
+        },
+        {
+          "level": 4,
+          "text": "Regular conservation: Consistent efforts to reduce waste and conserve resources."
+        },
+        {
+          "level": 5,
+          "text": "Active participation: Involvement in environmental organizations and initiatives."
+        },
+        {
+          "level": 6,
+          "text": "Sustainable lifestyle: Adopting environmentally friendly practices in daily life."
+        },
+        {
+          "level": 7,
+          "text": "Educating others: Sharing knowledge about environmental issues."
+        },
+        {
+          "level": 8,
+          "text": "Leading by example: Inspiring others to adopt sustainable practices."
+        },
+        {
+          "level": 9,
+          "text": "Advocacy: Fighting for environmental protection and conservation."
+        },
+        {
+          "level": 10,
+          "text": "Transformative impact: Significantly contributing to environmental restoration and preservation."
+        }
+      ]
+    },
+    {
+      "id": "nti-14",
+      "label": "Sustainable Living",
+      "heading": "Creation · Sustainable Living",
+      "rungs": [
+        {
+          "level": 1,
+          "text": "Consumptive lifestyle: Excessive consumption of resources and energy."
+        },
+        {
+          "level": 2,
+          "text": "Minimal effort: Basic recycling and energy-saving measures."
+        },
+        {
+          "level": 3,
+          "text": "Occasional sustainable choices: Sporadic use of sustainable products."
+        },
+        {
+          "level": 4,
+          "text": "Regular sustainable choices: Consistent use of eco-friendly products and practices."
+        },
+        {
+          "level": 5,
+          "text": "Mindful consumption: Reducing consumption and waste."
+        },
+        {
+          "level": 6,
+          "text": "Sustainable home: Eco-friendly home design and practices."
+        },
+        {
+          "level": 7,
+          "text": "Community engagement: Participating in community-based sustainability initiatives."
+        },
+        {
+          "level": 8,
+          "text": "Sustainable business practices: Promoting sustainability in the workplace."
+        },
+        {
+          "level": 9,
+          "text": "Influencing policy: Advocating for sustainable policies and regulations."
+        },
+        {
+          "level": 10,
+          "text": "Living in harmony with nature: A lifestyle that minimizes impact on the environment."
+        }
+      ]
+    },
+    {
+      "id": "nti-15",
+      "label": "Respect for Life",
+      "heading": "Creation · Respect for Life",
+      "rungs": [
+        {
+          "level": 1,
+          "text": "Disregard for life: Lack of empathy and compassion for living beings."
+        },
+        {
+          "level": 2,
+          "text": "Minimal empathy: Occasional acts of kindness."
+        },
+        {
+          "level": 3,
+          "text": "Occasional ethical choices: Sporadic consideration of ethical implications."
+        },
+        {
+          "level": 4,
+          "text": "Regular ethical choices: Consistent ethical considerations in daily life."
+        },
+        {
+          "level": 5,
+          "text": "Active compassion: Seeking opportunities to help animals and the environment."
+        },
+        {
+          "level": 6,
+          "text": "Respectful lifestyle: Living a lifestyle that intentionally minimizes the suffering of others."
+        },
+        {
+          "level": 7,
+          "text": "Welfare activism: Advocating for welfare."
+        },
+        {
+          "level": 8,
+          "text": "Environmental activism: Fighting for the protection of ecosystems and biodiversity."
+        },
+        {
+          "level": 9,
+          "text": "Holistic worldview: Recognizing the interconnectedness of all life."
+        },
+        {
+          "level": 10,
+          "text": "Living in harmony with all beings: A life dedicated to the well-being of all creatures."
+        }
+      ]
+    },
+    {
+      "id": "nti-16",
+      "label": "Physical Fitness",
+      "heading": "Physical Strength · Physical Fitness",
+      "rungs": [
+        {
+          "level": 1,
+          "text": "Sedentary lifestyle: Minimal physical activity."
+        },
+        {
+          "level": 2,
+          "text": "Occasional exercise: Infrequent and irregular workouts."
+        },
+        {
+          "level": 3,
+          "text": "Basic fitness: Minimal exercise routine, focusing on cardio and strength training."
+        },
+        {
+          "level": 4,
+          "text": "Regular fitness: Consistent exercise routine, including cardio and strength training."
+        },
+        {
+          "level": 5,
+          "text": "Functional fitness: Strong functional fitness and improved physical performance."
+        },
+        {
+          "level": 6,
+          "text": "Athletic fitness: High level of athletic ability and performance."
+        },
+        {
+          "level": 7,
+          "text": "Peak physical condition: Optimized physical fitness and performance."
+        },
+        {
+          "level": 8,
+          "text": "Transformative fitness: Using fitness as a tool for personal growth and spiritual development."
+        },
+        {
+          "level": 9,
+          "text": "Inspiring others: Motivating others to adopt a healthy lifestyle."
+        },
+        {
+          "level": 10,
+          "text": "Mastering the body: Achieving peak physical and mental performance."
+        }
+      ]
+    },
+    {
+      "id": "nti-17",
+      "label": "Nutrition",
+      "heading": "Physical Strength · Nutrition",
+      "rungs": [
+        {
+          "level": 1,
+          "text": "Poor diet: Consuming primarily processed foods and junk food."
+        },
+        {
+          "level": 2,
+          "text": "Minimal nutrition: Basic understanding of nutrition but poor dietary habits."
+        },
+        {
+          "level": 3,
+          "text": "Occasional healthy choices: Sporadic consumption of healthy foods."
+        },
+        {
+          "level": 4,
+          "text": "Regular healthy choices: Consistent consumption of fruits, vegetables, and whole grains."
+        },
+        {
+          "level": 5,
+          "text": "Balanced diet: A well-balanced diet that meets nutritional needs."
+        },
+        {
+          "level": 6,
+          "text": "Mindful eating: Paying attention to hunger and fullness cues."
+        },
+        {
+          "level": 7,
+          "text": "Nutrient-dense diet: A diet rich in vitamins, minerals, and antioxidants."
+        },
+        {
+          "level": 8,
+          "text": "Plant-forward diet: A primarily plant-based diet, reducing meat consumption."
+        },
+        {
+          "level": 9,
+          "text": "Orthomolecular nutrition: Optimizing nutrient intake through supplements."
+        },
+        {
+          "level": 10,
+          "text": "Optimal nutrition: A personalized diet that supports peak performance and health."
+        }
+      ]
+    },
+    {
+      "id": "nti-18",
+      "label": "Rest and Recovery",
+      "heading": "Physical Strength · Rest and Recovery",
+      "rungs": [
+        {
+          "level": 1,
+          "text": "Sleep-deprived: Chronic lack of sleep."
+        },
+        {
+          "level": 2,
+          "text": "Minimal sleep: Insufficient sleep to function optimally."
+        },
+        {
+          "level": 3,
+          "text": "Occasional rest: Sporadic rest and relaxation."
+        },
+        {
+          "level": 4,
+          "text": "Regular rest: Consistent sleep and relaxation practices."
+        },
+        {
+          "level": 5,
+          "text": "Quality sleep: Sufficient sleep duration and quality."
+        },
+        {
+          "level": 6,
+          "text": "Stress management: Effective techniques for managing stress."
+        },
+        {
+          "level": 7,
+          "text": "Mind-body relaxation: Practices like meditation and yoga."
+        },
+        {
+          "level": 8,
+          "text": "Optimal recovery: Prioritizing rest and recovery for peak performance."
+        },
+        {
+          "level": 9,
+          "text": "Transformative rest: Using rest as a tool for spiritual growth."
+        },
+        {
+          "level": 10,
+          "text": "Mastering rest: Achieving a state of deep relaxation and rejuvenation."
+        }
+      ]
+    },
+    {
+      "id": "nti-19",
+      "label": "Intellectual Strength",
+      "heading": "Mental Strength · Intellectual Strength",
+      "rungs": [
+        {
+          "level": 1,
+          "text": "Limited mental capacity: Difficulty with basic cognitive functions."
+        },
+        {
+          "level": 2,
+          "text": "Passive learner: Relies on others for information and lacks critical thinking."
+        },
+        {
+          "level": 3,
+          "text": "Occasional learning: Sporadic engagement in learning activities."
+        },
+        {
+          "level": 4,
+          "text": "Regular learning: Consistent engagement in learning and education."
+        },
+        {
+          "level": 5,
+          "text": "Lifelong learning: A commitment to continuous learning and growth."
+        },
+        {
+          "level": 6,
+          "text": "Critical thinking: The ability to analyze information and form independent opinions."
+        },
+        {
+          "level": 7,
+          "text": "Creative thinking: The ability to generate new ideas and innovative solutions."
+        },
+        {
+          "level": 8,
+          "text": "Problem-solving: The ability to identify and solve problems effectively."
+        },
+        {
+          "level": 9,
+          "text": "Expert knowledge: Mastery of a specific field or subject."
+        },
+        {
+          "level": 10,
+          "text": "Genius-level intellect: Exceptional intellectual ability and creativity."
+        }
+      ]
+    },
+    {
+      "id": "nti-20",
+      "label": "Wisdom",
+      "heading": "Mental Strength · Wisdom",
+      "rungs": [
+        {
+          "level": 1,
+          "text": "Lack of discernment: Poor judgment and decision-making skills."
+        },
+        {
+          "level": 2,
+          "text": "Limited understanding: Superficial understanding of life and the world."
+        },
+        {
+          "level": 3,
+          "text": "Occasional insights: Sporadic moments of clarity and understanding."
+        },
+        {
+          "level": 4,
+          "text": "Regular reflection: Consistent reflection on life experiences."
+        },
+        {
+          "level": 5,
+          "text": "Practical wisdom: The ability to apply knowledge to real-world situations."
+        },
+        {
+          "level": 6,
+          "text": "Emotional intelligence: The ability to understand and manage emotions."
+        },
+        {
+          "level": 7,
+          "text": "Spiritual wisdom: A deep understanding of spiritual truths."
+        },
+        {
+          "level": 8,
+          "text": "Sage-like wisdom: The ability to offer wise counsel and guidance."
+        },
+        {
+          "level": 9,
+          "text": "Illuminated mind: A mind that sees beyond the surface level."
+        },
+        {
+          "level": 10,
+          "text": "Enlightenment: A state of perfect wisdom and understanding."
+        }
+      ]
+    },
+    {
+      "id": "nti-21",
+      "label": "Character",
+      "heading": "Mental Strength · Character",
+      "rungs": [
+        {
+          "level": 1,
+          "text": "Lack of integrity: Dishonesty, deceit, and lack of moral principles."
+        },
+        {
+          "level": 2,
+          "text": "Minimal integrity: Occasional lapses in honesty and integrity."
+        },
+        {
+          "level": 3,
+          "text": "Developing integrity: A growing commitment to honesty and fairness."
+        },
+        {
+          "level": 4,
+          "text": "Strong moral compass: A well-developed sense of right and wrong."
+        },
+        {
+          "level": 5,
+          "text": "Empathy and compassion: The ability to understand and share the feelings of others."
+        },
+        {
+          "level": 6,
+          "text": "Self-discipline: The ability to control impulses and resist temptations."
+        },
+        {
+          "level": 7,
+          "text": "Perseverance: The ability to persist in the face of obstacles."
+        },
+        {
+          "level": 8,
+          "text": "Resilience: The ability to bounce back from adversity."
+        },
+        {
+          "level": 9,
+          "text": "Virtuous living: A life characterized by virtue and excellence."
+        },
+        {
+          "level": 10,
+          "text": "Moral exemplar: A role model for others, inspiring virtuous behavior."
+        }
+      ]
+    },
+    {
+      "id": "nti-22",
+      "label": "Self-Awareness",
+      "heading": "Emotional Strength · Self-Awareness",
+      "rungs": [
+        {
+          "level": 1,
+          "text": "Lack of self-awareness: Unaware of one’s own emotions, strengths, and weaknesses."
+        },
+        {
+          "level": 2,
+          "text": "Minimal self-awareness: Basic understanding of one’s own emotions."
+        },
+        {
+          "level": 3,
+          "text": "Occasional self-reflection: Sporadic introspection and self-assessment."
+        },
+        {
+          "level": 4,
+          "text": "Regular self-reflection: Consistent self-awareness and self-evaluation."
+        },
+        {
+          "level": 5,
+          "text": "Accurate self-assessment: Accurate understanding of one’s strengths, weaknesses, and motivations."
+        },
+        {
+          "level": 6,
+          "text": "Emotional self-awareness: Ability to identify and understand one’s own emotions."
+        },
+        {
+          "level": 7,
+          "text": "Self-confidence: Belief in one’s own abilities and worth."
+        },
+        {
+          "level": 8,
+          "text": "Self-acceptance: Acceptance of one’s strengths and weaknesses."
+        },
+        {
+          "level": 9,
+          "text": "Authenticity: The ability to be genuine and true to oneself."
+        },
+        {
+          "level": 10,
+          "text": "Self-mastery: Complete understanding and control of one’s self."
+        }
+      ]
+    },
+    {
+      "id": "nti-23",
+      "label": "Emotional Regulation",
+      "heading": "Emotional Strength · Emotional Regulation",
+      "rungs": [
+        {
+          "level": 1,
+          "text": "Emotional reactivity: Overreacting to emotions and struggling to manage them."
+        },
+        {
+          "level": 2,
+          "text": "Minimal emotional control: Difficulty controlling impulsive emotions."
+        },
+        {
+          "level": 3,
+          "text": "Occasional emotional control: Sporadic ability to manage emotions."
+        },
+        {
+          "level": 4,
+          "text": "Regular emotional control: Consistent ability to manage emotions effectively."
+        },
+        {
+          "level": 5,
+          "text": "Emotional intelligence: The ability to understand and manage emotions."
+        },
+        {
+          "level": 6,
+          "text": "Stress management: Effective techniques for managing stress and anxiety."
+        },
+        {
+          "level": 7,
+          "text": "Resilience: The ability to bounce back from adversity."
+        },
+        {
+          "level": 8,
+          "text": "Calmness and composure: The ability to remain calm under pressure."
+        },
+        {
+          "level": 9,
+          "text": "Inner peace: A state of emotional balance and tranquility."
+        },
+        {
+          "level": 10,
+          "text": "Emotional mastery: Complete control over one’s emotions."
+        }
+      ]
+    },
+    {
+      "id": "nti-24",
+      "label": "Empathy",
+      "heading": "Emotional Strength · Empathy",
+      "rungs": [
+        {
+          "level": 1,
+          "text": "Egocentric: Primarily focused on one’s own needs and desires."
+        },
+        {
+          "level": 2,
+          "text": "Limited empathy: Minimal understanding of others’ feelings."
+        },
+        {
+          "level": 3,
+          "text": "Occasional empathy: Sporadic acts of kindness and compassion."
+        },
+        {
+          "level": 4,
+          "text": "Regular empathy: Consistent consideration of others’ feelings."
+        },
+        {
+          "level": 5,
+          "text": "Empathetic listening: Active listening and understanding of others’ perspectives."
+        },
+        {
+          "level": 6,
+          "text": "Perspective-taking: The ability to see things from another person’s point of view."
+        },
+        {
+          "level": 7,
+          "text": "Compassionate action: Taking action to help others in need."
+        },
+        {
+          "level": 8,
+          "text": "Building strong relationships: Nurturing deep and meaningful connections with others."
+        },
+        {
+          "level": 9,
+          "text": "Inspiring empathy in others: Encouraging others to be more empathetic."
+        },
+        {
+          "level": 10,
+          "text": "Universal love: A deep and abiding love for all beings."
+        }
+      ]
+    },
+    {
+      "id": "nti-25",
+      "label": "Exploration of Beliefs and Values",
+      "heading": "Spiritual Strength · Exploration of Beliefs and Values",
+      "rungs": [
+        {
+          "level": 1,
+          "text": "Spiritual apathy: No interest in spiritual matters."
+        },
+        {
+          "level": 2,
+          "text": "Superficial spirituality: Limited understanding of spiritual concepts."
+        },
+        {
+          "level": 3,
+          "text": "Occasional spiritual exploration: Sporadic interest in spiritual topics."
+        },
+        {
+          "level": 4,
+          "text": "Regular spiritual exploration: Consistent reading and study of spiritual texts."
+        },
+        {
+          "level": 5,
+          "text": "Critical inquiry: Questioning beliefs and seeking deeper understanding."
+        },
+        {
+          "level": 6,
+          "text": "Open-mindedness: Willingness to explore diverse spiritual perspectives."
+        },
+        {
+          "level": 7,
+          "text": "Philosophical inquiry: Deep exploration of philosophical and metaphysical questions."
+        },
+        {
+          "level": 8,
+          "text": "Mystical experience: Direct experience of the divine or transcendent."
+        },
+        {
+          "level": 9,
+          "text": "Spiritual awakening: A profound shift in consciousness and worldview."
+        },
+        {
+          "level": 10,
+          "text": "Enlightenment: A state of perfect spiritual understanding and realization."
+        }
+      ]
+    },
+    {
+      "id": "nti-26",
+      "label": "Prayer, Meditation, and Worship",
+      "heading": "Spiritual Strength · Prayer, Meditation, and Worship",
+      "rungs": [
+        {
+          "level": 1,
+          "text": "No spiritual practices: No regular spiritual practices."
+        },
+        {
+          "level": 2,
+          "text": "Occasional prayer: Infrequent prayer or meditation."
+        },
+        {
+          "level": 3,
+          "text": "Superficial practices: Routine, mechanical practices without mindfulness."
+        },
+        {
+          "level": 4,
+          "text": "Regular practices: Consistent prayer, meditation, and worship."
+        },
+        {
+          "level": 5,
+          "text": "Mindful practices: Deep, focused attention during spiritual practices."
+        },
+        {
+          "level": 6,
+          "text": "Transformative practices: Practices that lead to personal growth and transformation."
+        },
+        {
+          "level": 7,
+          "text": "Community practices: Participating in communal worship and spiritual rituals."
+        },
+        {
+          "level": 8,
+          "text": "Solitude practices: Seeking solitude for deep spiritual connection."
+        },
+        {
+          "level": 9,
+          "text": "Mystical practices: Practices that facilitate mystical experiences."
+        },
+        {
+          "level": 10,
+          "text": "A life of prayer: A life characterized by constant communion with the divine."
+        }
+      ]
+    },
+    {
+      "id": "nti-27",
+      "label": "Development of Virtues",
+      "heading": "Spiritual Strength · Development of Virtues",
+      "rungs": [
+        {
+          "level": 1,
+          "text": "Moral apathy: Lack of interest in ethical and moral issues."
+        },
+        {
+          "level": 2,
+          "text": "Minimal moral awareness: Basic understanding of right and wrong."
+        },
+        {
+          "level": 3,
+          "text": "Occasional virtuous behavior: Sporadic acts of kindness and compassion."
+        },
+        {
+          "level": 4,
+          "text": "Regular virtuous behavior: Consistent practice of virtues like honesty and integrity."
+        },
+        {
+          "level": 5,
+          "text": "Cultivation of virtues: Deliberate effort to develop specific virtues."
+        },
+        {
+          "level": 6,
+          "text": "Ethical decision-making: The ability to make ethical choices in complex situations."
+        },
+        {
+          "level": 7,
+          "text": "Moral courage: The willingness to stand up for one’s beliefs."
+        },
+        {
+          "level": 8,
+          "text": "Compassionate living: A life dedicated to helping others."
+        },
+        {
+          "level": 9,
+          "text": "Spiritual maturity: A high level of moral and spiritual development."
+        },
+        {
+          "level": 10,
+          "text": "Saintly life: A life of extraordinary virtue and holiness."
+        }
+      ]
+    },
+    {
+      "id": "nti-28",
+      "label": "Financial Literacy",
+      "heading": "Financial Strength · Financial Literacy",
+      "rungs": [
+        {
+          "level": 1,
+          "text": "Financial illiteracy: Lack of basic financial knowledge."
+        },
+        {
+          "level": 2,
+          "text": "Minimal financial awareness: Limited understanding of personal finance."
+        },
+        {
+          "level": 3,
+          "text": "Occasional financial planning: Sporadic budgeting and saving."
+        },
+        {
+          "level": 4,
+          "text": "Regular budgeting: Consistent tracking of income and expenses."
+        },
+        {
+          "level": 5,
+          "text": "Basic financial planning: Creating a simple financial plan."
+        },
+        {
+          "level": 6,
+          "text": "Advanced financial planning: Comprehensive financial planning, including retirement and estate planning."
+        },
+        {
+          "level": 7,
+          "text": "Investment knowledge: Understanding basic investment concepts."
+        },
+        {
+          "level": 8,
+          "text": "Active investing: Investing in stocks, bonds, and other assets."
+        },
+        {
+          "level": 9,
+          "text": "Financial expertise: Advanced knowledge of financial markets and strategies."
+        },
+        {
+          "level": 10,
+          "text": "Financial mastery: Complete control over personal finances and wealth."
+        }
+      ]
+    },
+    {
+      "id": "nti-29",
+      "label": "Savings and Investment",
+      "heading": "Financial Strength · Savings and Investment",
+      "rungs": [
+        {
+          "level": 1,
+          "text": "No savings: No savings or emergency fund."
+        },
+        {
+          "level": 2,
+          "text": "Minimal savings: Small emergency fund."
+        },
+        {
+          "level": 3,
+          "text": "Occasional savings: Sporadic savings for specific goals."
+        },
+        {
+          "level": 4,
+          "text": "Regular savings: Consistent savings for retirement and other goals."
+        },
+        {
+          "level": 5,
+          "text": "Diversified investments: Investing in a variety of assets to reduce risk."
+        },
+        {
+          "level": 6,
+          "text": "Strategic investing: Investing with a long-term perspective."
+        },
+        {
+          "level": 7,
+          "text": "Wealth accumulation: Significant wealth accumulation through investing."
+        },
+        {
+          "level": 8,
+          "text": "Generational wealth: Building wealth to pass on to future generations."
+        },
+        {
+          "level": 9,
+          "text": "Philanthropic giving: Significant charitable giving."
+        },
+        {
+          "level": 10,
+          "text": "Financial freedom: Complete financial independence and security."
+        }
+      ]
+    },
+    {
+      "id": "nti-30",
+      "label": "Community and Generosity",
+      "heading": "Financial Strength · Community and Generosity",
+      "rungs": [
+        {
+          "level": 1,
+          "text": "Self-centered: Prioritizing personal gain over community well-being."
+        },
+        {
+          "level": 2,
+          "text": "Minimal giving: Occasional charitable donations."
+        },
+        {
+          "level": 3,
+          "text": "Occasional volunteer work: Sporadic volunteer activities."
+        },
+        {
+          "level": 4,
+          "text": "Regular giving: Consistent charitable donations."
+        },
+        {
+          "level": 5,
+          "text": "Active volunteerism: Regular volunteer work in the community."
+        },
+        {
+          "level": 6,
+          "text": "Mentorship and coaching: Helping others achieve their goals."
+        },
+        {
+          "level": 7,
+          "text": "Community leadership: Taking on leadership roles in community organizations."
+        },
+        {
+          "level": 8,
+          "text": "Philanthropic initiatives: Creating and funding charitable organizations."
+        },
+        {
+          "level": 9,
+          "text": "Social impact investing: Investing in businesses that have a positive social impact."
+        },
+        {
+          "level": 10,
+          "text": "Global philanthropy: Making a significant impact on global issues."
+        }
+      ]
+    },
+    {
+      "id": "nti-31",
+      "label": "Setting Meaningful Goals",
+      "heading": "Personal Vision · Setting Meaningful Goals",
+      "rungs": [
+        {
+          "level": 1,
+          "text": "No clear direction: Lack of goals and aspirations."
+        },
+        {
+          "level": 2,
+          "text": "Vague goals: General, undefined goals."
+        },
+        {
+          "level": 3,
+          "text": "Short-term goals: Focus on immediate gratification."
+        },
+        {
+          "level": 4,
+          "text": "Long-term goals: Setting goals for the future."
+        },
+        {
+          "level": 5,
+          "text": "Specific and measurable goals: Clearly defined goals with measurable outcomes."
+        },
+        {
+          "level": 6,
+          "text": "Challenging goals: Setting ambitious goals that push personal limits."
+        },
+        {
+          "level": 7,
+          "text": "Aligned goals: Goals that align with personal values and Purpose."
+        },
+        {
+          "level": 8,
+          "text": "Prioritized goals: Focusing on the most important goals."
+        },
+        {
+          "level": 9,
+          "text": "Flexible goals: Adapting goals as needed to changing circumstances."
+        },
+        {
+          "level": 10,
+          "text": "Transformative goals: Goals that lead to significant personal growth and transformation."
+        }
+      ]
+    },
+    {
+      "id": "nti-32",
+      "label": "Alignment with Values and Purpose",
+      "heading": "Personal Vision · Alignment with Values and Purpose",
+      "rungs": [
+        {
+          "level": 1,
+          "text": "Value confusion: Lack of clarity about personal values."
+        },
+        {
+          "level": 2,
+          "text": "Minimal values awareness: Basic understanding of personal values."
+        },
+        {
+          "level": 3,
+          "text": "Occasional value-based actions: Sporadic alignment with values."
+        },
+        {
+          "level": 4,
+          "text": "Regular value-based actions: Consistent alignment with values in daily life."
+        },
+        {
+          "level": 5,
+          "text": "Strong value system: Clearly defined and deeply held values."
+        },
+        {
+          "level": 6,
+          "text": "Purpose identification: Awareness of personal purpose and interests."
+        },
+        {
+          "level": 7,
+          "text": "Purpose pursuit: Pursuing Purpose as hobbies or side hustles."
+        },
+        {
+          "level": 8,
+          "text": "purpose-driven career: Building a career around personal Purpose."
+        },
+        {
+          "level": 9,
+          "text": "Purposeful living: Living a life aligned with personal values and Purpose."
+        },
+        {
+          "level": 10,
+          "text": "Legacy creation: Leaving a lasting impact through values-based actions."
+        }
+      ]
+    },
+    {
+      "id": "nti-33",
+      "label": "Action and Execution",
+      "heading": "Personal Vision · Action and Execution",
+      "rungs": [
+        {
+          "level": 1,
+          "text": "Procrastination: Delaying or avoiding tasks."
+        },
+        {
+          "level": 2,
+          "text": "Minimal effort: Putting in minimal effort to achieve goals."
+        },
+        {
+          "level": 3,
+          "text": "Occasional action: Sporadic attempts to achieve goals."
+        },
+        {
+          "level": 4,
+          "text": "Regular action: Consistent effort towards goal achievement."
+        },
+        {
+          "level": 5,
+          "text": "Focused action: Prioritizing tasks and staying focused."
+        },
+        {
+          "level": 6,
+          "text": "Effective time management: Efficiently managing time and resources."
+        },
+        {
+          "level": 7,
+          "text": "Overcoming obstacles: Persevering through challenges and setbacks."
+        },
+        {
+          "level": 8,
+          "text": "Taking initiative: Proactively seeking opportunities and taking action."
+        },
+        {
+          "level": 9,
+          "text": "Strategic execution: Planning and executing strategies for goal achievement."
+        },
+        {
+          "level": 10,
+          "text": "Masterful execution: Consistently achieving goals with excellence."
+        }
+      ]
+    },
+    {
+      "id": "nti-34",
+      "label": "Nurturing Spiritual Connections",
+      "heading": "Faith Vision · Nurturing Spiritual Connections",
+      "rungs": [
+        {
+          "level": 1,
+          "text": "Spiritual apathy: No interest in spiritual matters."
+        },
+        {
+          "level": 2,
+          "text": "Superficial spirituality: Limited understanding of spiritual concepts."
+        },
+        {
+          "level": 3,
+          "text": "Occasional spiritual practices: Sporadic prayer or meditation."
+        },
+        {
+          "level": 4,
+          "text": "Regular spiritual practices: Consistent prayer, meditation, and worship."
+        },
+        {
+          "level": 5,
+          "text": "Mindful practices: Deep, focused attention during spiritual practices."
+        },
+        {
+          "level": 6,
+          "text": "Transformative practices: Practices that lead to personal growth and transformation."
+        },
+        {
+          "level": 7,
+          "text": "Community practices: Participating in communal worship and spiritual rituals."
+        },
+        {
+          "level": 8,
+          "text": "Solitude practices: Seeking solitude for deep spiritual connection."
+        },
+        {
+          "level": 9,
+          "text": "Mystical practices: Practices that facilitate mystical experiences."
+        },
+        {
+          "level": 10,
+          "text": "A life of prayer: A life characterized by constant communion with the divine."
+        }
+      ]
+    },
+    {
+      "id": "nti-35",
+      "label": "Guidance and Strength in Challenges",
+      "heading": "Faith Vision · Guidance and Strength in Challenges",
+      "rungs": [
+        {
+          "level": 1,
+          "text": "Lack of faith: Doubt and uncertainty in challenging times."
+        },
+        {
+          "level": 2,
+          "text": "Minimal faith: Limited trust in a higher power."
+        },
+        {
+          "level": 3,
+          "text": "Occasional reliance on faith: Sporadic seeking of divine guidance."
+        },
+        {
+          "level": 4,
+          "text": "Regular reliance on faith: Consistent prayer and meditation in difficult times."
+        },
+        {
+          "level": 5,
+          "text": "Trust in divine providence: Belief in a higher power’s plan."
+        },
+        {
+          "level": 6,
+          "text": "Acceptance of God’s will: Willingness to surrender to divine will."
+        },
+        {
+          "level": 7,
+          "text": "Peace in the storm: Maintaining inner peace during challenges."
+        },
+        {
+          "level": 8,
+          "text": "Miraculous experiences: Experiencing divine intervention and miracles."
+        },
+        {
+          "level": 9,
+          "text": "Unwavering faith: Absolute trust in God’s love and power."
+        },
+        {
+          "level": 10,
+          "text": "Divine transformation: Experiencing profound spiritual transformation through challenges."
+        }
+      ]
+    },
+    {
+      "id": "nti-36",
+      "label": "Living with Love and Compassion",
+      "heading": "Faith Vision · Living with Love and Compassion",
+      "rungs": [
+        {
+          "level": 1,
+          "text": "Self-centeredness: Prioritizing personal needs over others."
+        },
+        {
+          "level": 2,
+          "text": "Minimal compassion: Limited empathy for others’ suffering."
+        },
+        {
+          "level": 3,
+          "text": "Occasional acts of kindness: Sporadic acts of generosity and compassion."
+        },
+        {
+          "level": 4,
+          "text": "Regular acts of kindness: Consistent acts of service and charity."
+        },
+        {
+          "level": 5,
+          "text": "Active compassion: Seeking opportunities to help others."
+        },
+        {
+          "level": 6,
+          "text": "Empathy and understanding: The ability to understand and share the feelings of others."
+        },
+        {
+          "level": 7,
+          "text": "Forgiveness and reconciliation: Willingness to forgive and reconcile with others."
+        },
+        {
+          "level": 8,
+          "text": "Sacrificial love: Putting the needs of others before one’s own."
+        },
+        {
+          "level": 9,
+          "text": "Inspiring love in others: Encouraging others to love and serve."
+        },
+        {
+          "level": 10,
+          "text": "Unconditional love: A life characterized by compassion and kindness towards all beings."
+        }
+      ]
+    },
+    {
+      "id": "nti-37",
+      "label": "Support and Stability",
+      "heading": "Family Vision · Support and Stability",
+      "rungs": [
+        {
+          "level": 1,
+          "text": "Dysfunctional family: Lack of support and stability."
+        },
+        {
+          "level": 2,
+          "text": "Minimal support: Basic needs are met, but emotional support is lacking."
+        },
+        {
+          "level": 3,
+          "text": "Occasional support: Sporadic emotional support and encouragement."
+        },
+        {
+          "level": 4,
+          "text": "Regular support: Consistent emotional support and encouragement."
+        },
+        {
+          "level": 5,
+          "text": "Strong emotional bonds: Deep connections between family members."
+        },
+        {
+          "level": 6,
+          "text": "Effective communication: Open and honest communication within the family."
+        },
+        {
+          "level": 7,
+          "text": "Shared values and beliefs: A strong foundation of shared values and beliefs."
+        },
+        {
+          "level": 8,
+          "text": "Resilient family: The ability to overcome challenges together."
+        },
+        {
+          "level": 9,
+          "text": "Unconditional love: Deep and abiding love for all family members."
+        },
+        {
+          "level": 10,
+          "text": "Harmonious family: A family characterized by peace, love, and unity."
+        }
+      ]
+    },
+    {
+      "id": "nti-38",
+      "label": "Nurturing Strong Bonds",
+      "heading": "Family Vision · Nurturing Strong Bonds",
+      "rungs": [
+        {
+          "level": 1,
+          "text": "Minimal family interaction: Limited time spent together."
+        },
+        {
+          "level": 2,
+          "text": "Superficial relationships: Surface-level relationships with family members."
+        },
+        {
+          "level": 3,
+          "text": "Occasional quality time: Sporadic family gatherings and activities."
+        },
+        {
+          "level": 4,
+          "text": "Regular quality time: Consistent time spent together as a family."
+        },
+        {
+          "level": 5,
+          "text": "Shared experiences: Creating shared memories and experiences."
+        },
+        {
+          "level": 6,
+          "text": "Open communication: Honest and open dialogue within the family."
+        },
+        {
+          "level": 7,
+          "text": "Empathy and understanding: The ability to understand and share the feelings of family members."
+        },
+        {
+          "level": 8,
+          "text": "Forgiveness and reconciliation: Willingness to forgive and reconcile with family members."
+        },
+        {
+          "level": 9,
+          "text": "Unconditional love: Deep and abiding love for all family members."
+        },
+        {
+          "level": 10,
+          "text": "Strong family legacy: Passing on strong family values and traditions to future generations."
+        }
+      ]
+    },
+    {
+      "id": "nti-39",
+      "label": "Shared Aspirations",
+      "heading": "Family Vision · Shared Aspirations",
+      "rungs": [
+        {
+          "level": 1,
+          "text": "Individualistic focus: Prioritizing personal goals over family goals."
+        },
+        {
+          "level": 2,
+          "text": "Minimal shared goals: Few shared family goals or aspirations."
+        },
+        {
+          "level": 3,
+          "text": "Occasional shared goals: Sporadic family goal-setting."
+        },
+        {
+          "level": 4,
+          "text": "Regular family meetings: Consistent family meetings to discuss goals and plans."
+        },
+        {
+          "level": 5,
+          "text": "Shared family values: A strong foundation of shared family values."
+        },
+        {
+          "level": 6,
+          "text": "Collaborative decision-making: Involving all family members in decision-making."
+        },
+        {
+          "level": 7,
+          "text": "Supporting each other’s dreams: Encouraging and supporting each other’s aspirations."
+        },
+        {
+          "level": 8,
+          "text": "Building a family business or legacy: Working together to create a family legacy."
+        },
+        {
+          "level": 9,
+          "text": "Serving the community together: Engaging in community service as a family."
+        },
+        {
+          "level": 10,
+          "text": "A united front: A family that is united in purpose and direction."
+        }
+      ]
+    },
+    {
+      "id": "nti-40",
+      "label": "Active Contribution",
+      "heading": "Community Vision · Active Contribution",
+      "rungs": [
+        {
+          "level": 1,
+          "text": "Apathy: Disinterest in community affairs."
+        },
+        {
+          "level": 2,
+          "text": "Minimal involvement: Occasional participation in community events."
+        },
+        {
+          "level": 3,
+          "text": "Sporadic volunteering: Infrequent volunteer work."
+        },
+        {
+          "level": 4,
+          "text": "Regular volunteering: Consistent volunteer work in the community."
+        },
+        {
+          "level": 5,
+          "text": "Active community member: Regular participation in community organizations."
+        },
+        {
+          "level": 6,
+          "text": "Leadership roles: Taking on leadership positions in community groups."
+        },
+        {
+          "level": 7,
+          "text": "Initiating change: Starting new community projects and initiatives."
+        },
+        {
+          "level": 8,
+          "text": "Mentoring and coaching: Guiding and supporting others in the community."
+        },
+        {
+          "level": 9,
+          "text": "Transformative impact: Significantly improving the community."
+        },
+        {
+          "level": 10,
+          "text": "Lifelong service: A lifetime commitment to community service."
+        }
+      ]
+    },
+    {
+      "id": "nti-41",
+      "label": "Advocacy and Social Causes",
+      "heading": "Community Vision · Advocacy and Social Causes",
+      "rungs": [
+        {
+          "level": 1,
+          "text": "Apathy: Disinterest in social issues."
+        },
+        {
+          "level": 2,
+          "text": "Minimal awareness: Basic understanding of social issues."
+        },
+        {
+          "level": 3,
+          "text": "Occasional activism: Sporadic participation in social movements."
+        },
+        {
+          "level": 4,
+          "text": "Regular activism: Consistent involvement in social causes."
+        },
+        {
+          "level": 5,
+          "text": "Effective advocacy: Skillful communication and persuasion to influence change."
+        },
+        {
+          "level": 6,
+          "text": "Leadership in social movements: Taking on leadership roles in social change efforts."
+        },
+        {
+          "level": 7,
+          "text": "Policy change: Influencing public policy to address social issues."
+        },
+        {
+          "level": 8,
+          "text": "Global activism: Addressing global social and environmental issues."
+        },
+        {
+          "level": 9,
+          "text": "Dedicated advocate: A committed, sustained voice for a just cause."
+        },
+        {
+          "level": 10,
+          "text": "Transformative social change: Leading significant social and cultural change."
+        }
+      ]
+    },
+    {
+      "id": "nti-42",
+      "label": "Unity and Collaboration",
+      "heading": "Community Vision · Unity and Collaboration",
+      "rungs": [
+        {
+          "level": 1,
+          "text": "Isolation: Minimal interaction with others in the community."
+        },
+        {
+          "level": 2,
+          "text": "Superficial relationships: Limited depth in relationships with others."
+        },
+        {
+          "level": 3,
+          "text": "Occasional collaboration: Sporadic teamwork and cooperation."
+        },
+        {
+          "level": 4,
+          "text": "Regular collaboration: Consistent teamwork and cooperation."
+        },
+        {
+          "level": 5,
+          "text": "Effective teamwork: Strong teamwork and problem-solving skills."
+        },
+        {
+          "level": 6,
+          "text": "Building bridges: Fostering relationships between diverse groups."
+        },
+        {
+          "level": 7,
+          "text": "Conflict resolution: Resolving conflicts peacefully and constructively."
+        },
+        {
+          "level": 8,
+          "text": "Community building: Creating a strong sense of community."
+        },
+        {
+          "level": 9,
+          "text": "Social cohesion: Promoting harmony and unity in the community."
+        },
+        {
+          "level": 10,
+          "text": "Global mindedness: Working towards global peace and prosperity."
+        }
+      ]
+    },
+    {
+      "id": "nti-43",
+      "label": "Embracing Creativity",
+      "heading": "Creative Vision · Embracing Creativity",
+      "rungs": [
+        {
+          "level": 1,
+          "text": "Creative apathy: Disinterest in creative pursuits."
+        },
+        {
+          "level": 2,
+          "text": "Minimal creativity: Occasional creative hobbies."
+        },
+        {
+          "level": 3,
+          "text": "Sporadic creativity: Infrequent creative activities."
+        },
+        {
+          "level": 4,
+          "text": "Regular creativity: Consistent creative practice."
+        },
+        {
+          "level": 5,
+          "text": "Open-mindedness: Willingness to explore new ideas and perspectives."
+        },
+        {
+          "level": 6,
+          "text": "Playfulness: Embracing a playful and experimental approach."
+        },
+        {
+          "level": 7,
+          "text": "Risk-taking: Willingness to take creative risks."
+        },
+        {
+          "level": 8,
+          "text": "Original thinking: Generating unique and innovative ideas."
+        },
+        {
+          "level": 9,
+          "text": "Expressive freedom: Uninhibited expression of creativity."
+        },
+        {
+          "level": 10,
+          "text": "Creative genius: Exceptional creative ability and innovation."
+        }
+      ]
+    },
+    {
+      "id": "nti-44",
+      "label": "Pursuing Breakthroughs",
+      "heading": "Creative Vision · Pursuing Breakthroughs",
+      "rungs": [
+        {
+          "level": 1,
+          "text": "Stagnation: Lack of ambition or drive."
+        },
+        {
+          "level": 2,
+          "text": "Minimal ambition: Setting small, achievable goals."
+        },
+        {
+          "level": 3,
+          "text": "Occasional innovation: Sporadic attempts at innovation."
+        },
+        {
+          "level": 4,
+          "text": "Regular innovation: Consistent pursuit of new ideas and solutions."
+        },
+        {
+          "level": 5,
+          "text": "Challenging the status quo: Questioning conventional wisdom and norms."
+        },
+        {
+          "level": 6,
+          "text": "Experimentation: Trying new things and taking risks."
+        },
+        {
+          "level": 7,
+          "text": "Failure as a learning opportunity: Embracing failure as a stepping stone to success."
+        },
+        {
+          "level": 8,
+          "text": "Disruptive innovation: Creating groundbreaking innovations that change industries."
+        },
+        {
+          "level": 9,
+          "text": "Visionary thinking: Envisioning the future and shaping it."
+        },
+        {
+          "level": 10,
+          "text": "Pioneering spirit: Leading the way in new and emerging fields."
+        }
+      ]
+    },
+    {
+      "id": "nti-45",
+      "label": "Collaborative Problem-Solving",
+      "heading": "Creative Vision · Collaborative Problem-Solving",
+      "rungs": [
+        {
+          "level": 1,
+          "text": "Isolation: Working alone and avoiding collaboration."
+        },
+        {
+          "level": 2,
+          "text": "Minimal collaboration: Occasional teamwork and cooperation."
+        },
+        {
+          "level": 3,
+          "text": "Sporadic collaboration: Infrequent collaboration with others."
+        },
+        {
+          "level": 4,
+          "text": "Regular collaboration: Consistent teamwork and cooperation."
+        },
+        {
+          "level": 5,
+          "text": "Effective communication: Clear and concise communication with others."
+        },
+        {
+          "level": 6,
+          "text": "Active listening: Paying attention to others’ ideas and perspectives."
+        },
+        {
+          "level": 7,
+          "text": "Empathy and understanding: Understanding the needs and motivations of others."
+        },
+        {
+          "level": 8,
+          "text": "Synergy: Creating something greater than the sum of individual contributions."
+        },
+        {
+          "level": 9,
+          "text": "Collaborative innovation: Generating innovative ideas through group collaboration."
+        },
+        {
+          "level": 10,
+          "text": "Transformative collaboration: Leading collaborative efforts that drive significant change."
+        }
+      ]
+    }
+  ]
+}

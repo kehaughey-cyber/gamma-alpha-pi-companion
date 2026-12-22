@@ -1,9 +1,10 @@
-## Verification update — 2026-10-19
+## Verification update, 2026-10-19
 
 Regression passes: 118 run, 117 passed, one Windows real-symlink skip. The scripted
 Triangle walkthrough confirms section discovery drives its symbol without lighting NTI.
 See `../VERIFICATION.md`. Earlier unverified status notes below are historical.
-The real map remains unapproved; fresh front/back browser visual checks remain pending.
+Kevin approved the symbol-to-section mapping on 2026-10-22. Pixel placement remains draft;
+fresh front/back browser visual checks remain pending.
 
 ## Current implementation (step 3.2 draft, 2026-10-18)
 
@@ -13,8 +14,8 @@ SVG symbol overlays. `../content/symbols.json` is a draft 46-entry source-sectio
 Triangle and Open Right Hand discovery with one NTI box. No personal progress is shown.
 
 Mapped section confirmations derive symbol status independently of NTI. Source drift
-or stale saved section versions suppress symbol lighting. Mapping approval is false,
-and required unresolved placements block full glow. See `../SYMBOL-MAPPING-REVIEW.md`.
+or stale saved section versions suppress symbol lighting. Mapping approval is true as of
+2026-10-22; required draft or unresolved placements still block full glow.
 Generation succeeded; automated regression and browser/semantic acceptance remain pending.
 The following step 2.2 notes describe the earlier front/box slice; their statements that
 symbol rendering is absent are superseded by this status. Gold and wallpaper remain deferred.
@@ -72,18 +73,18 @@ The source image hash blocks silent use of changed artwork without geometry revi
 Obscured indices: 0 (north triangle apex), 6 (sun/compass overlay), 17 (right triangle
 corner), 33 (left triangle corner), 44 (stars/compass overlay). Every aspect remains
 independently addressable by permanent ID. This is a visually aligned v0 mapping, not a
-claim that Kevin has approved the final semantic symbol/section mapping. That review is
-part of step 3.2. The overlay is circular; detailed artwork production remains separate.
+claim that pixel placement is final. Kevin approved the symbol-to-section mapping on
+2026-10-22; placement geometry remains draft. The overlay is circular; detailed artwork production remains separate.
 
 ## State meaning and privacy
 
 Blue requires a saved discovery confirmation. Numeric ratings alone never light a box.
 All 45 boxes lit means all NTI aspects have recorded discovery, not that all symbolic
-discovery or transformation is complete. Full-discovery glow is deliberately absent while
-the required symbol mapping is unfinished. Gold achievement rendering remains deferred.
+discovery or transformation is complete. Full-discovery glow stays absent while required
+symbol placements remain draft or unresolved. Gold achievement rendering remains deferred.
 
 `project_state()` uses an explicit allowlist: aspect IDs, discovery/achievement flags,
-revision, render timestamp, and empty/unapproved symbol mapping. It excludes names,
+revision, render timestamp, and symbol mapping status. It excludes names,
 ratings, answers, record references, goals, fears, journals, and provider identifiers.
 The current renderer ignores achievement flags visually. Personal output stays private
 even though the data is minimized.
@@ -111,4 +112,4 @@ the standard library and mocked in unit tests; the visual review used isolated E
 
 Kevin’s symbol corrections are applied: 10 items excluded from illumination, NTI controls
 the box ring, front details and scripture locations mapped. Reading chapters remain intact.
-The updated placement preview is synthetic; final map/visual approval remains pending.
+The updated placement preview is synthetic; pixel placement visual approval remains pending.

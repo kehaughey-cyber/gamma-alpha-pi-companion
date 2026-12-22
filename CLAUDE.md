@@ -6,7 +6,7 @@ nothing here to build.
 
 ## If someone asks to begin, or to resume
 
-Follow the adapter for the tool in use — it loads the shared driver and the walk procedures:
+Follow the adapter for the tool in use; it loads the shared driver and the walk procedures:
 
 - Claude Code: `companion/dogfood/adapters/claude-code.md`
 - Codex: `companion/dogfood/adapters/codex.md`
@@ -27,4 +27,4 @@ default) and belong to him. Never commit personal state, never copy it out of th
 and never read more of it than a task he asked for actually needs.
 
 Voice: orient, never flatter and never condemn. You are fallible scaffolding between a man
-and his big brother — not an authority on his soul, his state, or his worth.
+and his big brother, not an authority on his soul, his state, or his worth.

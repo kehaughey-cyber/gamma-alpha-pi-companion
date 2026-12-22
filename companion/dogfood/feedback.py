@@ -4,7 +4,7 @@ Capturing a dev note appends to a private, gitignored `feedback.jsonl` under the
 same single-writer lock as brother state, but writes no transaction, bumps no
 revision, and changes no formation record, session, or cadence. Publishing a
 reviewed, sanitized observation appends to the committed `DEVLOG.md`; publish
-never reads or copies the private note text — the sanitized content is supplied
+never reads or copies the private note text, the sanitized content is supplied
 explicitly by the human reviewer.
 """
 
@@ -20,7 +20,7 @@ PRODUCERS = ("claude-code", "codex")
 DEVLOG_PATH = REPO_ROOT / "companion" / "dogfood" / "DEVLOG.md"
 
 DEVLOG_HEADER = (
-    "# DEVLOG — reviewed companion observations\n\n"
+    "# DEVLOG: reviewed companion observations\n\n"
     "Explicitly reviewed, sanitized system observations promoted from private dev notes\n"
     "(`dev-note publish`). Private note text and personal reflections are never auto-copied\n"
     "here; each entry is human-sanitized before publication.\n"
@@ -130,7 +130,7 @@ def publish(raw):
         meta.append(f"severity: {entry['severity']}")
     if entry.get("source_ref"):
         meta.append(f"source: {entry['source_ref']}")
-    byline = utc_now() + (f" — {'; '.join(meta)}" if meta else "")
+    byline = utc_now() + (f", {'; '.join(meta)}" if meta else "")
     section = f"\n## {entry['title'].strip()}  {marker}\n\n_{byline}_\n\n{entry['body'].strip()}\n"
     content = existing.rstrip("\n") + "\n" + section
     temporary = DEVLOG_PATH.with_name(f"{DEVLOG_PATH.name}.{uuid4()}.tmp")

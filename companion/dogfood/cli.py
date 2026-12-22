@@ -19,7 +19,9 @@ def parser():
     result.add_argument("--version", action="version", version=__version__)
     result.add_argument("--state-dir", help="absolute private directory; overrides GAP_STATE_DIR")
     commands = result.add_subparsers(dest="command", required=True)
-    for name in ("catalog", "init", "status", "doctor", "backup"):
+    catalog = commands.add_parser("catalog")
+    catalog.add_argument("--aspect", help="canonical aspect ID; prints that trait's NTI 1-to-10 ladder")
+    for name in ("init", "status", "doctor", "backup"):
         commands.add_parser(name)
     context = commands.add_parser("context", help="shared capabilities and minimal resume context")
     context.add_argument("--no-state", action="store_true", help="check installed instructions without opening personal state")
@@ -75,8 +77,14 @@ def main(argv=None):
     args = parser().parse_args(argv)
     try:
         if args.command == "catalog":
+            if args.aspect:
+                from .catalog import aspect_ladder
+                print(json.dumps(aspect_ladder(args.aspect), ensure_ascii=True, sort_keys=True))
+                return 0
             for aspect in load_catalog()["aspects"]:
-                print(f"{aspect['id']} | {aspect['tenet']} | {aspect['subject']} | {aspect['label']}")
+                aliases = aspect.get("aliases") or []
+                alias_text = f" | aliases: {', '.join(aliases)}" if aliases else ""
+                print(f"{aspect['id']} | {aspect['tenet']} | {aspect['subject']} | {aspect['label']}{alias_text}")
             return 0
         if args.command == "context" and args.no_state:
             print(json.dumps(context_info(), ensure_ascii=True, sort_keys=True))

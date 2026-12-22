@@ -48,15 +48,53 @@ def find_reflection(store, state, section_id, source_hash):
     return None
 
 
+def _book_role(manifest, book_id):
+    book = next((b for b in manifest['books'] if b['id'] == book_id), None)
+    return None if book is None else book.get('role', 'main')
+
+
+def _next_in_books(state, sections, book_ids):
+    allowed = set(book_ids)
+    return next((s['id'] for s in sections
+                 if s['book_id'] in allowed and s['id'] not in state['section_completions']), None)
+
+
+def walk_status(state, manifest=None):
+    manifest = manifest or load_manifest()
+    sections = manifest['sections']
+    main_ids = [b['id'] for b in manifest['books'] if b.get('role', 'main') == 'main']
+    elective_ids = [b['id'] for b in manifest['books'] if b.get('role') == 'elective']
+    gated_ids = [b['id'] for b in manifest['books'] if b.get('role') == 'gated']
+    main_complete = all(
+        s['id'] in state['section_completions'] for s in sections if s['book_id'] in main_ids)
+    return {
+        'main_walk': main_ids,
+        'main_complete': main_complete,
+        'elective_books': elective_ids,
+        'gated_books': gated_ids,
+        'guide_method_authorized': state['profile']['guide_method_authorized_at'] is not None,
+    }
+
+
 def select_section(state, section_id=None, manifest=None):
     manifest = manifest or load_manifest()
     sections = manifest['sections']
+    by_id = {s['id']: s for s in sections}
     if section_id is None:
         selected = state['progression']['section_id']
         if selected and selected not in state['section_completions']:
             section_id = selected
+        elif selected and selected in by_id:
+            current_book = by_id[selected]['book_id']
+            role = _book_role(manifest, current_book)
+            if role in ('elective', 'gated'):
+                section_id = _next_in_books(state, sections, [current_book])
+            else:
+                main_ids = [b['id'] for b in manifest['books'] if b.get('role', 'main') == 'main']
+                section_id = _next_in_books(state, sections, main_ids)
         else:
-            section_id = next((s['id'] for s in sections if s['id'] not in state['section_completions']), None)
+            main_ids = [b['id'] for b in manifest['books'] if b.get('role', 'main') == 'main']
+            section_id = _next_in_books(state, sections, main_ids)
     if section_id is None:
         return None
     section = next((s for s in sections if s['id'] == section_id), None)
@@ -93,7 +131,8 @@ def corpus_info(store, section_id=None, include_text=False):
     report['saved_sections_needing_review'] = sorted(set(stale))
     report['review_needed'] = report['review_needed'] or bool(stale)
     result = {'revision': state['revision'], 'section': section, 'checkpoint': checkpoint,
-              'completed_sections': len(state['section_completions']), 'source_review': report}
+              'completed_sections': len(state['section_completions']), 'source_review': report,
+              'walk': walk_status(state, manifest)}
     if include_text and section:
         if report['review_needed']:
             raise StorageError('Corpus source changed; review migration report with corpus next before reading indexed text')

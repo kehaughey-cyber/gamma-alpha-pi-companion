@@ -4,36 +4,42 @@
     {
       "id": "book-01",
       "title": "Coin",
+      "role": "main",
       "path": "corpus/coin/book-of-the-coin.md",
       "source_hash": "77cdb629036a514404b84057221b0ede27bf26c06f16afd9ba4aea1a675c318e"
     },
     {
       "id": "book-02",
       "title": "Brother",
+      "role": "main",
       "path": "corpus/brother-philosophy/book-of-the-brother.md",
       "source_hash": "51527a8f525e84e28d6a5520f9fbe392caab6a87aa3c904292d66abb3a930b12"
     },
     {
       "id": "book-03",
       "title": "Field Manual",
+      "role": "main",
       "path": "corpus/brother-fieldmanual/brothers-field-manual.md",
-      "source_hash": "3c4f7f872fb2824664e5abeebed1b86f826431970d41287661b695fa2ba98565"
+      "source_hash": "4ff74df8ce4bcb39753063771a41954a90b2432dfac5a97798418d829560aa21"
     },
     {
       "id": "book-04",
       "title": "Nosce Te Ipsum",
+      "role": "main",
       "path": "corpus/nosce-te-ipsum/nosce-te-ipsum.md",
       "source_hash": "641ae92f346110010e75db1121c091e9bf9059f6de89d7e9e259564c257f7f8b"
     },
     {
       "id": "book-05",
       "title": "Father",
+      "role": "elective",
       "path": "corpus/father/book-of-the-father.md",
       "source_hash": "aa29429ce19d0ff3086a7a4cab47fe5ac2333c788ccf0cb18a9917876a5101b0"
     },
     {
       "id": "book-06",
       "title": "Big Brother",
+      "role": "gated",
       "path": "corpus/big-brother/book-of-the-big-brother.md",
       "source_hash": "dc5485037ee9b7a06b11408a08efc7c39eb52cb42e394cdbeaa87c8f76dd50d5"
     }
@@ -4291,8 +4297,8 @@
         "What Is This?"
       ],
       "start_line": 11,
-      "end_line": 40,
-      "source_hash": "45867ebdeee0d548fc9bad5134c349689ddae436d446a40c3a610633af0c0be6",
+      "end_line": 42,
+      "source_hash": "eb42de4aecd7032dd0fcd9934563a09c3e6ef8cebd92a28e9f75c6dcac99370e",
       "excerpt": "You are holding one book inside a larger system. Understanding where this book sits in that system, and why the system is built the way it is, will change how you use what is in yo"
     },
     {
@@ -4302,8 +4308,8 @@
       "heading_path": [
         "A note before you begin."
       ],
-      "start_line": 41,
-      "end_line": 50,
+      "start_line": 43,
+      "end_line": 52,
       "source_hash": "f537aeff446ba0661ab453844cd5c350d1eb7007ab3c3a773a2ecfa0c047ac5c",
       "excerpt": "As you move through this book, it will ask you questions. They are not rhetorical. They are real questions put to you directly, about who you are, what you serve, what you want, wh"
     },
@@ -4314,8 +4320,8 @@
       "heading_path": [
         "The Brothers Field Manual"
       ],
-      "start_line": 51,
-      "end_line": 84,
+      "start_line": 53,
+      "end_line": 86,
       "source_hash": "4d4b3f9c490e1f7d1e25e023a07f2e0c19bc96753721c3bd8e305fea4ae935c6",
       "excerpt": "You know who you are. You know what you believe and why. You have examined your values and found where they are real and where they have been inherited without examination. You hav"
     },
@@ -4326,8 +4332,8 @@
       "heading_path": [
         "PART ONE: ORIENTATION"
       ],
-      "start_line": 85,
-      "end_line": 86,
+      "start_line": 87,
+      "end_line": 88,
       "source_hash": "cee918afd6065913242eee0efa93de24c01cb3b5e7dd59ca9cbb0cce3efc30e8",
       "excerpt": ""
     },
@@ -4339,8 +4345,8 @@
         "PART ONE: ORIENTATION",
         "The Hero’s Journey"
       ],
-      "start_line": 87,
-      "end_line": 114,
+      "start_line": 89,
+      "end_line": 116,
       "source_hash": "c3f9b3d080c47757131e89b25db60deff1a5d1b716a1232642830362049a5139",
       "excerpt": "You already have the map. You built it in the Book of the Brother, where the Hero’s Journey was a way of understanding the shape a man’s life takes. Here it becomes something else."
     },
@@ -4352,8 +4358,8 @@
         "PART ONE: ORIENTATION",
         "Mission, Vision, Purpose"
       ],
-      "start_line": 115,
-      "end_line": 138,
+      "start_line": 117,
+      "end_line": 140,
       "source_hash": "5d86699b5fa719708d4089e5aa504738730b1208c0859aaccc293347bb9129e4",
       "excerpt": "You already know that purpose is a structure, not a feeling. The Book of the Brother settled that. What that section did not do, and what this one must, is show you the layers of t"
     },
@@ -4365,8 +4371,8 @@
         "PART ONE: ORIENTATION",
         "Discovering Your Purpose: Your Sphere and Your Assignment"
       ],
-      "start_line": 139,
-      "end_line": 180,
+      "start_line": 141,
+      "end_line": 182,
       "source_hash": "7cc7075980585226cde18baf3dd61f0196c5010cc0fbfad1bea131858bf1732a",
       "excerpt": "The last section gave you the layers and the order they stand in. The foundation of what you serve, who you are, and what you want. The meta-purpose built on that foundation. The s"
     },
@@ -4378,8 +4384,8 @@
         "PART ONE: ORIENTATION",
         "Goals: SMART Goals"
       ],
-      "start_line": 181,
-      "end_line": 210,
+      "start_line": 183,
+      "end_line": 212,
       "source_hash": "7d302addeffb8f85406bff75efade5347e61fa692dc9f89a0c4ee0ced4daccd5",
       "excerpt": "In the last section you named your assignment. The specific work your sphere requires of you this season. That assignment is real, but right now it is still a statement. A goal is "
     },
@@ -4391,8 +4397,8 @@
         "PART ONE: ORIENTATION",
         "Taking Ownership of Your Own Life"
       ],
-      "start_line": 211,
-      "end_line": 230,
+      "start_line": 213,
+      "end_line": 232,
       "source_hash": "927a755497772e42fd75538880c5697791bcd753468c54c8cda67103d8fa999a",
       "excerpt": "Every tool in this manual assumes one thing about the man holding it. That he has decided his life is his to run. Not his to complain about, not his to explain, not his to wait on."
     },
@@ -4404,8 +4410,8 @@
         "PART ONE: ORIENTATION",
         "Expectations"
       ],
-      "start_line": 231,
-      "end_line": 252,
+      "start_line": 233,
+      "end_line": 254,
       "source_hash": "70743e47932188aa6997215fc7c89fc96cef5ad51d322ef884266e2da029f490",
       "excerpt": "An expectation is not a hope and it is not a plan. It is a prediction about the future that you have attached your peace to. That attachment is the entire matter. You can want a th"
     },
@@ -4417,8 +4423,8 @@
         "PART ONE: ORIENTATION",
         "Setting Boundaries"
       ],
-      "start_line": 253,
-      "end_line": 274,
+      "start_line": 255,
+      "end_line": 276,
       "source_hash": "48f19ac53a61ce2bdbff94ce07dac1ba0bf26dee968b48300682d56527ff889b",
       "excerpt": "Back in the orientation you named your sphere and your assignment. The specific work this season requires of you. Here is what nobody tells you about that assignment: the world wil"
     },
@@ -4429,8 +4435,8 @@
       "heading_path": [
         "PART TWO: INTERIOR CAPACITY"
       ],
-      "start_line": 275,
-      "end_line": 276,
+      "start_line": 277,
+      "end_line": 278,
       "source_hash": "543214cb81562b299454037d5d9297f1060a945bb74bc9619bdd5e375f4c41e0",
       "excerpt": ""
     },
@@ -4442,8 +4448,8 @@
         "PART TWO: INTERIOR CAPACITY",
         "Allostatic Load: Recognizing and Recovering the Depleted Instrument"
       ],
-      "start_line": 277,
-      "end_line": 312,
+      "start_line": 279,
+      "end_line": 314,
       "source_hash": "6414f1da06bd843d96836221fcddee290d1b2dda92d0879034018cf48ff3529f",
       "excerpt": "Start with a man you have probably been, or are right now. He is not lazy. He is doing the work, carrying the weight, meeting the demands. He is running on empty in a way that slee"
     },
@@ -4455,8 +4461,8 @@
         "PART TWO: INTERIOR CAPACITY",
         "Depression, Rumination, and Memory"
       ],
-      "start_line": 313,
-      "end_line": 354,
+      "start_line": 315,
+      "end_line": 356,
       "source_hash": "b4239f2fc378d44b79b11d05144345824aa0ad8e344d313864e2d49a665a4864",
       "excerpt": "If you are in crisis or having thoughts of ending your life, stop reading and reach out now. Call or text **988**, the Suicide and Crisis Lifeline. Help is available. You can speak"
     },
@@ -4468,8 +4474,8 @@
         "PART TWO: INTERIOR CAPACITY",
         "What the Bible and Psychology Says to a Man in Difficulty"
       ],
-      "start_line": 355,
-      "end_line": 386,
+      "start_line": 357,
+      "end_line": 388,
       "source_hash": "b9fa0d95b263565ccf14ba34df264a53948789df4c33c602ae4df0711c9f92d0",
       "excerpt": "You are going to spend time in the hard states. Every man does. Fear, shame, grief, anger, betrayal, failure, the confusion of not knowing who you are, the cold of being alone. The"
     },
@@ -4481,8 +4487,8 @@
         "PART TWO: INTERIOR CAPACITY",
         "Confidence"
       ],
-      "start_line": 387,
-      "end_line": 406,
+      "start_line": 389,
+      "end_line": 408,
       "source_hash": "bc7e039d36eb2085511ed5b5c410880078057553278e634afa1ffa4e2f39631e",
       "excerpt": "Most men have the order backward, and it costs them years. They believe confidence comes first and action comes second. Once I feel ready, I will start. Once I believe in myself, I"
     },
@@ -4494,8 +4500,8 @@
         "PART TWO: INTERIOR CAPACITY",
         "Self-Talk and Internal Dialogue"
       ],
-      "start_line": 407,
-      "end_line": 426,
+      "start_line": 409,
+      "end_line": 428,
       "source_hash": "6e6e0a9150bacc919d308a34424a91e2219b4e4bde986e24af9b05fd34735bd5",
       "excerpt": "The Book of the Brother already taught you to hear the voice. You learned that a conversation runs inside you at all times, that it interprets your life and hands down verdicts, an"
     },
@@ -4507,8 +4513,8 @@
         "PART TWO: INTERIOR CAPACITY",
         "Failure"
       ],
-      "start_line": 427,
-      "end_line": 450,
+      "start_line": 429,
+      "end_line": 452,
       "source_hash": "2b387aedc6218ceb1350f63baebf5d1ae17b16db38bf4233b174bd42d2db192e",
       "excerpt": "You have already been told, probably a hundred times, that failure is good for you. Failure is a stepping stone. Failure is feedback. Embrace failure. It is half true, and the fals"
     },
@@ -4520,8 +4526,8 @@
         "PART TWO: INTERIOR CAPACITY",
         "Habits"
       ],
-      "start_line": 451,
-      "end_line": 473,
+      "start_line": 453,
+      "end_line": 475,
       "source_hash": "701e76e83ced54cf7390607fe58ae96e6daf4e4ecb22c9b0e772064c6ada5b38",
       "excerpt": "*Your influences become your thoughts, your thoughts become your words, your words become your actions, your actions become your habits, your habits become your life.*"
     },
@@ -4533,8 +4539,8 @@
         "PART TWO: INTERIOR CAPACITY",
         "Developing Willpower and Self-Control"
       ],
-      "start_line": 474,
-      "end_line": 503,
+      "start_line": 476,
+      "end_line": 505,
       "source_hash": "a5c65db0b9811b607cac791e32eb34d449dfc7d1ee108a4349a725c66814c01c",
       "excerpt": "Picture the man everyone calls disciplined. You probably imagine him gritting his teeth in the moment of temptation, jaw set, white-knuckling his way past the drink, the doughnut, "
     },
@@ -4546,8 +4552,8 @@
         "PART TWO: INTERIOR CAPACITY",
         "Learning: The Path to Mastery"
       ],
-      "start_line": 504,
-      "end_line": 527,
+      "start_line": 506,
+      "end_line": 529,
       "source_hash": "d82fac59f521444b4ae4014b63e9fcfc08551c6a4c8ed657cc7df0afc32b509d",
       "excerpt": "Every capability in this manual, every tool you have already picked up and every one still ahead, rests on a single underlying skill: the ability to learn. Not to learn once, in sc"
     },
@@ -4559,8 +4565,8 @@
         "PART TWO: INTERIOR CAPACITY",
         "Critical Thinking and Problem Solving"
       ],
-      "start_line": 528,
-      "end_line": 565,
+      "start_line": 530,
+      "end_line": 567,
       "source_hash": "8fd4117e5f60b74a54f86bc9bcc4394edc3685398dfe4afb26ae64160edd3292",
       "excerpt": "Critical thinking is usually taught as a kit of tools, and this section will give you the tools, because they work. But understand first what actually limits a man’s thinking, beca"
     },
@@ -4572,8 +4578,8 @@
         "PART TWO: INTERIOR CAPACITY",
         "Skills"
       ],
-      "start_line": 566,
-      "end_line": 583,
+      "start_line": 568,
+      "end_line": 585,
       "source_hash": "f63f307860bf4e4415bfce0c44e236a9dcf90a65b8ef701d574b16231389d93e",
       "excerpt": "The last section taught you how to master any skill you choose. This one is about the choice, because it is the harder and more important problem. You have a finite life, finite ho"
     },
@@ -4584,8 +4590,8 @@
       "heading_path": [
         "**PART THREE: OPERATIONAL TOOLS**"
       ],
-      "start_line": 584,
-      "end_line": 585,
+      "start_line": 586,
+      "end_line": 587,
       "source_hash": "f3158c6f2a36ff629bceb0c620a78943087094b42d2d61426b99ba349cdccc25",
       "excerpt": ""
     },
@@ -4597,8 +4603,8 @@
         "**PART THREE: OPERATIONAL TOOLS**",
         "Planning"
       ],
-      "start_line": 586,
-      "end_line": 607,
+      "start_line": 588,
+      "end_line": 609,
       "source_hash": "6c6b995568070a7cf0b6b69dde7c4aafe74283213b5878ade0c7fe3b1584ebfb",
       "excerpt": "You have built the interior. The capacities that run underneath everything: ownership, confidence, discipline, clear thinking, the ability to learn. Now the manual turns outward, t"
     },
@@ -4610,8 +4616,8 @@
         "**PART THREE: OPERATIONAL TOOLS**",
         "Project Management"
       ],
-      "start_line": 608,
-      "end_line": 627,
+      "start_line": 610,
+      "end_line": 629,
       "source_hash": "ced789ebd90e0f20e40a693ee4a6dc77abc6a028ab64ad6ad65b0bffe645d4cd",
       "excerpt": "The last section taught you to draw the route. This one is about driving a defined effort down that route to completion, with all its moving parts, without it stalling halfway, bal"
     },
@@ -4623,8 +4629,8 @@
         "**PART THREE: OPERATIONAL TOOLS**",
         "Time Management and Productivity"
       ],
-      "start_line": 628,
-      "end_line": 647,
+      "start_line": 630,
+      "end_line": 649,
       "source_hash": "a7c4f8e9a574b58998689eef8735d978046a3fb9569e551c8e6bdb623df96382",
       "excerpt": "The Book of the Brother already handed you the toolkit. You know the difference between urgent and important, and that most men drown in the urgent while the important quietly wait"
     },
@@ -4636,8 +4642,8 @@
         "**PART THREE: OPERATIONAL TOOLS**",
         "Financial Tools: The Mechanics"
       ],
-      "start_line": 648,
-      "end_line": 679,
+      "start_line": 650,
+      "end_line": 681,
       "source_hash": "b371fd430a7a00a80693d242459ff2a328f6ee8696050c2a10499c1667104bc4",
       "excerpt": "Money is a tool. Not a moral test, not a scoreboard for your worth, not a thing to fear or to worship. A tool, like any other in this manual, and like any tool it has mechanics tha"
     },
@@ -4649,8 +4655,8 @@
         "**PART THREE: OPERATIONAL TOOLS**",
         "Navigating Systems: Legal, Medical, Civic, Governmental"
       ],
-      "start_line": 680,
-      "end_line": 697,
+      "start_line": 682,
+      "end_line": 699,
       "source_hash": "4daa05f7eba126ea5fa77648008ffee0c82f033a69361e040f0054087ae1dd0e",
       "excerpt": "Adult life is lived inside systems. Large, impersonal institutions, legal, medical, governmental, that you did not design and cannot avoid, and that will shape the outcomes of your"
     },
@@ -4663,8 +4669,8 @@
         "Navigating Systems: Legal, Medical, Civic, Governmental",
         "Now apply those to the ground."
       ],
-      "start_line": 698,
-      "end_line": 711,
+      "start_line": 700,
+      "end_line": 713,
       "source_hash": "0469869b44ad564f6c50a61acd8eba0853e45b2408bbd5f0fa336929cc22c511",
       "excerpt": "Legal. Most men’s legal exposure runs through contracts, and the rule is simple and absolute. Read it before you sign it, every time, all of it, even when it is long and boring and"
     },
@@ -4676,8 +4682,8 @@
         "**PART THREE: OPERATIONAL TOOLS**",
         "Digital Life and Technology"
       ],
-      "start_line": 712,
-      "end_line": 741,
+      "start_line": 714,
+      "end_line": 743,
       "source_hash": "0e3a7c745ab48cbc22c045b735f80ade1e8933b5176d8707662a042be9ae930c",
       "excerpt": "In the section on time management I told you the device in your pocket would get its own section, because it is the single greatest threat to your attention that has ever existed, "
     },
@@ -4689,8 +4695,8 @@
         "**PART THREE: OPERATIONAL TOOLS**",
         "Tools"
       ],
-      "start_line": 742,
-      "end_line": 763,
+      "start_line": 744,
+      "end_line": 765,
       "source_hash": "91667ebc9fe951fffb3d65817c948b3bf053ad8671c67eeeaeedbb43fc52a92f",
       "excerpt": "This entire part of the manual has been handing you tools. Planning, project management, the mechanics of money, the systems of the world. This section steps back from any particul"
     },
@@ -4702,8 +4708,8 @@
         "**PART THREE: OPERATIONAL TOOLS**",
         "Reading the Terrain: Trends and Trajectory"
       ],
-      "start_line": 764,
-      "end_line": 789,
+      "start_line": 766,
+      "end_line": 791,
       "source_hash": "519ab1751a8f31970e3346ce331f31ed4992062474e86cfd5816f673386c966d",
       "excerpt": "Most men are perpetually surprised by the future. Not because it was unknowable, but because they only ever read the present. They see what is in front of them right now and react "
     },
@@ -4715,8 +4721,8 @@
         "**PART THREE: OPERATIONAL TOOLS**",
         "Decision-Making"
       ],
-      "start_line": 790,
-      "end_line": 821,
+      "start_line": 792,
+      "end_line": 823,
       "source_hash": "94a6f11427b328d60566e6c234ae912ba0c1fada40c5a3c2eb49bf6f5b70e9ef",
       "excerpt": "Decisions, or lack thereof, can be the most consequential habits in your life. Not your intentions, not your circumstances, not your talents. Your decisions, compounded over years."
     },
@@ -4728,8 +4734,8 @@
         "**PART THREE: OPERATIONAL TOOLS**",
         "Taking Action"
       ],
-      "start_line": 822,
-      "end_line": 843,
+      "start_line": 824,
+      "end_line": 845,
       "source_hash": "ba9a1e711912f291b5e38e8693cd27705ca336c45d787ae1e525c02a636cebc0",
       "excerpt": "You now have the tools. All of them. The interior capacities from the last part, the operational tools from this one: planning, projects, money, systems, leverage, the ability to r"
     },
@@ -4740,8 +4746,8 @@
       "heading_path": [
         "PART FOUR: INFLUENCE AND ENGAGEMENT"
       ],
-      "start_line": 844,
-      "end_line": 845,
+      "start_line": 846,
+      "end_line": 847,
       "source_hash": "8743b725257f717633bd879708e95d60b20a36d0897439059a0ef1642c2eedf6",
       "excerpt": ""
     },
@@ -4753,8 +4759,8 @@
         "PART FOUR: INFLUENCE AND ENGAGEMENT",
         "The Art of the Handshake and Physical Presence"
       ],
-      "start_line": 846,
-      "end_line": 869,
+      "start_line": 848,
+      "end_line": 871,
       "source_hash": "3991db7b915a73bb3862af7cdd78fd8865f02bc322f35a607174453f55994fcf",
       "excerpt": "Everything until now has been about you. The interior you built, the tools you gathered, the willingness to act. Now the manual turns outward, into the world of other people, where"
     },
@@ -4766,8 +4772,8 @@
         "PART FOUR: INFLUENCE AND ENGAGEMENT",
         "Rhetoric and Debate"
       ],
-      "start_line": 870,
-      "end_line": 893,
+      "start_line": 872,
+      "end_line": 895,
       "source_hash": "1a03c5e62720862fb0f230a9d54530a6d636167e1c445b4eb65f87ee87698403",
       "excerpt": "Consider a man who is completely right and loses anyway. He has the facts, the logic, the correct position, and he watches it get beaten in front of a room by a man with a weaker c"
     },
@@ -4779,8 +4785,8 @@
         "PART FOUR: INFLUENCE AND ENGAGEMENT",
         "The Power of Storytelling"
       ],
-      "start_line": 894,
-      "end_line": 915,
+      "start_line": 896,
+      "end_line": 917,
       "source_hash": "cd2dbbf9989cae50c5ba7c1c38e52f0340e38fc8791d5ac9e772b6711cc346a0",
       "excerpt": "The wealthiest, most influential, most effective people who have ever lived shared one skill, whether or not they ever named it. They could tell a story. The prophets, the founders"
     },
@@ -4792,8 +4798,8 @@
         "PART FOUR: INFLUENCE AND ENGAGEMENT",
         "Deconstructing Influence"
       ],
-      "start_line": 916,
-      "end_line": 939,
+      "start_line": 918,
+      "end_line": 941,
       "source_hash": "75dc49baf2a99a4203ffa46732888e39689a9cf0a6dc9d34fa1e496e6713638e",
       "excerpt": "The last two sections handed you real power. You learned to make a case land and to carry truth inside a story, past the defenses that argument alone triggers. Now turn the lens ar"
     },
@@ -4805,8 +4811,8 @@
         "PART FOUR: INFLUENCE AND ENGAGEMENT",
         "Negotiation"
       ],
-      "start_line": 940,
-      "end_line": 973,
+      "start_line": 942,
+      "end_line": 975,
       "source_hash": "79725615bd0c1e13da76034a7ea351d2147b909759c6f743f8090c50a6ec0b91",
       "excerpt": "You are negotiating far more often than you think. Most men hear the word and picture a boardroom or a car lot, a few high-stakes events in a lifetime. The truth is that you negoti"
     },
@@ -4818,8 +4824,8 @@
         "PART FOUR: INFLUENCE AND ENGAGEMENT",
         "Navigating Social Dynamics"
       ],
-      "start_line": 974,
-      "end_line": 993,
+      "start_line": 976,
+      "end_line": 995,
       "source_hash": "ebf108a090ea4c5d0c3b0f1a8e403e2383255214738e3998266651f5cf0c6b1d",
       "excerpt": "In the Book of the Brother you learned the forces that govern how groups actually work: power and authority, formal and informal; reputation, built slowly and lost fast; social pro"
     },
@@ -4831,8 +4837,8 @@
         "PART FOUR: INFLUENCE AND ENGAGEMENT",
         "Network Building and Professional Relationships"
       ],
-      "start_line": 994,
-      "end_line": 1015,
+      "start_line": 996,
+      "end_line": 1017,
       "source_hash": "7248de44016c8fe20615af590fc062662900e4c2f0cd507712c7e522690a76d3",
       "excerpt": "The word network has been ruined, and it is worth clearing away what it has come to mean before we build what it should. Most men hear it and picture something transactional and a "
     },
@@ -4844,8 +4850,8 @@
         "PART FOUR: INFLUENCE AND ENGAGEMENT",
         "Robert’s Rules of Order"
       ],
-      "start_line": 1016,
-      "end_line": 1035,
+      "start_line": 1018,
+      "end_line": 1037,
       "source_hash": "fc819a37a7998d6cad87517d383ccd91154b38d49241d0616ef51cc278d43e18",
       "excerpt": "On its face, this is the driest topic in the manual. Parliamentary procedure. Meeting etiquette. Motions and seconds and points of order. Most men’s eyes glaze at the words, which "
     },
@@ -4857,8 +4863,8 @@
         "PART FOUR: INFLUENCE AND ENGAGEMENT",
         "Civic Engagement and Community Leadership"
       ],
-      "start_line": 1036,
-      "end_line": 1057,
+      "start_line": 1038,
+      "end_line": 1059,
       "source_hash": "b0f4d36707d3fda5f58aa6eb468db44e67bb82aac410125c4ea6107f0811ee97",
       "excerpt": "The last section left you standing in the doorway of the rooms where your community is actually governed, and showed you they are half empty. This section is about walking through "
     },
@@ -4869,8 +4875,8 @@
       "heading_path": [
         "PART FIVE: CREATION AND TRANSMISSION"
       ],
-      "start_line": 1058,
-      "end_line": 1059,
+      "start_line": 1060,
+      "end_line": 1061,
       "source_hash": "d86e21a1ad15135e42a3272e24bd0ca9e5d7a9ead48990c99403414423b19a94",
       "excerpt": ""
     },
@@ -4882,8 +4888,8 @@
         "PART FIVE: CREATION AND TRANSMISSION",
         "Creation: Your Sphere and the Work"
       ],
-      "start_line": 1060,
-      "end_line": 1095,
+      "start_line": 1062,
+      "end_line": 1097,
       "source_hash": "f62b76252e93509efa413485fce2debf91517ea6ede746e8261f8f24cc7914b4",
       "excerpt": "Everything until now has been preparation. The interior you built, the tools you gathered, the willingness to act, the skill among other people, all of it was you being made ready."
     },
@@ -4895,8 +4901,8 @@
         "PART FIVE: CREATION AND TRANSMISSION",
         "Entrepreneurship and Creating Value"
       ],
-      "start_line": 1096,
-      "end_line": 1115,
+      "start_line": 1098,
+      "end_line": 1117,
       "source_hash": "222eef9df15580e8bdc25841e4795ded2a4093119e22bcf536b7a8b6c19a14a3",
       "excerpt": "The last section handed you the pattern of creation. This one aims that pattern at the marketplace, because building a business is one of the great creative acts available to a man"
     },
@@ -4908,8 +4914,8 @@
         "PART FIVE: CREATION AND TRANSMISSION",
         "Fatherhood as Practice"
       ],
-      "start_line": 1116,
-      "end_line": 1145,
+      "start_line": 1118,
+      "end_line": 1147,
       "source_hash": "5bccea41962977c0d519109e98c3ea0b01ca7166d8cc4a9e6df285abee8e23ed",
       "excerpt": "Of all the things a man creates, this is the greatest, and the one the last section’s cycle was most truly written for. A father takes a life that is formless and dependent and, ov"
     },
@@ -4921,8 +4927,8 @@
         "PART FIVE: CREATION AND TRANSMISSION",
         "Marriage and Partnership as Practice"
       ],
-      "start_line": 1146,
-      "end_line": 1175,
+      "start_line": 1148,
+      "end_line": 1177,
       "source_hash": "3f428e57460929a4c7dbb5e7355153fb1473b4a56a8616f44236c56c43b8246b",
       "excerpt": "Like fatherhood, this is a creation a man builds, and like fatherhood, most men misunderstand when the building happens. They think the wedding is the achievement. It is not. The w"
     },
@@ -4934,8 +4940,8 @@
         "PART FIVE: CREATION AND TRANSMISSION",
         "Crisis Navigation"
       ],
-      "start_line": 1176,
-      "end_line": 1197,
+      "start_line": 1178,
+      "end_line": 1199,
       "source_hash": "a0474afa5431c27cfccf8b4e434824b36b9d60a92a673c3c0d92201140720b8f",
       "excerpt": "Crisis comes to every life. Not the ordinary hard days, but the real thing: the sudden catastrophe that lands without warning, the loss, the betrayal, the diagnosis, the collapse, "
     },
@@ -4947,8 +4953,8 @@
         "PART FIVE: CREATION AND TRANSMISSION",
         "How to Pray"
       ],
-      "start_line": 1198,
-      "end_line": 1231,
+      "start_line": 1200,
+      "end_line": 1233,
       "source_hash": "43665f088a074210e7d6d06436bc7b38a472e936042c84aa6e124005dc09c5d3",
       "excerpt": "The Book of the Brother gave you the shape of prayer and the reason it holds. This is where you run it. If you have avoided prayer because you did not know how, the not-knowing end"
     },
@@ -4960,8 +4966,8 @@
         "PART FIVE: CREATION AND TRANSMISSION",
         "Physical and Practical Competence"
       ],
-      "start_line": 1232,
-      "end_line": 1257,
+      "start_line": 1234,
+      "end_line": 1259,
       "source_hash": "4f5e338697dabfc85072008315a96221ab12b9e3f5e3f81e6947ef242a457ff2",
       "excerpt": "Almost everything in this manual so far has lived in the interior and the abstract: the mind, the character, the influence, the creation, the relationships. That is where most of a"
     },
@@ -4973,8 +4979,8 @@
         "PART FIVE: CREATION AND TRANSMISSION",
         "Training the Body"
       ],
-      "start_line": 1258,
-      "end_line": 1275,
+      "start_line": 1260,
+      "end_line": 1277,
       "source_hash": "c29ee0e3df3013f4979ed2903c5a293492e19f633e928c9b713b5192eaba37ea",
       "excerpt": "The Book of the Brother already told you why: strength is discipline made physical, and the body is the instrument everything else runs through. Assume that. Here is the training, "
     },
@@ -4986,8 +4992,8 @@
         "PART FIVE: CREATION AND TRANSMISSION",
         "Nutrition: The Inputs"
       ],
-      "start_line": 1276,
-      "end_line": 1301,
+      "start_line": 1278,
+      "end_line": 1303,
       "source_hash": "865473ccfc7469727e917a110e048e2d2c7b87fd9f362fc50109e266ccf057b6",
       "excerpt": "The Book of the Brother already made the case: food is fuel for the instrument, and bad inputs build slow disease. Assume that. Running it is simpler than the industry wants you to"
     },
@@ -4999,8 +5005,8 @@
         "PART FIVE: CREATION AND TRANSMISSION",
         "Sleep: The Repair Shift"
       ],
-      "start_line": 1302,
-      "end_line": 1317,
+      "start_line": 1304,
+      "end_line": 1319,
       "source_hash": "b04c46b6c6fe0f300faaf7e081e47a2a900d44780cc96d744bdb6746004ca0fa",
       "excerpt": "The Book of the Brother told you sleep is not laziness; it is when the body repairs and the brain clears its own waste. Assume that. Here is how to actually get it."
     },
@@ -5012,8 +5018,8 @@
         "PART FIVE: CREATION AND TRANSMISSION",
         "Leadership"
       ],
-      "start_line": 1318,
-      "end_line": 1349,
+      "start_line": 1320,
+      "end_line": 1351,
       "source_hash": "8bed35fc64bac18e91f696c0a6271407a2756ce4864f49af2178f81967cd7b48",
       "excerpt": "The Book of the Brother already settled what leadership is, at the root. Not command, not control, not dominance, but service and sacrifice. The kind of headship measured by what a"
     },
@@ -5025,8 +5031,8 @@
         "PART FIVE: CREATION AND TRANSMISSION",
         "Little Brothers"
       ],
-      "start_line": 1350,
-      "end_line": 1411,
+      "start_line": 1352,
+      "end_line": 1413,
       "source_hash": "809e28cc6576bfad6e8f0735857b7fdf2222abd59f75c2b45e54e550377d8821",
       "excerpt": "Here is where the whole road turns back on itself and becomes a circle. Everything in this manual, and in the Book of the Brother before it, you received. Some of it from these pag"
     },
@@ -5038,8 +5044,8 @@
         "PART FIVE: CREATION AND TRANSMISSION",
         "Becoming His Big Brother"
       ],
-      "start_line": 1412,
-      "end_line": 1421,
+      "start_line": 1414,
+      "end_line": 1423,
       "source_hash": "fd4187af544acd1642668bcd56155f9c6527884068dce8d3ee38d1f319de3b4d",
       "excerpt": "There is a line between mentoring a man and becoming his Big Brother, and you should know it is there before you reach it. Everything above is mentorship, and mentorship is the wor"
     },
@@ -5051,8 +5057,8 @@
         "PART FIVE: CREATION AND TRANSMISSION",
         "The Hero’s Journey"
       ],
-      "start_line": 1422,
-      "end_line": 1439,
+      "start_line": 1424,
+      "end_line": 1441,
       "source_hash": "d0f0401a119c7b10710e273fa697ea3804d5ba0636bbb34448ecf33ce382845a",
       "excerpt": "At the very beginning of this manual, you met the Hero’s Journey as a tool. A way to locate yourself, to see which stage of the current passage you were standing in and what it req"
     },
@@ -5063,8 +5069,8 @@
       "heading_path": [
         "CLOSING"
       ],
-      "start_line": 1440,
-      "end_line": 1441,
+      "start_line": 1442,
+      "end_line": 1443,
       "source_hash": "9fdc24c3b08ee002d81487882a21aec6ff948efcf4606d722a327a28e1eceb2c",
       "excerpt": ""
     },
@@ -5076,8 +5082,8 @@
         "CLOSING",
         "Closing Statement"
       ],
-      "start_line": 1442,
-      "end_line": 1461,
+      "start_line": 1444,
+      "end_line": 1463,
       "source_hash": "0805480e80d0a91138edd4851eb94d2edd6d89c9d9452efb6b877f8c71eab74f",
       "excerpt": "You have reached the end of the Field Manual. Take a moment to feel the weight of that, because it is not a small thing. You did not skim a book. You walked a road, section by sect"
     },
@@ -5089,8 +5095,8 @@
         "CLOSING",
         "Go to Nosce Te Ipsum"
       ],
-      "start_line": 1462,
-      "end_line": 1478,
+      "start_line": 1464,
+      "end_line": 1480,
       "source_hash": "00f4a128574c5158f312e99e3893280e01ca337c7601c8a4d74dffe4f81c642e",
       "excerpt": "*Nosce te ipsum.* Know thyself. It is the last step in the sequence, and it is a workbook, which means it is not a thing to read but a thing to do."
     },

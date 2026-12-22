@@ -76,11 +76,13 @@ clears it. Saved work on the previous aspect remains. Step 3.1 adds corpus secti
 aspect change preserves an active corpus section checkpoint; explicit aspect selection
 switches the session focus while retaining saved book progression.
 
-## Save Q1, Q2, and Q3 independently
+## Save Q1 through Q5 independently
 
-For every aspect, the authoritative sequence in `companion/system-prompt.md` is current
-state, desired state, and a concrete account of life at the goal. The aspect names come
-from `operations/instruments/self-assessment.md`; `catalog` lists their stable IDs.
+For every aspect, the authoritative sequence follows Nosce Te Ipsum: present the 1-to-10
+ladder, then current state, desired state, life at the goal, what closes the distance
+(the five levers), and one concrete next action. The aspect names come from
+`operations/instruments/self-assessment.md`; `catalog` lists their stable IDs.
+`catalog --aspect nti-01` returns that trait's ladder.
 
 `pending/q1.json`:
 
@@ -100,8 +102,10 @@ from `operations/instruments/self-assessment.md`; `catalog` lists their stable I
 
 Q2 uses `question: 2`, an integer desired rating, and the user's explanation of the goal.
 Q3 uses `question: 3` and the user's concrete life-at-goal text; omit `rating` or set it
-to null. Ratings for Q1/Q2 must be integers 1–10; booleans, floats, and blank answers fail.
-The tool requires preceding questions before a later answer can be saved.
+to null. Q4 uses `question: 4` and his words on what closes the distance. Q5 uses
+`question: 5` and one concrete next action. Ratings for Q1/Q2 must be integers 1-10;
+booleans, floats, and blank answers fail. The tool requires preceding questions before a
+later answer can be saved.
 
 Each answer is saved independently. Reopening the process and resuming the session reads
 the first missing question. Before discovery confirmation, an earlier answer can be revised
@@ -116,13 +120,13 @@ record references. They do not repeat answer text. To intentionally retrieve per
 & $gapPython -m companion.dogfood --state-dir $gapAlpha assessment read --aspect nti-01
 ```
 
-That operation returns the current Q1/Q2/Q3 words and ratings. It is an explicit disclosure
+That operation returns the current Q1 through Q5 words and ratings. It is an explicit disclosure
 to the calling AI session. CLI JSON escapes Unicode safely; parsing JSON recovers the
 original text regardless of Windows console codepage.
 
 ## Confirm discovery separately
 
-After all three answers have been saved, discovery is still unconfirmed. A complete
+After all five answers have been saved, discovery is still unconfirmed. A complete
 assessment or equal current/desired ratings do not complete discovery or achievement.
 
 `pending/confirm.json`:
@@ -188,7 +192,7 @@ old request shows the current checkpoint rather than presenting an old question 
 `active_session_id` identifies the current session and may differ.
 
 Runtime 0.2.0 stamps new events with fingerprints of the shared driver/behavior/adapter
-files and the complete six-book source bundle plus journey/instrument references. The
+files and the complete corpus source bundle plus journey/instrument references. The
 runtime 0.1.0 content hash covered only the aspect instrument, and its prompt label was
 `unimplemented`; old records keep those values. Hashing installed files does not prove
 that a provider loaded or followed them. The data schema remains 1.0 with no migration.

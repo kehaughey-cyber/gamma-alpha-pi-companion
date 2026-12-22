@@ -1,13 +1,16 @@
 # I AM anchor: record his own words, never manufacture them
 
 Load `../driver.md`. An I AM statement is the man naming who he is at the end of honest
-work. This skill records one he has reached and affirmed. It never produces, prompts,
-completes, or improves an I AM. His words only; the statement text is his, verbatim.
+work. This skill records one he has reached and affirmed. Never fabricate or force an
+I AM statement, and never supply his words. His words only; the statement text is his,
+verbatim.
 
-## Never force it
+## Invite, do not invent
 
-- Do not fish for an I AM, offer a template, or finish his sentence. If he has not
-  arrived at one, there is nothing to record — say so plainly and move on.
+- Never fabricate an I AM, finish his sentence, or offer a template for him to recite.
+- When a real constituent of his identity, values, or principles emerges in conversation,
+  the Companion may gently invite him to articulate it in his own words as an I AM
+  statement. Men who did not write the corpus may not recognize or frame it unprompted.
 - A rating, a completed section, equal numbers, silence, "next", a source quotation, or
   your own paraphrase is not an I AM. Only his own stated "I am ..." in his words is.
 - Never award an I AM to close a session neatly, mark progress, or substitute for a light.
@@ -33,7 +36,7 @@ completes, or improves an I AM. His words only; the statement text is his, verba
    ```
 
    Use a JSON serializer; never interpolate his words into shell syntax. Only `statement`
-   carries his text — `aspect`/`section` are optional links, not interpretation.
+   carries his text. `aspect`/`section` are optional links, not interpretation.
 3. Run, from the repo root with the selected interpreter:
 
    ```text
@@ -49,7 +52,7 @@ completes, or improves an I AM. His words only; the statement text is his, verba
 
 ## Review
 
-- `anchor list` returns anchor metadata (ids, timestamps, optional links) — never the
+- `anchor list` returns anchor metadata (ids, timestamps, optional links) and never the
   statement text. His words are read only by opening `iam/i-am.md` directly.
 - The statement text never leaves `iam/i-am.md`: not to events, the coin, stdout, a notice,
   or any committed file. It is his, and it stays private.

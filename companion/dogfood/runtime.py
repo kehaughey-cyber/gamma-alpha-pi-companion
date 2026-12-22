@@ -31,10 +31,11 @@ CONTENT_FILES = tuple(path for _, path in BOOKS) + (
     "operations/instruments/self-assessment.md", "system/brothers-journey.md",
     "companion/reference/living-coin.md", "companion/reference/coin-symbols.md",
     "companion/dogfood/content/sections.json",
+    "companion/dogfood/content/aspects.json", "companion/dogfood/content/ladders.json",
     "companion/dogfood/content/symbols.json", "companion/dogfood/coin/symbols.svg",
 )
 AVAILABLE = ("catalog", "session lifecycle", "NTI assessment", "discovery confirmation", "coin boxes", "corpus progression", "draft symbol lighting", "dev feedback capture", "I AM anchor capture", "resume handoff digest", "cadence/drift read")
-PENDING = ("symbol mapping approval", "journal", "commitments",
+PENDING = ("symbol pixel placement", "journal", "commitments",
            "milestone delivery", "guided reset")
 
 

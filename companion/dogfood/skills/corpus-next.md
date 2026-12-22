@@ -2,7 +2,12 @@
 
 Load `../driver.md`. Both hosts use this same procedure and selected private root.
 Only activate through an actual Companion request. Never initialize personal state to
-develop the software. Source is the finished six-book Markdown corpus, not Wix lessons.
+develop the software. Source is the finished Markdown corpus, not Wix lessons.
+
+The main walk is four books, in order: (1) Book of the Coin, (2) Book of the Brother,
+(3) Brother's Field Manual, (4) Nosce Te Ipsum. Book of the Father is an elective after
+that walk, not mandatory step 5. Book of the Big Brother stays gated until a man is ready
+to take on his own Little Brother, authorized by his own Big Brother.
 
 1. Open or resume the session through the existing lifecycle commands. Preserve its ID
    across provider switches. Use `corpus next` to inspect saved progression and the source
@@ -20,18 +25,20 @@ develop the software. Source is the finished six-book Markdown corpus, not Wix l
    `stage: reflection`. Preserve his words and wait for command success. A reading
    checkpoint and a reflection remain distinct; neither means completion.
 5. After reflection, offer the next move in his own words: **seal and rest for now** or
-   **keep walking**. Either choice seals this section — resting seals the work and stops
-   here; walking seals it and goes on — so either is his explicit yes to record the
+   **keep walking**. Either choice seals this section; resting seals the work and stops
+   here; walking seals it and goes on. Either is his explicit yes to record the
    discovery complete via `corpus complete`, with his confirmation words and
    `confirmed: true` (it requires a saved reflection for the same source version). Silence,
    "next", equal ratings, or a quoted passage is not that yes. Resting is never the lesser
    choice, and continuing is his to speak, never urged.
 6. If he chose to seal and rest for now, render the coin and close the session honestly;
    his progress is saved. If he chose to keep walking, the next call to `corpus next`
-   locates the earliest incomplete section in book order, or resumes the current incomplete
-   section. An explicit section read/checkpoint permits revisiting or selecting another
-   section; it does not mark skipped sections complete. Saved book progress survives
-   closing and reopening a session.
+   locates the earliest incomplete section in the main-walk book order, or resumes the
+   current incomplete section. After the four-book main walk, `corpus next` returns
+   `section: null` unless he has already elected Father or opened gated Big Brother work.
+   An explicit section read/checkpoint permits revisiting or selecting another section,
+   including an elective Father section; it does not mark skipped sections complete.
+   Saved book progress survives closing and reopening a session.
 
 ## Private request protocol
 
@@ -58,14 +65,21 @@ records; event metadata excludes the man's words. Use `corpus read` to retrieve 
 
 ## Human guide method
 
-Book order is Coin, Brother, Field Manual, Nosce Te Ipsum, Father, Big Brother. Before
-entering Big Brother method, obtain the user's explicit declaration of authorization
-from his own Big Brother. Kevin may explicitly declare his author/alpha role. Record
-through `corpus authorize` with `confirmed: true`, `basis: own-big-brother` or
-`alpha-author`, and `declaration` containing his words. Never assume Kevin's declaration
-from development history or let a model declare it on his behalf. This is a recorded
-human account, not verified identity or secrecy over public files. It never authorizes
-the AI to enact rites, screen a man, or enter the mentorship bond.
+Main walk order is Coin, Brother, Field Manual, Nosce Te Ipsum. Father may be offered
+after that walk when he wants it. Before entering Big Brother method, obtain the user's
+explicit declaration of authorization from his own Big Brother. Kevin may explicitly
+declare his author/alpha role. Record through `corpus authorize` with `confirmed: true`,
+`basis: own-big-brother` or `alpha-author`, and `declaration` containing his words. Never
+assume Kevin's declaration from development history or let a model declare it on his
+behalf. This is a recorded human account, not verified identity or secrecy over public
+files. It never authorizes the AI to enact rites, screen a man, or enter the mentorship
+bond.
 
-After successful section confirmation, run `coin render`. The draft symbol map derives blue lighting from all mapped section confirmations; unresolved placements stay unlit. Disclose that map approval remains pending. A failed render does not undo the saved section. Open the artifact when asked.
+After successful section confirmation, run `coin render`. The approved symbol-to-section
+map derives blue lighting from all mapped section confirmations; pixel placement remains
+draft, and unresolved placements stay unlit. A failed render does not undo the saved
+section. Open the artifact when asked.
 No book completion grants a vow, coin ownership, standing, or transformation.
+
+Corpus-section sealing records that he walked a passage. NTI 45-aspect discovery records
+that he completed a trait assessment. The two stay separate.

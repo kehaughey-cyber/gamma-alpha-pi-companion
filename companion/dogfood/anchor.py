@@ -2,12 +2,13 @@
 
 An honestly reached, explicitly affirmed I AM statement is recorded two ways under
 the single-writer lock. The statement text itself lives only in the private,
-gitignored `iam/i-am.md` — his words, never paraphrased, authored, or echoed to
+gitignored `iam/i-am.md`: his words, never paraphrased, authored, or echoed to
 any log. A separate private `anchors.jsonl` holds metadata only (id, timestamp,
 optional aspect/section link): the hook the later drift/cadence layer reads to see
 that an anchor happened and when, without ever reading his words. Saving an anchor
 writes no transaction, bumps no revision, and changes no rating, completion, or
-cadence. The companion never forces an anchor; that boundary lives in the skill.
+cadence. The companion never fabricates or forces an anchor, and never supplies his
+words; that boundary lives in the skill.
 """
 
 import os

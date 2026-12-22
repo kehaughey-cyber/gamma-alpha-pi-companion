@@ -134,7 +134,7 @@
             "question": {
               "type": "integer",
               "minimum": 1,
-              "maximum": 3
+              "maximum": 5
             },
             "time_budget_minutes": {
               "type": "integer",

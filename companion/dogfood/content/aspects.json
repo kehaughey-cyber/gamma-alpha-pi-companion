@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "source": {
     "path": "operations/instruments/self-assessment.md",
-    "sha256": "cf420bcbb1055bf734692585a1eaf64d728af75971d90c1e96454de6853d52c4"
+    "sha256": "a5f9ad9e8c9e3d5c3dd13b6f7a5b87c73fa10fe89a768efe54a9340189829a8c"
   },
   "aspects": [
     {
@@ -17,14 +17,20 @@
       "ordinal": 2,
       "tenet": "Love",
       "subject": "God",
-      "label": "Obey His Commands"
+      "label": "Obey His Commandments",
+      "aliases": [
+        "Obey His Commands"
+      ]
     },
     {
       "id": "nti-03",
       "ordinal": 3,
       "tenet": "Love",
       "subject": "God",
-      "label": "Constant Communication"
+      "label": "Constant Communion",
+      "aliases": [
+        "Constant Communication"
+      ]
     },
     {
       "id": "nti-04",
@@ -52,7 +58,10 @@
       "ordinal": 7,
       "tenet": "Love",
       "subject": "Family",
-      "label": "Wives"
+      "label": "Loving Your Wife",
+      "aliases": [
+        "Wives"
+      ]
     },
     {
       "id": "nti-08",
@@ -73,21 +82,30 @@
       "ordinal": 10,
       "tenet": "Love",
       "subject": "Community",
-      "label": "Community Well-Being"
+      "label": "Seek the Community’s Welfare",
+      "aliases": [
+        "Community Well-Being"
+      ]
     },
     {
       "id": "nti-11",
       "ordinal": 11,
       "tenet": "Love",
       "subject": "Community",
-      "label": "Love in Action"
+      "label": "Love in Practical Action",
+      "aliases": [
+        "Love in Action"
+      ]
     },
     {
       "id": "nti-12",
       "ordinal": 12,
       "tenet": "Love",
       "subject": "Community",
-      "label": "Others' Burdens"
+      "label": "Alleviate the Burdens of Others",
+      "aliases": [
+        "Others' Burdens"
+      ]
     },
     {
       "id": "nti-13",
@@ -150,7 +168,10 @@
       "ordinal": 21,
       "tenet": "Strength",
       "subject": "Mental",
-      "label": "Character Strength"
+      "label": "Character",
+      "aliases": [
+        "Character Strength"
+      ]
     },
     {
       "id": "nti-22",
@@ -185,7 +206,10 @@
       "ordinal": 26,
       "tenet": "Strength",
       "subject": "Spiritual",
-      "label": "Practices of Prayer, Meditation, and Worship"
+      "label": "Prayer, Meditation, and Worship",
+      "aliases": [
+        "Practices of Prayer, Meditation, and Worship"
+      ]
     },
     {
       "id": "nti-27",
@@ -227,7 +251,10 @@
       "ordinal": 32,
       "tenet": "Vision",
       "subject": "Personal",
-      "label": "Alignment with Values and Passions"
+      "label": "Alignment with Values and Purpose",
+      "aliases": [
+        "Alignment with Values and Passions"
+      ]
     },
     {
       "id": "nti-33",

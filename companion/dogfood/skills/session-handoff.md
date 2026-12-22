@@ -10,7 +10,7 @@ prompt. See `../SESSION-HANDOFF.md` for the stretch sizing and the full rational
 - At **~50% of the context window**, or at a natural corpus boundary, whichever comes
   first. The back half is headroom; a man in the valley needs many words. Never squeeze
   quality to fit "one more section." Synthesis drifts (hyperbolic, reductionist) as the
-  window fills — hand off before that, not after.
+  window fills, hand off before that, not after.
 - Also hand off whenever he chooses to pause. Pausing is never lesser; do not pressure.
 
 ## Close procedure (end of a stretch)
@@ -19,7 +19,7 @@ prompt. See `../SESSION-HANDOFF.md` for the stretch sizing and the full rational
    seal to tidy the close.
 2. If a seal occurred, run `coin render`.
 3. Write the resume digest. Build a private `pending/<uuid>.json` from **his own words and
-   the saved state** — never invented thread content:
+   the saved state**: never invented thread content:
 
    ```json
    {
@@ -44,7 +44,7 @@ prompt. See `../SESSION-HANDOFF.md` for the stretch sizing and the full rational
 
    The command stamps the checkpoint facts (next section, seals, discoveries, anchors,
    stance) from saved state, so resume always relocates him correctly. It writes
-   `handoff/latest.md` and a dated copy to the private state dir — never the repo — and
+   `handoff/latest.md` and a dated copy to the private state dir, never the repo, and
    returns a `launch_prompt`.
 4. `session close` with `completed` (he finished the chosen work) or `interrupted` (stopping
    mid-work). The close does not complete an aspect.

@@ -25,3 +25,6 @@ __pycache__/
 scratch/
 tmp/
 *.log
+
+# Secrets: never commit environment files
+.env*
